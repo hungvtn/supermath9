@@ -3,7 +3,65 @@
 const SESSION_KEY = 'supermath_session';
 const LOCAL_USERS_KEY = 'supermath_local_users';
 const APP_ID_CACHE_KEY = 'supermath_app_id';
+const FRESH_DEPLOY_KEY = 'superapp_fresh_deploy_v2';
 const SYNC_DEBOUNCE_MS = 2500;
+
+function clearLocalAppHistory(keepSession = false) {
+    try {
+        const exactKeys = [
+            'supermath_local_users',
+            'supermath_guest_progress',
+            'supermath_adaptive_history',
+            'history_exams',
+            'units',
+            'units_12',
+            'sm12_exam_progress_v1',
+            'sm9_exam_progress_v1'
+        ];
+        if (!keepSession) exactKeys.push(SESSION_KEY);
+        exactKeys.forEach((k) => {
+            try { localStorage.removeItem(k); } catch {}
+        });
+
+        const prefixes = [
+            'superapp_streak_',
+            'superapp_ui_',
+            'superapp_resume_',
+            'exam-done-',
+            'exam-high-',
+            'exam-answers-',
+            'exam-result-',
+            'exam-start-',
+            'repeat-exam-',
+            'examApp.'
+        ];
+        const toDelete = [];
+        for (let i = 0; i < localStorage.length; i++) {
+            const k = localStorage.key(i);
+            if (!k || k === 'supermath_theme' || k === FRESH_DEPLOY_KEY) continue;
+            if (prefixes.some((p) => k.startsWith(p))) toDelete.push(k);
+        }
+        toDelete.forEach((k) => {
+            try { localStorage.removeItem(k); } catch {}
+        });
+
+        try {
+            for (let i = sessionStorage.length - 1; i >= 0; i--) {
+                const sk = sessionStorage.key(i);
+                if (sk && sk.startsWith('superapp_route_')) sessionStorage.removeItem(sk);
+            }
+        } catch {}
+    } catch {}
+}
+
+if (typeof window !== 'undefined') {
+    try {
+        if (localStorage.getItem(FRESH_DEPLOY_KEY) !== '1') {
+            clearLocalAppHistory(false);
+            localStorage.setItem(FRESH_DEPLOY_KEY, '1');
+        }
+    } catch {}
+}
 
 let syncTimer = null;
 let pendingSyncSession = null;
@@ -354,6 +412,17 @@ export function getLessonProgress() {
     if (session && session.lessonProgress) return session.lessonProgress;
     try { return JSON.parse(localStorage.getItem('supermath_guest_progress') || '{}'); }
     catch { return {}; }
+}
+
+export async function resetAllAppHistory() {
+    const session = getSession();
+    if (session && session.mode === 'cloud' && session.accessToken && !session.expired) {
+        session.lessonProgress = {};
+        session.examHistory = [];
+        await scheduleCloudSync(session, true);
+    }
+    clearLocalAppHistory(false);
+    try { localStorage.setItem(FRESH_DEPLOY_KEY, '1'); } catch {}
 }
 
 export function resetLessonProgress() {

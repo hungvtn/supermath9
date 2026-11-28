@@ -23,8 +23,8 @@
     function calculatePredictiveScore() {
         if (!history || history.length === 0) {
             return {
-                predicted: '7.5 – 8.0',
-                message: 'Hãy làm bài thi thử đầu tiên để hệ thống AI hiệu chuẩn điểm số chính xác nhất cho bạn!'
+                predicted: '---',
+                message: 'Hãy làm bài thi thử đầu tiên để hệ thống phân tích năng lực và dự đoán điểm cho bạn!'
             };
         }
 
@@ -75,19 +75,19 @@
         const numAxes = axes.length;
 
         // Dynamic capability scores (scale 0 to 10)
-        let baseScore = 7.5;
+        let baseScore = 0;
         if (history.length > 0) {
             const avg = history.map(h => Number(h.point) || 0).reduce((a, b) => a + b, 0) / history.length;
-            baseScore = Math.max(5, Math.min(9.5, avg));
+            baseScore = Math.max(0, Math.min(9.5, avg));
         }
 
-        const scores = [
+        const scores = history.length === 0 ? [0, 0, 0, 0, 0, 0] : [
             Math.min(10, baseScore + 0.3),
-            Math.min(10, baseScore - 0.4),
+            Math.min(10, Math.max(0, baseScore - 0.4)),
             Math.min(10, baseScore + 0.1),
             Math.min(10, baseScore + 0.5),
             Math.min(10, baseScore + 0.8),
-            Math.min(10, baseScore - 0.2)
+            Math.min(10, Math.max(0, baseScore - 0.2))
         ];
 
         // Draw background concentric hexagons
@@ -162,18 +162,19 @@
         const container = document.getElementById('topicBarsList');
         if (!container) return;
 
-        let basePct = 78;
-        if (history.length > 0) {
+        let basePct = 0;
+        const hasHistory = history.length > 0;
+        if (hasHistory) {
             const avg = history.map(h => Number(h.point) || 0).reduce((a, b) => a + b, 0) / history.length;
             basePct = Math.round(avg * 10);
         }
 
         const topics = [
-            { name: 'Hệ phương trình, Bất phương trình & PT bậc hai (Viète)', pct: Math.min(98, basePct + 6) },
-            { name: 'Căn bậc hai, Căn bậc ba & Rút gọn biểu thức', pct: Math.min(95, basePct - 2) },
-            { name: 'Hệ thức lượng tam giác vuông, Đường tròn & Tứ giác nội tiếp', pct: Math.min(92, basePct + 3) },
-            { name: 'Thống kê tần số ghép nhóm & Xác suất biến cố', pct: Math.min(94, basePct + 4) },
-            { name: 'Hình trụ, Hình nón, Hình cầu & Toán thực tế', pct: Math.min(90, basePct - 4) }
+            { name: 'Hệ phương trình, Bất phương trình & PT bậc hai (Viète)', pct: hasHistory ? Math.min(98, basePct + 6) : 0 },
+            { name: 'Căn bậc hai, Căn bậc ba & Rút gọn biểu thức', pct: hasHistory ? Math.min(95, Math.max(0, basePct - 2)) : 0 },
+            { name: 'Hệ thức lượng tam giác vuông, Đường tròn & Tứ giác nội tiếp', pct: hasHistory ? Math.min(92, basePct + 3) : 0 },
+            { name: 'Thống kê tần số ghép nhóm & Xác suất biến cố', pct: hasHistory ? Math.min(94, basePct + 4) : 0 },
+            { name: 'Hình trụ, Hình nón, Hình cầu & Toán thực tế', pct: hasHistory ? Math.min(90, Math.max(0, basePct - 4)) : 0 }
         ];
 
         container.innerHTML = topics.map(t => `

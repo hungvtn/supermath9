@@ -2,7 +2,7 @@ import { mountThemeSwitcher } from '../scripts/theme-manager.js';
 import { mountStreakWidget } from '../scripts/streak-manager.js';
 import {
     getCurrentUser, registerUser, loginUser, logoutUser,
-    getLessonProgress, getExamHistory
+    getLessonProgress, getExamHistory, resetAllAppHistory
 } from '../scripts/auth-manager.js';
 
 const APP_ID = document.querySelector('meta[name="app-id"]')?.content || 'toan9';
@@ -140,6 +140,15 @@ document.getElementById('import-file').addEventListener('change', (e) => {
         }
     };
     reader.readAsText(file);
+});
+
+document.getElementById('reset-all-history-btn')?.addEventListener('click', async () => {
+    if (!confirm('Bạn có chắc muốn xóa toàn bộ lịch sử học tập, đề thi và chuỗi ngày về 0 để bắt đầu lại?')) return;
+    await resetAllAppHistory();
+    mountStreakWidget('#auth-streak-slot', APP_ID);
+    authMsg.className = 'auth-msg success';
+    authMsg.textContent = 'Đã xóa toàn bộ lịch sử sử dụng và đặt lại từ đầu!';
+    renderView();
 });
 
 renderView();

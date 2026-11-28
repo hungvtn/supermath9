@@ -1,21 +1,42 @@
+import asyncio
 import os
 import gc
 import json
 import mimetypes
 import streamlit as st
 import streamlit.components.v1 as components
-import tornado.web
-from tornado.routing import PathMatches, Rule
+
+try:
+    import tornado.web
+    from tornado.routing import PathMatches, Rule
+except ImportError:
+    tornado = None
+
+try:
+    from starlette.applications import Starlette
+    from starlette.routing import Route
+    from starlette.responses import Response, RedirectResponse
+except ImportError:
+    Starlette = None
+    Route = None
+    Response = None
+    RedirectResponse = None
+
 from server import (
     load_env, ask_gemini, handle_signup, handle_login,
     handle_get_progress, handle_save_progress, maybe_keepalive
 )
 
-st.set_page_config(page_title="SuperMath9 — Toán 9 GDPT 2018", page_icon="📐", layout="wide")
+APP_ID = 'toan9'
+ROUTE_STORAGE_KEY = 'superapp_route_toan9'
+DEFAULT_IFRAME_ROUTE = '/supermath/learn/'
+DEFAULT_REL_FILE = 'learn/index.html'
+
+st.set_page_config(page_title="SuperMath9 — Hỗ trợ học Toán 9 & Ôn thi vào lớp 10", page_icon="📐", layout="wide")
 
 ROOT_DIR = os.path.dirname(os.path.abspath(__file__))
 ENV_PATH = os.path.join(ROOT_DIR, '.env')
-BLOCKED_FILES = {'.env', '.env.example', 'server.py', 'app.py', '.gitignore'}
+BLOCKED_FILES = {'.env', '.env.example', 'server.py', 'app.py', '.gitignore', 'requirements.txt', 'supabase-schema.sql'}
 EXTRA_MIME = {
     '.js': 'application/javascript; charset=utf-8',
     '.mjs': 'application/javascript; charset=utf-8',
@@ -55,101 +76,177 @@ def _get_runtime_config():
     }
 
 
-class ApiHandler(tornado.web.RequestHandler):
-    def check_xsrf_cookie(self):
-        pass
+def _dispatch_api_get(subpath, get_arg, auth_header=''):
+    cfg = _get_runtime_config()
+    if subpath == 'status':
+        maybe_keepalive(cfg['supabase_url'], cfg['supabase_key'], force=False)
+        return 200, {
+            'cloudEnabled': bool(cfg['supabase_url'] and cfg['supabase_key']),
+            'aiEnabled': bool(cfg['gemini_key']),
+        }
+    if subpath == 'keepalive':
+        return maybe_keepalive(cfg['supabase_url'], cfg['supabase_key'], force=True)
+    if subpath == 'progress':
+        user_id = get_arg('user_id', '')
+        app_id = get_arg('app_id', APP_ID)
+        return handle_get_progress(cfg['supabase_url'], cfg['supabase_key'], auth_header, user_id=user_id, app_id=app_id)
+    return 404, {'error': 'Not found'}
 
-    def write_json(self, status, payload):
-        self.set_status(status)
-        self.set_header('Content-Type', 'application/json; charset=utf-8')
-        self.finish(json.dumps(payload, ensure_ascii=False))
 
-    def get(self, subpath=''):
-        cfg = _get_runtime_config()
-        if subpath == 'status':
-            maybe_keepalive(cfg['supabase_url'], cfg['supabase_key'], force=False)
-            return self.write_json(200, {
-                'cloudEnabled': bool(cfg['supabase_url'] and cfg['supabase_key']),
-                'aiEnabled': bool(cfg['gemini_key']),
-            })
-        if subpath == 'keepalive':
-            status, res = maybe_keepalive(cfg['supabase_url'], cfg['supabase_key'], force=True)
-            return self.write_json(status, res)
-        if subpath == 'progress':
-            user_id = self.get_argument('user_id', '')
-            app_id = self.get_argument('app_id', 'toan9')
+def _dispatch_api_post(subpath, raw_bytes, auth_header=''):
+    cfg = _get_runtime_config()
+    if subpath == 'ai/ask':
+        try:
+            payload = json.loads((raw_bytes or b'').decode('utf-8') or '{}')
+        except Exception:
+            payload = {}
+        return ask_gemini(cfg['gemini_key'], cfg['gemini_model'], payload)
+    if subpath == 'auth/signup':
+        return handle_signup(cfg['supabase_url'], cfg['supabase_key'], raw_bytes)
+    if subpath == 'auth/login':
+        return handle_login(cfg['supabase_url'], cfg['supabase_key'], raw_bytes)
+    if subpath == 'progress':
+        return handle_save_progress(cfg['supabase_url'], cfg['supabase_key'], auth_header, raw_bytes)
+    return 404, {'error': 'Not found'}
+
+
+def _resolve_static_file(rel_path, req_path, query_string=''):
+    clean = (rel_path or DEFAULT_REL_FILE).lstrip('/').replace('\\', '/')
+    if clean.endswith('/') or clean == '':
+        clean = os.path.join(clean, 'index.html')
+    clean_norm = clean.replace('\\', '/')
+    first_seg = clean_norm.split('/')[0]
+    if first_seg in BLOCKED_FILES or first_seg.startswith('.') or '/.' in clean_norm:
+        return 'not_found', None, None
+
+    full_path = os.path.abspath(os.path.join(ROOT_DIR, clean))
+    try:
+        inside = os.path.commonpath([ROOT_DIR, full_path]) == ROOT_DIR
+    except ValueError:
+        inside = False
+    if not inside or not os.path.exists(full_path):
+        return 'not_found', None, None
+
+    if os.path.isdir(full_path):
+        if not req_path.endswith('/'):
+            q = ('?' + query_string) if query_string else ''
+            return 'redirect', req_path + '/' + q, None
+        full_path = os.path.join(full_path, 'index.html')
+        if not os.path.exists(full_path):
+            return 'not_found', None, None
+
+    ext = os.path.splitext(full_path)[1].lower()
+    mime = EXTRA_MIME.get(ext) or mimetypes.guess_type(full_path)[0] or 'application/octet-stream'
+    return 'file', full_path, mime
+
+
+async def starlette_api_handler(request):
+    subpath = request.path_params.get('subpath', '')
+    auth = request.headers.get('Authorization', '')
+    if request.method == 'POST':
+        raw = await request.body()
+        status, res = await asyncio.to_thread(_dispatch_api_post, subpath, raw, auth)
+    else:
+        status, res = await asyncio.to_thread(
+            _dispatch_api_get, subpath, lambda k, d='': request.query_params.get(k, d), auth
+        )
+    return Response(json.dumps(res, ensure_ascii=False), status_code=status, media_type='application/json; charset=utf-8')
+
+
+async def starlette_static_handler(request):
+    rel_path = request.path_params.get('rel_path', '')
+    if not rel_path and not request.url.path.endswith('/'):
+        return RedirectResponse(DEFAULT_IFRAME_ROUTE, status_code=302)
+    kind, val, mime = _resolve_static_file(rel_path, request.url.path, request.url.query)
+    if kind == 'redirect':
+        return RedirectResponse(val, status_code=302)
+    if kind == 'not_found':
+        return Response('Not found', status_code=404)
+    if request.method == 'HEAD':
+        return Response(b'', status_code=200, media_type=mime)
+    with open(val, 'rb') as f:
+        data = f.read()
+    return Response(data, status_code=200, media_type=mime)
+
+
+def register_starlette_routes():
+    if Starlette is None or Route is None:
+        return False
+    registered = False
+    for obj in gc.get_objects():
+        if isinstance(obj, Starlette) and hasattr(obj, 'router') and hasattr(obj.router, 'routes'):
+            routes = obj.router.routes
+            routes[:] = [
+                r for r in routes
+                if getattr(getattr(r, 'endpoint', None), '__name__', '') not in ('starlette_api_handler', 'starlette_static_handler')
+            ]
+            routes[0:0] = [
+                Route('/supermath/{rel_path:path}', endpoint=starlette_static_handler, methods=['GET', 'HEAD']),
+                Route('/supermath', endpoint=starlette_static_handler, methods=['GET', 'HEAD']),
+                Route('/api/{subpath:path}', endpoint=starlette_api_handler, methods=['GET', 'POST']),
+            ]
+            registered = True
+    return registered
+
+
+if tornado is not None:
+    class ApiHandler(tornado.web.RequestHandler):
+        def check_xsrf_cookie(self):
+            pass
+
+        def write_json(self, status, payload):
+            self.set_status(status)
+            self.set_header('Content-Type', 'application/json; charset=utf-8')
+            self.finish(json.dumps(payload, ensure_ascii=False))
+
+        def get(self, subpath=''):
             auth = self.request.headers.get('Authorization', '')
-            status, res = handle_get_progress(cfg['supabase_url'], cfg['supabase_key'], auth, user_id=user_id, app_id=app_id)
-            return self.write_json(status, res)
-        return self.write_json(404, {'error': 'Not found'})
-
-    def post(self, subpath=''):
-        cfg = _get_runtime_config()
-        raw = self.request.body or b''
-        if subpath == 'ai/ask':
-            try:
-                payload = json.loads(raw.decode('utf-8') or '{}')
-            except Exception:
-                payload = {}
-            status, res = ask_gemini(cfg['gemini_key'], cfg['gemini_model'], payload)
+            status, res = _dispatch_api_get(subpath, self.get_argument, auth)
             return self.write_json(status, res)
 
-        if subpath == 'auth/signup':
-            status, res = handle_signup(cfg['supabase_url'], cfg['supabase_key'], raw)
-            return self.write_json(status, res)
-
-        if subpath == 'auth/login':
-            status, res = handle_login(cfg['supabase_url'], cfg['supabase_key'], raw)
-            return self.write_json(status, res)
-
-        if subpath == 'progress':
+        def post(self, subpath=''):
+            raw = self.request.body or b''
             auth = self.request.headers.get('Authorization', '')
-            status, res = handle_save_progress(cfg['supabase_url'], cfg['supabase_key'], auth, raw)
+            status, res = _dispatch_api_post(subpath, raw, auth)
             return self.write_json(status, res)
 
-        return self.write_json(404, {'error': 'Not found'})
-
-class SafeStaticHandler(tornado.web.RequestHandler):
-    def get(self, rel_path=''):
-        clean = (rel_path or 'learn/index.html').lstrip('/')
-        if clean.endswith('/') or clean == '':
-            clean = os.path.join(clean, 'index.html')
-        first_seg = clean.replace('\\', '/').split('/')[0]
-        if first_seg in BLOCKED_FILES or first_seg.startswith('.'):
-            self.set_status(404)
-            return self.finish('Not found')
-
-        full_path = os.path.abspath(os.path.join(ROOT_DIR, clean))
-        if not full_path.startswith(ROOT_DIR) or not os.path.exists(full_path):
-            self.set_status(404)
-            return self.finish('Not found')
-        if os.path.isdir(full_path):
-            if not self.request.path.endswith('/'):
-                q = ('?' + self.request.query) if self.request.query else ''
-                return self.redirect(self.request.path + '/' + q, permanent=False)
-            full_path = os.path.join(full_path, 'index.html')
-            if not os.path.exists(full_path):
+    class SafeStaticHandler(tornado.web.RequestHandler):
+        def get(self, rel_path=''):
+            if not rel_path and not self.request.path.endswith('/'):
+                return self.redirect(DEFAULT_IFRAME_ROUTE, permanent=False)
+            kind, val, mime = _resolve_static_file(rel_path, self.request.path, self.request.query)
+            if kind == 'redirect':
+                return self.redirect(val, permanent=False)
+            if kind == 'not_found':
                 self.set_status(404)
                 return self.finish('Not found')
+            self.set_header('Content-Type', mime)
+            with open(val, 'rb') as f:
+                self.finish(f.read())
 
-        ext = os.path.splitext(full_path)[1].lower()
-        mime = EXTRA_MIME.get(ext) or mimetypes.guess_type(full_path)[0] or 'application/octet-stream'
-        self.set_header('Content-Type', mime)
-        with open(full_path, 'rb') as f:
-            self.finish(f.read())
+    def register_tornado_routes():
+        registered = False
+        for obj in gc.get_objects():
+            if isinstance(obj, tornado.web.Application):
+                rules = obj.wildcard_router.rules
+                rules[:] = [r for r in rules if getattr(r.target, '__name__', '') not in ('ApiHandler', 'SafeStaticHandler')]
+                rules.insert(0, Rule(PathMatches(r'/supermath/(.*)'), SafeStaticHandler))
+                rules.insert(0, Rule(PathMatches(r'/supermath'), SafeStaticHandler))
+                rules.insert(0, Rule(PathMatches(r'/api/(.*)'), ApiHandler))
+                registered = True
+        return registered
+else:
+    def register_tornado_routes():
+        return False
 
-def register_tornado_routes():
-    for obj in gc.get_objects():
-        if isinstance(obj, tornado.web.Application):
-            rules = obj.wildcard_router.rules
-            rules[:] = [r for r in rules if getattr(r.target, '__name__', '') not in ('ApiHandler', 'SafeStaticHandler')]
-            rules.insert(0, Rule(PathMatches(r'/supermath/(.*)'), SafeStaticHandler))
-            rules.insert(0, Rule(PathMatches(r'/supermath'), SafeStaticHandler))
-            rules.insert(0, Rule(PathMatches(r'/api/(.*)'), ApiHandler))
-            return True
-    return False
 
-register_tornado_routes()
+def register_custom_routes():
+    ok_starlette = register_starlette_routes()
+    ok_tornado = register_tornado_routes()
+    return ok_starlette or ok_tornado
+
+
+register_custom_routes()
 
 st.markdown("""
 <style>
@@ -196,7 +293,7 @@ components.html(
     '<!DOCTYPE html><html><body style="margin:0;padding:0;width:100vw;height:100vh;height:100dvh;overflow:hidden;">'
     '<iframe id="app-frame" style="width:100%;height:100%;border:none;display:block;"></iframe>'
     '<script>(function(){'
-    'var KEY="superapp_route_toan9",DEF="/supermath/learn/",f=document.getElementById("app-frame");'
+    f'var KEY="{ROUTE_STORAGE_KEY}",DEF="{DEFAULT_IFRAME_ROUTE}",f=document.getElementById("app-frame");'
     'function getStore(){try{return window.parent.sessionStorage;}catch(e){return sessionStorage;}}'
     'function getHashRoute(){try{var m=(window.parent.location.hash||"").match(/[#&]r=([^&]+)/);return m?decodeURIComponent(m[1]):"";}catch(e){return "";}}'
     'function cleanRoute(p){return (p&&p.indexOf("/supermath/")===0)?p.replace(/([?&])mark=true(&|$)/,"$1").replace(/[?&]$/,""):"";}'
