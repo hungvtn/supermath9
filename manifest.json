@@ -1,0 +1,16 @@
+{
+  "name": "SuperMath9 — Học Toán 9 GDPT 2018",
+  "short_name": "SuperMath9",
+  "start_url": "/learn/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#10b981",
+  "description": "Nền tảng học Toán 9 GDPT 2018 tích hợp Lab 3D, Đồ thị động, Vẽ hình SVG 2 giai đoạn và 60 đề thi tuyển sinh vào 10.",
+  "icons": [
+    {
+      "src": "/learn/assets/images/math-logo.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

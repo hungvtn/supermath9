@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hướng dẫn sử dụng — SuperMath9</title>
+    <link rel="stylesheet" href="../styles/theme.css">
+    <style>
+        .top-bar { position:sticky; top:0; z-index:50; display:flex; align-items:center; justify-content:space-between; gap:14px; padding:14px 24px; background:var(--bg-surface); border-bottom:1px solid var(--border-color); box-shadow:var(--shadow-sm); }
+        .back-btn { display:inline-flex; align-items:center; gap:8px; padding:8px 14px; border-radius:var(--radius-full); background:var(--bg-surface-2); border:1px solid var(--border-color); color:var(--text-primary); text-decoration:none; font-weight:700; font-size:0.9rem; }
+        .guide-wrap { max-width:960px; margin:28px auto 60px; padding:0 20px; display:flex; flex-direction:column; gap:20px; }
+        .guide-hero { background:var(--bg-surface); border:1px solid var(--border-color); border-radius:var(--radius-lg); padding:26px; box-shadow:var(--shadow-md); }
+        .guide-hero h1 { font-size:1.55rem; font-weight:800; color:var(--primary); margin-bottom:8px; }
+        .guide-hero p { color:var(--text-secondary); line-height:1.6; }
+        .guide-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:16px; }
+        .guide-card { background:var(--bg-surface); border:1px solid var(--border-color); border-radius:var(--radius-md); padding:20px; box-shadow:var(--shadow-sm); display:flex; flex-direction:column; justify-content:space-between; gap:12px; }
+        .guide-card h2 { font-size:1.08rem; font-weight:800; color:var(--text-primary); margin-bottom:6px; }
+        .guide-card p { font-size:0.9rem; color:var(--text-secondary); line-height:1.55; }
+        .guide-link { display:inline-flex; align-items:center; justify-content:center; padding:9px 14px; border-radius:var(--radius-sm); background:var(--primary-soft); color:var(--primary); font-weight:700; font-size:0.88rem; text-decoration:none; border:1px solid var(--primary); transition:all var(--transition); }
+        .guide-link:hover { background:var(--primary); color:var(--primary-contrast); }
+    </style>
+</head>
+<body>
+    <header class="top-bar">
+        <a class="back-btn" href="../learn/">← Trang chủ Học</a>
+        <div style="font-weight:800;font-size:1.1rem;">📘 Hướng dẫn sử dụng</div>
+        <div id="guide-theme-slot"></div>
+    </header>
+    <main class="guide-wrap">
+        <section class="guide-hero">
+            <h1 id="guide-title">Hướng dẫn sử dụng SuperMath9 (Toán 9 GDPT 2018)</h1>
+            <p id="guide-desc">Nền tảng học tập &amp; luyện thi trực tuyến chuẩn Chương trình Giáo dục Phổ thông 2018. Hỗ trợ học mọi lúc trên máy tính và điện thoại, lưu tiến trình &amp; chuỗi Streak liên tục.</p>
+        </section>
+
+        <section class="guide-grid" id="guide-cards">
+            <article class="guide-card">
+                <div>
+                    <h2>1. Học Lý thuyết &amp; Bài tập SGK</h2>
+                    <p>Toàn bộ bài học đã được mở khóa. Khi trả lời sai, bạn vẫn xem được ngay đáp án đúng màu xanh, giải thích từng bước và hình vẽ minh họa 2 giai đoạn. Nếu thoát giữa chừng, hệ thống tự lưu để bạn học tiếp.</p>
+                </div>
+                <a class="guide-link" href="../learn/">Mở trang Học bài →</a>
+            </article>
+            <article class="guide-card">
+                <div>
+                    <h2>2. Phòng Lab 3D Tương tác</h2>
+                    <p>Xoay 360°, phóng to/thu nhỏ và kéo thanh trượt thay đổi kích thước mô hình 3D trực quan, kèm liên kết trực tiếp tới bài học SGK tương ứng.</p>
+                </div>
+                <a class="guide-link" href="../learn/3d-lab/">Mở Phòng Lab 3D →</a>
+            </article>
+            <article class="guide-card">
+                <div>
+                    <h2>3. Studio Đồ thị Động</h2>
+                    <p>Khảo sát đồ thị động theo thời gian thực với thanh trượt tham số, tự động tìm điểm đặc biệt và liên hệ bài học SGK.</p>
+                </div>
+                <a class="guide-link" href="../learn/graph-studio/">Mở Đồ thị động →</a>
+            </article>
+            <article class="guide-card">
+                <div>
+                    <h2>4. Bộ Đề thi &amp; Đánh giá tiến trình</h2>
+                    <p>Luyện tập bộ đề thi chia 5 kỳ thi (GK1, CK1, GK2, CK2, Tổng ôn thi), tự động chấm điểm, lưu lịch sử, khôi phục bài thi đang làm dở và đánh giá tiến trình.</p>
+                </div>
+                <a class="guide-link" id="exam-nav-link" href="../exercise/">Mở Kho Đề thi →</a>
+            </article>
+            <article class="guide-card">
+                <div>
+                    <h2>5. Bảng Dự đoán điểm &amp; Phân tích</h2>
+                    <p>Phân tích kết quả học tập, dự đoán điểm thi và gợi ý chuyên đề trọng tâm cần ôn luyện thêm.</p>
+                </div>
+                <a class="guide-link" href="../exercise/analytics/">Xem Dự đoán điểm →</a>
+            </article>
+            <article class="guide-card">
+                <div>
+                    <h2>6. Tài khoản, Chuỗi Streak &amp; 10 Giao diện</h2>
+                    <p>Đăng ký/đăng nhập để lưu tiến trình học tập, điểm số và chuỗi ngày học (🔥 Streak) trực tuyến, hoặc xuất/nhập tệp sao lưu cá nhân. Đổi 10 giao diện Sáng/Tối ở góc trên.</p>
+                </div>
+                <a class="guide-link" href="../auth/">Mở Tài khoản &amp; Streak →</a>
+            </article>
+            <article class="guide-card">
+                <div>
+                    <h2>7. Gia sư AI Hỏi–Đáp Thông minh</h2>
+                    <p>Hỏi đáp bài tập Toán 9 theo từng bước, chụp ảnh đề bài trực tiếp bằng camera hoặc tải ảnh lên để nhận gợi ý tư duy và công thức SGK.</p>
+                </div>
+                <a class="guide-link" href="../ai-tutor/">Mở Gia sư AI →</a>
+            </article>
+        </section>
+
+        <section class="guide-hero">
+            <h2 style="font-size:1.15rem;font-weight:800;margin-bottom:8px;">8. Mẹo học hiệu quả &amp; Giữ chuỗi Streak mỗi ngày</h2>
+            <p><strong>• Học đều mỗi ngày:</strong> Hoàn thành ít nhất 1 bài học, 1 bài tập hoặc hỏi đáp cùng Gia sư AI để duy trì chuỗi 🔥 Streak và tích lũy XP.<br>
+               <strong>• Ôn tập trọng tâm:</strong> Làm đề tổng hợp theo từng học kì và dùng nút <em>Xem lại lỗi sai</em> ngay sau khi nộp bài để khắc phục lỗ hổng kiến thức.</p>
+        </section>
+    </main>
+    <script type="module">
+        import { mountThemeSwitcher } from "../scripts/theme-manager.js";
+        mountThemeSwitcher('#guide-theme-slot');
+    </script>
+</body>
+</html>

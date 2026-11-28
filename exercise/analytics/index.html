@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bảng Phân Tích Năng Lực &amp; Dự Đoán Điểm Vào 10 — SuperMath9</title>
+    <link rel="stylesheet" href="../../styles/theme.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="../index.html" class="back-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            <span>Kho Đề Thi</span>
+        </a>
+        <div class="analytics-title">📊 Bảng Phân Tích Năng Lực Học Tập & Dự Đoán Điểm Thi</div>
+        <div style="font-size: 0.85rem; color: #64748b; font-weight: 600;">Chuẩn GDPT 2018</div>
+    </header>
+
+    <main class="dashboard-container">
+        <!-- Hero Prediction Card -->
+        <div class="hero-prediction-card">
+            <div class="pred-left">
+                <h2>🔮 Dự Đoán Khoảng Điểm Tuyển Sinh Vào Lớp 10 (2026):</h2>
+                <div class="pred-score" id="predScoreVal">--- điểm</div>
+                <div class="pred-advice" id="predAdviceMsg">Đang phân tích dữ liệu làm bài...</div>
+            </div>
+            <div style="text-align: right; opacity: 0.85; font-size: 0.88rem;">
+                <div>Dựa trên mô hình hồi quy thống kê</div>
+                <div>Hiệu chuẩn theo 60+ đề Toán 9 chuẩn GDPT 2018</div>
+            </div>
+        </div>
+
+        <!-- Charts Grid -->
+        <div class="charts-grid">
+            <!-- 6 Competencies Radar -->
+            <div class="chart-card">
+                <h3>🕸️ Biểu Đồ Radar 6 Trụ Cột Năng Lực Toán Học</h3>
+                <div class="radar-wrapper">
+                    <canvas id="radarCanvas" width="340" height="300"></canvas>
+                </div>
+            </div>
+
+            <!-- Topic Mastery Bars -->
+            <div class="chart-card">
+                <h3>📈 Tỷ Lệ Nắm Vững Kiến Thức Theo 5 Chuyên Đề</h3>
+                <div class="topics-bar-list" id="topicBarsList">
+                    <!-- Dynamically loaded -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="../../scripts/theme-manager.js"></script>
+    <script src="analytics.js"></script>
+</body>
+</html>

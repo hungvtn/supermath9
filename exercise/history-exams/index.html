@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xem lại bài thi — SuperMath9</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="screen">
+        <header class="top-section">
+            <button type="button" class="turn-back" onclick="document.location.href = '../';">
+                <img src="../contest/assets/images/turn-back.svg" alt="Quay lại">
+                <span>Quay lại</span>
+            </button>
+            <div class="point time"></div>
+            <div id="history-theme-slot"></div>
+        </header>
+        <main class="exam">
+            <div class="part-title">Thông tin bài thi</div>
+            <div class="info-card">
+                <div class="name-exam"></div>
+                <div class="time-exam"></div>
+            </div>
+            <div class="part-title">I. Trắc nghiệm lựa chọn</div>
+            <div class="multiple-choice"></div>
+
+            <div class="part2-title">II. Tự luận trả lời ngắn</div>
+            <div class="constructed-response"></div>
+        </main>
+    </div>
+
+    <script type="module" src="../../scripts/theme-manager.js"></script>
+    <script type="module" src="history-exam.js"></script>
+</body>
+</html>

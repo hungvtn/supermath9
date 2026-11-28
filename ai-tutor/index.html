@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="app-id" content="toan9">
+    <title>Gia sư AI Toán 9 — SuperMath9</title>
+    <link rel="stylesheet" href="../styles/theme.css">
+    <style>
+        body {
+            background: var(--bg-app);
+            color: var(--text-primary);
+            font-family: var(--font-sans);
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .ai-header {
+            background: var(--bg-surface);
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            box-shadow: var(--shadow-sm);
+        }
+        .ai-h-left, .ai-h-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+        .back-btn {
+            display: inline-flex; align-items: center; gap: 6px;
+            background: var(--bg-surface-2); color: var(--text-primary);
+            border: 1px solid var(--border-color); text-decoration: none;
+            font-weight: 700; font-size: 0.88rem; padding: 7px 14px; border-radius: 10px;
+        }
+        .back-btn:hover { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); }
+        .ai-title { margin: 0; font-size: 1.15rem; font-weight: 800; color: var(--primary); }
+        .ai-status {
+            font-size: 0.8rem; font-weight: 700; padding: 5px 12px; border-radius: 999px;
+            border: 1px solid var(--border-color); background: var(--bg-surface-2);
+        }
+        .ai-status.ok { background: var(--success-soft); color: var(--success); border-color: var(--success); }
+        .ai-status.warn { background: var(--warning-soft); color: var(--text-primary); border-color: var(--warning); }
+
+        .ai-shell {
+            flex: 1;
+            max-width: 1200px;
+            width: 100%;
+            margin: 18px auto;
+            padding: 0 16px;
+            display: grid;
+            grid-template-columns: 330px 1fr;
+            gap: 18px;
+            align-items: start;
+        }
+        .ai-sidebar, .ai-main {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: 18px;
+            padding: 18px;
+            box-shadow: var(--shadow-md);
+        }
+        .ai-sidebar { display: flex; flex-direction: column; gap: 14px; }
+        .sec-lbl {
+            font-size: 0.78rem; font-weight: 800; text-transform: uppercase;
+            letter-spacing: 0.05em; color: var(--text-secondary); margin-bottom: 6px;
+        }
+        .mode-list { display: flex; flex-direction: column; gap: 8px; }
+        .mode-btn {
+            text-align: left; padding: 10px 12px; border-radius: 10px;
+            border: 1.5px solid var(--border-color); background: var(--bg-surface-2);
+            color: var(--text-primary); font-weight: 700; font-size: 0.88rem;
+            cursor: pointer; font-family: inherit;
+        }
+        .mode-btn.active { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); }
+        .sample-list { display: flex; flex-direction: column; gap: 7px; }
+        .sample-chip {
+            text-align: left; padding: 9px 11px; border-radius: 10px;
+            border: 1px solid var(--border-color); background: var(--bg-app);
+            color: var(--text-primary); font-size: 0.82rem; line-height: 1.4;
+            cursor: pointer; font-family: inherit;
+        }
+        .sample-chip:hover { border-color: var(--primary); background: var(--primary-soft); }
+
+        .ai-main { display: flex; flex-direction: column; gap: 14px; min-height: 540px; }
+        .chat-log {
+            flex: 1;
+            min-height: 360px;
+            max-height: 540px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            padding: 12px;
+            background: var(--bg-app);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+        }
+        .chat-empty {
+            margin: auto; text-align: center; max-width: 460px;
+            color: var(--text-secondary); font-size: 0.92rem; line-height: 1.55;
+        }
+        .msg-bubble {
+            padding: 12px 14px; border-radius: 12px; font-size: 0.92rem; line-height: 1.55;
+            border: 1px solid var(--border-color); max-width: 92%;
+        }
+        .msg-bubble.user { align-self: flex-end; background: var(--primary-soft); border-color: var(--primary); }
+        .msg-bubble.ai { align-self: flex-start; background: var(--bg-surface); }
+        .msg-head { display: flex; justify-content: space-between; gap: 12px; font-weight: 800; font-size: 0.8rem; color: var(--primary); margin-bottom: 4px; }
+        .msg-body code { background: var(--bg-surface-2); padding: 1px 5px; border-radius: 4px; font-size: 0.85em; }
+        .msg-img { display: block; max-width: 260px; max-height: 220px; border-radius: 10px; border: 1px solid var(--border-color); margin-bottom: 8px; object-fit: contain; background: #fff; }
+
+        .composer-wrap { display: flex; flex-direction: column; gap: 8px; }
+        .attach-bar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+        .attach-btn {
+            display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px;
+            border-radius: 10px; border: 1.5px solid var(--border-color);
+            background: var(--bg-surface-2); color: var(--text-primary);
+            font-weight: 700; font-size: 0.84rem; cursor: pointer; font-family: inherit;
+            transition: border-color .15s, background .15s;
+        }
+        .attach-btn:hover { border-color: var(--primary); background: var(--primary-soft); }
+        .attach-hint { font-size: 0.78rem; color: var(--text-secondary); }
+        .attach-hint code { background: var(--bg-surface-2); padding: 1px 4px; border-radius: 4px; }
+
+        .attach-preview {
+            display: none; align-items: center; gap: 10px; padding: 8px 10px;
+            border-radius: 10px; border: 1.5px dashed var(--primary); background: var(--primary-soft);
+        }
+        .attach-preview.show { display: flex; }
+        .attach-preview img { width: 56px; height: 56px; object-fit: cover; border-radius: 8px; border: 1px solid var(--border-color); background: #fff; }
+        .attach-meta { flex: 1; min-width: 0; font-size: 0.82rem; color: var(--text-primary); }
+        .attach-meta small { display: block; color: var(--text-secondary); font-size: 0.76rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .attach-remove {
+            padding: 5px 10px; border-radius: 8px; border: 1px solid var(--border-color);
+            background: var(--bg-surface); color: var(--text-primary);
+            font-weight: 700; font-size: 0.8rem; cursor: pointer; font-family: inherit;
+        }
+        .cam-notice {
+            display: none; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+            padding: 8px 12px; border-radius: 10px; border: 1px solid #f59e0b;
+            background: rgba(245, 158, 11, 0.12); color: var(--text-primary); font-size: 0.82rem;
+        }
+        .cam-notice.show { display: flex; }
+
+        .composer { display: flex; gap: 10px; align-items: flex-end; }
+        .composer textarea {
+            flex: 1; min-height: 56px; max-height: 140px; resize: vertical;
+            padding: 10px 12px; border-radius: 12px; border: 1.5px solid var(--border-color);
+            background: var(--bg-surface-2); color: var(--text-primary);
+            font-family: inherit; font-size: 0.92rem;
+        }
+        .composer button {
+            padding: 12px 18px; border-radius: 12px; border: none;
+            background: var(--primary); color: var(--primary-contrast);
+            font-weight: 800; font-size: 0.9rem; cursor: pointer; font-family: inherit;
+            white-space: nowrap;
+        }
+        .composer button:disabled { opacity: 0.6; cursor: wait; }
+
+        .cam-modal {
+            position: fixed; inset: 0; z-index: 9999; display: none;
+            align-items: center; justify-content: center;
+            background: rgba(15, 23, 42, 0.75); padding: 16px;
+        }
+        .cam-modal.open { display: flex; }
+        .cam-dialog {
+            width: 100%; max-width: 540px; background: var(--bg-surface);
+            border: 1px solid var(--border-color); border-radius: 16px; padding: 16px;
+            display: flex; flex-direction: column; gap: 12px; box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+        }
+        .cam-head { display: flex; align-items: center; justify-content: space-between; font-weight: 800; font-size: 1rem; }
+        .cam-video { width: 100%; max-height: 360px; border-radius: 12px; background: #0f172a; object-fit: cover; }
+        .cam-actions { display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap; }
+        .cam-btn-primary {
+            padding: 10px 16px; border-radius: 10px; border: none;
+            background: var(--primary); color: var(--primary-contrast);
+            font-weight: 800; cursor: pointer; font-family: inherit;
+        }
+        .cam-btn-sec {
+            padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border-color);
+            background: var(--bg-surface-2); color: var(--text-primary);
+            font-weight: 700; cursor: pointer; font-family: inherit;
+        }
+
+        @media (min-width: 901px) {
+            body { height: 100vh; height: 100dvh; overflow: hidden; }
+            .ai-header { padding: 10px 18px; flex-shrink: 0; }
+            .ai-shell {
+                flex: 1; min-height: 0; margin: 10px auto; gap: 14px;
+                grid-template-rows: minmax(0, 1fr); align-items: stretch; overflow: hidden;
+            }
+            .ai-sidebar { height: 100%; max-height: 100%; min-height: 0; padding: 14px; gap: 10px; overflow-y: auto; }
+            .ai-main { height: 100%; min-height: 0; padding: 14px; gap: 10px; overflow: hidden; }
+            .chat-log { flex: 1; min-height: 0; max-height: none; }
+            .composer textarea { min-height: 44px; max-height: 96px; padding: 8px 12px; }
+        }
+
+        @media (max-width: 900px) {
+            .ai-shell { grid-template-columns: 1fr; }
+            .composer { flex-direction: column; align-items: stretch; }
+        }
+    </style>
+</head>
+<body>
+    <header class="ai-header">
+        <div class="ai-h-left">
+            <a class="back-btn" href="../learn/">← Quay lại Học bài</a>
+            <h1 class="ai-title">🤖 Gia sư AI Toán 9 (GDPT 2018)</h1>
+        </div>
+        <div class="ai-h-right">
+            <span id="ai-status-badge" class="ai-status">Đang kiểm tra...</span>
+            <div id="ai-theme-slot"></div>
+        </div>
+    </header>
+
+    <main class="ai-shell">
+        <aside class="ai-sidebar">
+            <div id="ai-streak-slot"></div>
+            <div>
+                <div class="sec-lbl">Chế độ hỗ trợ</div>
+                <div class="mode-list">
+                    <button type="button" class="mode-btn active" data-mode="steps">📝 Giải thích từng bước</button>
+                    <button type="button" class="mode-btn" data-mode="hint">💡 Gợi ý hướng tư duy</button>
+                    <button type="button" class="mode-btn" data-mode="formula">📘 Tóm tắt công thức SGK</button>
+                </div>
+            </div>
+            <div>
+                <div class="sec-lbl">Câu hỏi gợi ý SGK Toán 9</div>
+                <div class="sample-list" id="sample-chips"></div>
+            </div>
+        </aside>
+
+        <section class="ai-main">
+            <div class="chat-log" id="chat-log">
+                <div class="chat-empty">
+                    <strong>Chào mừng bạn đến với Gia sư AI!</strong><br>
+                    Hãy nhập bài toán, <strong>chụp ảnh / chọn ảnh đề bài</strong> (hoặc dán <code>Ctrl+V</code>), hay bấm vào gợi ý bên trái để Gia sư AI phân tích và hướng dẫn từng bước.
+                </div>
+            </div>
+            <div class="composer-wrap">
+                <div class="attach-preview" id="attach-preview">
+                    <img id="attach-thumb" alt="Xem trước ảnh đề bài">
+                    <div class="attach-meta">
+                        <strong id="attach-name">Ảnh đề bài đã đính kèm</strong>
+                        <small id="attach-info"></small>
+                    </div>
+                    <button type="button" class="attach-remove" id="attach-clear-btn">✕ Xóa ảnh</button>
+                </div>
+                <div class="cam-notice" id="cam-notice" role="status">
+                    <span id="cam-notice-text"></span>
+                    <div style="display:flex;gap:6px;">
+                        <button type="button" class="attach-remove" id="cam-notice-pick">📁 Chọn / Chụp từ thiết bị</button>
+                        <button type="button" class="attach-remove" id="cam-notice-close">✕</button>
+                    </div>
+                </div>
+                <div class="attach-bar">
+                    <button type="button" class="attach-btn" id="ai-camera-btn">📷 Chụp ảnh</button>
+                    <button type="button" class="attach-btn" id="ai-upload-btn">🖼️ Chọn ảnh</button>
+                    <span class="attach-hint">Hoặc dán ảnh đề bài trực tiếp (<code>Ctrl+V</code>)</span>
+                    <input type="file" id="ai-file-input" accept="image/*" hidden>
+                    <input type="file" id="ai-camera-fallback" accept="image/*" capture="environment" hidden>
+                </div>
+                <div class="composer">
+                    <textarea id="ai-question-input" placeholder="Nhập câu hỏi Toán 9 hoặc ghi chú thêm cho ảnh đề bài... (Nhấn Enter để gửi)"></textarea>
+                    <button type="button" id="ai-send-btn">Hỏi Gia sư AI →</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="cam-modal" id="cam-modal" aria-hidden="true">
+        <div class="cam-dialog" role="dialog" aria-modal="true" aria-label="Chụp ảnh đề bài">
+            <div class="cam-head">
+                <span>📷 Chụp ảnh đề bài</span>
+                <button type="button" class="attach-remove" id="cam-close-btn">✕ Đóng</button>
+            </div>
+            <video class="cam-video" id="cam-video" autoplay playsinline muted></video>
+            <div class="cam-actions">
+                <button type="button" class="cam-btn-sec" id="cam-fallback-btn">📁 Chọn tệp ảnh</button>
+                <button type="button" class="cam-btn-primary" id="cam-snap-btn">📸 Chụp &amp; Đính kèm</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="ai-tutor.js"></script>
+</body>
+</html>

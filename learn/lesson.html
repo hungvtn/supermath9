@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luyện tập — SuperMath9</title>
+    <link rel="stylesheet" href="styles/lesson.css">
+</head>
+<body>
+    <div class="top-section">
+        <a class="exit-btn" href="./" title="Quay lại danh sách bài học">✕</a>
+        <div class="progress-container">
+            <div class="progress-bar"></div>
+        </div>
+    </div>
+    <div class="content">
+        <div class="question"></div>
+        <div class="options-container"></div>
+        <div class="explain"></div>
+    </div>
+    <div class="bottom-section">
+        <div class="check-btn">Kiểm tra</div>
+        <div class="continue-btn">Tiếp tục</div>
+    </div>
+    <script type="module">
+        import { LESSONS_ALL } from "./data/lessons-all.js";
+        import { updateProgressBar, showWrongAnswerFeedback, finishUnitLesson } from "./utils/util.js";
+        import { saveResumeLesson, clearResumeLesson, getResumeLesson } from "../scripts/session-state.js";
+        import { formatMathText, normalizeMathText } from "../scripts/math-formatter.js";
+
+        const params = new URLSearchParams(window.location.search);
+        const unitId = params.get('unit') || '1';
+        const levelId = params.get('level') || '1';
+        const key = `${unitId}-${levelId}`;
+        const questions = LESSONS_ALL[key] || LESSONS_ALL['1-1'] || [];
+
+        const maxPoint = questions.length;
+        let point = 0;
+        let lesson = [...questions];
+        const wrongSet = new Set();
+
+        // Restore in-progress lesson if user exited halfway
+        const saved = getResumeLesson('toan9');
+        if (saved && saved.key === key && Array.isArray(saved.remainingIndices) && saved.remainingIndices.length > 0) {
+            point = saved.point || 0;
+            lesson = saved.remainingIndices.map(i => questions[i]).filter(Boolean);
+            (saved.wrongIndices || []).forEach(i => { if (questions[i]) wrongSet.add(questions[i]); });
+            updateProgressBar(point, maxPoint);
+        }
+
+        function persistHalfway() {
+            const remainingIndices = lesson.map(q => questions.indexOf(q)).filter(i => i >= 0);
+            const wrongIndices = Array.from(wrongSet).map(q => questions.indexOf(q)).filter(i => i >= 0);
+            saveResumeLesson('toan9', { key, unitId, levelId, point, maxPoint, remainingIndices, wrongIndices });
+        }
+
+        function displayQuestion() {
+            if (lesson.length === 0) {
+                clearResumeLesson('toan9');
+                finishUnitLesson(Math.max(0, maxPoint - wrongSet.size), maxPoint, unitId, levelId);
+                return;
+            }
+            persistHalfway();
+
+            const { question, answers, explain } = lesson[0];
+            const correctAnswer = answers[0];
+            const shuffledAnswers = [...answers].sort(() => Math.random() - 0.5);
+
+            const questionElement = document.querySelector('.question');
+            const optionsContainer = document.querySelector('.options-container');
+            const explainElement = document.querySelector('.explain');
+            const checkButton = document.querySelector('.check-btn');
+            const continueButton = document.querySelector('.continue-btn');
+
+            questionElement.innerHTML = formatMathText(question);
+            optionsContainer.innerHTML = '';
+            explainElement.innerHTML = '';
+            explainElement.classList.remove('has-content');
+            continueButton.classList.add('hide');
+
+            let selectedOption = null;
+            shuffledAnswers.forEach(answer => {
+                const option = document.createElement('div');
+                option.className = 'option';
+                option.dataset.rawAnswer = answer;
+                option.innerHTML = `<span class="opt-inner">${formatMathText(answer)}</span>`;
+                option.addEventListener('click', () => {
+                    if (selectedOption) selectedOption.classList.remove('selected');
+                    option.classList.add('selected');
+                    selectedOption = option;
+                });
+                optionsContainer.appendChild(option);
+            });
+
+            checkButton.replaceWith(checkButton.cloneNode(true));
+            const newCheckButton = document.querySelector('.check-btn');
+            newCheckButton.style.pointerEvents = 'auto';
+
+            newCheckButton.addEventListener('click', () => {
+                if (!selectedOption) {
+                    alert("Vui lòng chọn một đáp án!");
+                    return;
+                }
+                const rawSel = selectedOption.dataset.rawAnswer || '';
+                const isCorrect = rawSel === correctAnswer ||
+                                  normalizeMathText(rawSel) === normalizeMathText(correctAnswer);
+                selectedOption.classList.add(isCorrect ? 'correct' : 'wrong');
+
+                if (isCorrect) {
+                    point++;
+                    lesson.shift();
+                    updateProgressBar(point, maxPoint);
+                    explainElement.innerHTML = formatMathText(explain);
+                    if (explain && explain.trim()) explainElement.classList.add('has-content');
+                } else {
+                    const currentQuestion = lesson.shift();
+                    wrongSet.add(currentQuestion);
+                    lesson.push(currentQuestion);
+                    showWrongAnswerFeedback(optionsContainer, correctAnswer, explainElement, formatMathText(explain));
+                    explainElement.classList.add('has-content');
+                }
+                persistHalfway();
+
+                try {
+                    const audio = new Audio(`assets/sounds/${isCorrect}.mp3`);
+                    audio.play().catch(() => {});
+                } catch {}
+
+                optionsContainer.querySelectorAll('.option').forEach(opt => { opt.style.pointerEvents = 'none'; });
+                newCheckButton.style.pointerEvents = 'none';
+                continueButton.classList.remove('hide');
+            });
+        }
+
+        document.querySelector('.continue-btn').addEventListener('click', displayQuestion);
+        displayQuestion();
+    </script>
+</body>
+</html>

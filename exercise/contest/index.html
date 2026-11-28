@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phòng thi thử — SuperMath9</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="screen">
+        <header class="top-section">
+            <button type="button" class="turn-back" title="Thoát bài thi">
+                <img src="assets/images/turn-back.svg" alt="Thoát">
+                <span>Thoát</span>
+            </button>
+            <div class="point time">--:--:--</div>
+            <div class="top-actions">
+                <div id="contest-theme-slot"></div>
+                <button type="button" class="submit-btn" onclick="showAskForSubmit();">
+                    <img src="assets/images/submit-icon.svg" alt="">
+                    <span>Nộp bài</span>
+                </button>
+            </div>
+        </header>
+
+        <main class="exam">
+            <div class="part-title">I. Trắc nghiệm lựa chọn (12 câu × 0,25đ = 3,0 điểm)</div>
+            <div class="multiple-choice"></div>
+
+            <div class="part2-title">II. Tự luận trả lời ngắn (9 câu = 7,0 điểm)</div>
+            <div class="constructed-response"></div>
+        </main>
+
+        <div class="ask-for-submit modal-overlay hide">
+            <div class="background"></div>
+            <div class="ask-container">
+                <div class="ask">Bạn chắc chắn muốn nộp bài chứ?</div>
+                <div class="double-btn">
+                    <button type="button" class="continue" onclick="hideAskForSubmit();">Tiếp tục làm</button>
+                    <button type="button" class="submit" onclick="hideAskForSubmit(); submitExam();">Nộp bài</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="time-run-out modal-overlay hide">
+            <div class="background"></div>
+            <div class="notificate">Đã hết thời gian làm bài! Đang chấm điểm...</div>
+        </div>
+
+        <div class="cancel-exam modal-overlay hide">
+            <div class="background"></div>
+            <div class="ask-container">
+                <div class="ask">Bạn chắc chắn muốn thoát? Bài thi hiện tại sẽ bị hủy.</div>
+                <div class="double-btn">
+                    <button type="button" class="continue" onclick="hideCancelExam();">Tiếp tục làm</button>
+                    <button type="button" class="submit" onclick="hideCancelExam(); document.location.href = '../';">Thoát</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="scripts/contest.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="app-id" content="toan9">
+    <meta name="total-lessons" content="94">
+    <title>Tài khoản &amp; Tiến trình</title>
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+    <header class="top-section">
+        <a class="learn-link" href="../learn/">
+            <img src="../learn/assets/images/math-logo.svg" alt="Quay lại" style="border-radius:4px;">
+            <span>Học bài</span>
+        </a>
+        <h1>Tài khoản, Chuỗi Streak &amp; Tiến trình</h1>
+        <div id="auth-theme-slot"></div>
+    </header>
+
+    <main class="auth-container">
+        <div id="auth-streak-slot"></div>
+
+        <section id="auth-guest-view" class="auth-card">
+            <div class="auth-tabs">
+                <button type="button" class="auth-tab active" data-tab="login">Đăng nhập</button>
+                <button type="button" class="auth-tab" data-tab="register">Đăng ký</button>
+            </div>
+
+            <form id="login-form" class="auth-form">
+                <div class="field">
+                    <label for="login-email">Tên đăng nhập hoặc Email</label>
+                    <input id="login-email" type="text" autocomplete="username" required minlength="3" placeholder="nguyenvana9a hoặc hocsinh@gmail.com">
+                </div>
+                <div class="field">
+                    <label for="login-password">Mật khẩu</label>
+                    <input id="login-password" type="password" autocomplete="current-password" required placeholder="Tối thiểu 6 ký tự">
+                </div>
+                <button type="submit" class="primary-btn">Đăng nhập</button>
+            </form>
+
+            <form id="register-form" class="auth-form hide">
+                <div class="field">
+                    <label for="reg-name">Họ và tên</label>
+                    <input id="reg-name" type="text" required placeholder="Nguyễn Văn A">
+                </div>
+                <div class="field">
+                    <label for="reg-email">Tên đăng nhập hoặc Email</label>
+                    <input id="reg-email" type="text" autocomplete="username" required minlength="3" placeholder="nguyenvana9a (không dấu cách) hoặc email">
+                </div>
+                <div class="field">
+                    <label for="reg-password">Mật khẩu</label>
+                    <input id="reg-password" type="password" autocomplete="new-password" required minlength="6" placeholder="Tối thiểu 6 ký tự">
+                </div>
+                <button type="submit" class="primary-btn">Tạo tài khoản ngay</button>
+                <p class="muted-text" style="font-size:0.8rem;margin:4px 0 0;text-align:center;">Không cần xác nhận Email • Hỗ trợ tạo hàng nghìn tài khoản học sinh miễn phí</p>
+            </form>
+
+            <p id="auth-msg" class="auth-msg"></p>
+
+            <div class="guest-stats-wrap">
+                <div class="guest-stats-title">📊 Tiến trình hiện tại (Chế độ Khách)</div>
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <div class="stat-num" id="guest-stat-completed">0</div>
+                        <div class="stat-label">Bài học đã xong</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-num" id="guest-stat-avg-score">0.0</div>
+                        <div class="stat-label">Điểm TB bài học</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-num" id="guest-stat-exams">0</div>
+                        <div class="stat-label">Đề thi đã làm</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="auth-profile-view" class="auth-card hide">
+            <div class="profile-header">
+                <div>
+                    <h2 id="profile-name">Học sinh</h2>
+                    <p id="profile-email" class="muted-text"></p>
+                </div>
+                <button type="button" id="logout-btn" class="danger-btn">Đăng xuất</button>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-num" id="stat-completed">0</div>
+                    <div class="stat-label">Bài học đã hoàn thành</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-num" id="stat-avg-score">0.0</div>
+                    <div class="stat-label">Điểm TB bài học</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-num" id="stat-exams">0</div>
+                    <div class="stat-label">Đề thi đã làm</div>
+                </div>
+            </div>
+
+            <div class="backup-row">
+                <button type="button" id="export-btn" class="secondary-btn">⬇ Xuất sao lưu (.json)</button>
+                <label class="secondary-btn file-btn">
+                    ⬆ Nhập sao lưu (.json)
+                    <input type="file" id="import-file" accept=".json" hidden>
+                </label>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="auth.js"></script>
+</body>
+</html>
