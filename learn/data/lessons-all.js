@@ -1,4 +1,4 @@
-// Consolidated lessons database (94 levels)
+// Consolidated lessons database (94 levels — kèm hình vẽ dữ liệu SVG)
 export const LESSONS_ALL = {
   "1-1": [
     {
@@ -10,6 +10,24 @@ export const LESSONS_ALL = {
         "ax + b√y = c"
       ],
       "explain": "\n            Phương trình bậc nhất hai ẩn x và y là hệ thức dạng<br>\n            <p class=\"center-text highlight red\">ax + by = c</p>\n        "
+    },
+    {
+      "question": "Quan sát hai đường thẳng d₁ và d₂ biểu diễn tập nghiệm của một hệ phương trình bậc nhất hai ẩn trên lưới tọa độ hình vẽ bên. Cặp nghiệm (x; y) của hệ là:",
+      "answers": [
+        "(2; 1)",
+        "(1; 2)",
+        "(3; 1)",
+        "(2; 3)"
+      ],
+      "explain": "Nhìn trên lưới tọa độ Oxy, d₁ cắt d₂ tại điểm M(2; 1) nên nghiệm của hệ là (2; 1).",
+      "figure": {
+        "type": "linear_system_graph",
+        "params": {
+          "x0": 2,
+          "y0": 1,
+          "tag": "Đọc nghiệm hệ phương trình qua giao điểm M"
+        }
+      }
     },
     {
       "question": "Hệ thức nào <span class='highlight red'>không</span> là phương trình bậc nhất hai ẩn",
@@ -93,6 +111,24 @@ export const LESSONS_ALL = {
     }
   ],
   "1-2": [
+    {
+      "question": "Dựa vào giao điểm M của hai đường thẳng d₁, d₂ trên lưới tọa độ bên dưới, hệ phương trình có nghiệm duy nhất là:",
+      "answers": [
+        "(3; 2)",
+        "(2; 3)",
+        "(3; 1)",
+        "(1; 2)"
+      ],
+      "explain": "Chiếu điểm M xuống trục Ox được x = 3, chiếu sang trục Oy được y = 2 ⇒ (3; 2).",
+      "figure": {
+        "type": "linear_system_graph",
+        "params": {
+          "x0": 3,
+          "y0": 2,
+          "tag": "Đọc tọa độ giao điểm M(x; y)"
+        }
+      }
+    },
     {
       "question": "Giải hệ phương trình<br>{{SYS: 2x + y = 5 ;; 3x − y = 5}}<br>bằng phương pháp cộng đại số:",
       "answers": [
@@ -1294,6 +1330,25 @@ export const LESSONS_ALL = {
   ],
   "11-1": [
     {
+      "question": "Quan sát tam giác ABC vuông tại A gắn số đo hai cạnh trên hình vẽ bên. Tính tỉ số lượng giác sin(C).",
+      "answers": [
+        "3/5",
+        "4/5",
+        "3/4",
+        "5/3"
+      ],
+      "explain": "Từ hình vẽ: cạnh đối AB = 6 cm, cạnh huyền BC = 10 cm ⇒ sin(C) = AB / BC = 6/10 = 3/5.",
+      "figure": {
+        "type": "trig_right_triangle",
+        "params": {
+          "abLabel": "6 cm",
+          "bcLabel": "10 cm",
+          "acLabel": "?",
+          "tag": "Tam giác vuông gắn số đo cạnh"
+        }
+      }
+    },
+    {
       "question": "\n            Xét góc C của tam giác ABC vuông tại A (H.4.3). Hãy chỉ ra cạnh đối và cạnh kề của góc C.\n        ",
       "answers": [
         "Cạnh đối: AB<br>\n             Cạnh kề: AC",
@@ -1389,6 +1444,27 @@ export const LESSONS_ALL = {
     }
   ],
   "12-1": [
+    {
+      "question": "Một người quan sát đứng cách chân tháp như kích thước ghi trên hình vẽ bên. Chiều cao h của tháp (mét) bằng:",
+      "answers": [
+        "20 m",
+        "10 m",
+        "20√3 m",
+        "40 m"
+      ],
+      "explain": "Tam giác vuông cân do góc nâng = 45° ⇒ h = 20·tan(45°) = 20 m.",
+      "figure": {
+        "type": "trig_right_triangle",
+        "params": {
+          "mode": "height",
+          "base": 20,
+          "acLabel": "20 m",
+          "abLabel": "?",
+          "angleC": 45,
+          "tag": "Ứng dụng lượng giác đo chiều cao"
+        }
+      }
+    },
     {
       "question": "\n            Một chiếc thang dài 10 m được đặt nghiêng vào tường, đầu thang cách mặt đất 8 m. Hỏi chân thang cách chân tường bao xa?\n        ",
       "answers": [
@@ -1582,6 +1658,25 @@ export const LESSONS_ALL = {
   ],
   "14-1": [
     {
+      "question": "Từ điểm M nằm ngoài đường tròn (O), kẻ hai tiếp tuyến MA, MB với số đo bán kính và khoảng cách OM ghi trên hình vẽ bên. Độ dài đoạn MA là:",
+      "answers": [
+        "4 cm",
+        "5 cm",
+        "8 cm",
+        "2 cm"
+      ],
+      "explain": "Từ hình: OA = 3 cm, OM = 5 cm ⇒ MA = √(OM² − OA²) = √(5² − 3²) = 4 cm.",
+      "figure": {
+        "type": "circle_angle_chord",
+        "params": {
+          "mode": "tangent",
+          "R": 3,
+          "OM": 5,
+          "tag": "Hai tiếp tuyến & Bán kính đường tròn"
+        }
+      }
+    },
+    {
       "question": "\n            Trong đường tròn tâm O bán kính r = 6 cm, dây AB có độ dài là 8 cm. Hỏi khoảng cách từ trung điểm của dây AB đến tâm O là bao nhiêu?\n        ",
       "answers": [
         "√20 ≈ 4,47 cm",
@@ -1667,6 +1762,24 @@ export const LESSONS_ALL = {
     }
   ],
   "15-1": [
+    {
+      "question": "Diện tích phần hình quạt tròn tô màu (đọc góc ở tâm và bán kính trực tiếp trên hình bên) bằng:",
+      "answers": [
+        "12π cm²",
+        "6π cm²",
+        "36π cm²",
+        "24π cm²"
+      ],
+      "explain": "Từ hình: góc ở tâm n = 120°, bán kính R = 6 cm ⇒ S = π·6²·120/360 = 12π cm².",
+      "figure": {
+        "type": "circle_sector_shaded",
+        "params": {
+          "deg": 120,
+          "R": 6,
+          "tag": "Hình quạt tròn gắn góc & bán kính"
+        }
+      }
+    },
     {
       "question": "\n            Công thức tính độ dài C của đường tròn (O; R), với đường kính d = 2R là:\n        ",
       "answers": [
@@ -1972,6 +2085,24 @@ export const LESSONS_ALL = {
     }
   ],
   "18-1": [
+    {
+      "question": "Quan sát đồ thị Parabol (P): y = ax² đi qua điểm được đánh dấu trên lưới tọa độ như hình vẽ bên. Hệ số a bằng:",
+      "answers": [
+        "1",
+        "2",
+        "4",
+        "−1"
+      ],
+      "explain": "Từ hình vẽ: (P) đi qua điểm (2; 4) ⇒ 4 = a·2² ⇒ a = 1.",
+      "figure": {
+        "type": "parabola_line_grid",
+        "params": {
+          "a": 1,
+          "ptX": 2,
+          "tag": "Đọc tọa độ điểm thuộc Parabol (P)"
+        }
+      }
+    },
     {
       "question": "\n            Một vật rơi tự do và quãng đường chuyển động s được tính bằng công thức s = 4,9t². Nếu thời gian rơi t = 3 giây, tính quãng đường s mà vật đã rơi được.\n        ",
       "answers": [
@@ -2399,6 +2530,34 @@ export const LESSONS_ALL = {
   ],
   "22-1": [
     {
+      "question": "Biểu đồ cột bên dưới thống kê kết quả học lực của học sinh một lớp. Tỉ lệ phần trăm học sinh đạt loại Tốt là:",
+      "answers": [
+        "30%",
+        "25%",
+        "40%",
+        "15%"
+      ],
+      "explain": "Tổng số HS = 12 + 18 + 8 + 2 = 40. Số HS loại Tốt = 12 ⇒ (12/40)·100% = 30%.",
+      "figure": {
+        "type": "stat_bar_pie_chart",
+        "params": {
+          "labels": [
+            "Tốt",
+            "Khá",
+            "Đạt",
+            "Chưa đạt"
+          ],
+          "values": [
+            12,
+            18,
+            8,
+            2
+          ],
+          "tag": "Biểu đồ cột phân bố xếp loại"
+        }
+      }
+    },
+    {
       "question": "\n            Một nhóm học sinh đã khảo sát ý kiến về ý thức giữ gìn vệ sinh công cộng của các bạn trong trường với các mức đánh giá Tốt, Khá, Trung bình, Kém và thu được kết quả như sau:\n            Tốt, Trung bình, Tốt, Trung bình, Khá, Tốt, Khá, Tốt, Tốt, Khá, Trung bình, Kém, Khá, Tốt, Khá, Tốt, Trung bình, Khá, Tốt, Tốt, Tốt, Khá, Kém, Trung bình, Tốt, Khá, Tốt, Khá, Tốt, Khá, Khá.\n            Hãy xác định mức đánh giá nào chiếm ưu thế nhất từ bảng tần số.\n        ",
       "answers": [
         "Tốt",
@@ -2585,6 +2744,25 @@ export const LESSONS_ALL = {
   ],
   "27-1": [
     {
+      "question": "Cho đường tròn (O) với số đo góc ở tâm ghi trực tiếp trên hình vẽ bên. Số đo góc nội tiếp ∠ACB bằng:",
+      "answers": [
+        "55°",
+        "110°",
+        "35°",
+        "70°"
+      ],
+      "explain": "Góc ở tâm ∠AOB = 110° ⇒ góc nội tiếp cùng chắn cung AB bằng 110°/2 = 55°.",
+      "figure": {
+        "type": "circle_angle_chord",
+        "params": {
+          "mode": "central",
+          "central": 110,
+          "lblC": "?",
+          "tag": "Góc ở tâm & Góc nội tiếp"
+        }
+      }
+    },
+    {
       "question": "\n            Cho đường tròn (O) với các điểm A, B, C nằm trên đường tròn. Số đo của góc nội tiếp ∠ABC là 40°. Hãy tính số đo của cung AC.<br><br>\n            Áp dụng định lý góc nội tiếp để giải bài toán.\n        ",
       "answers": [
         "80°",
@@ -2692,6 +2870,24 @@ export const LESSONS_ALL = {
     }
   ],
   "29-1": [
+    {
+      "question": "Cho tứ giác ABCD nội tiếp đường tròn (O) có số đo góc A ghi trực tiếp trên hình vẽ bên. Số đo góc C bằng:",
+      "answers": [
+        "105°",
+        "75°",
+        "90°",
+        "115°"
+      ],
+      "explain": "Tổng hai góc đối của tứ giác nội tiếp bằng 180° ⇒ ∠C = 180° − 75° = 105°.",
+      "figure": {
+        "type": "circle_angle_chord",
+        "params": {
+          "mode": "cyclic",
+          "angA": 75,
+          "tag": "Tứ giác nội tiếp đường tròn (O)"
+        }
+      }
+    },
     {
       "question": "\n            Cho tam giác ABC có các đường cao BE, CF. Biết rằng ∠B = 60⁰, ∠C = 80⁰. Tính số đo góc ∠BFE.<br><br>\n            Áp dụng tính chất của tứ giác nội tiếp.\n        ",
       "answers": [
@@ -2821,6 +3017,25 @@ export const LESSONS_ALL = {
   ],
   "31-1": [
     {
+      "question": "Một hình trụ có bán kính đáy r và chiều cao h ghi trực tiếp trên hình vẽ bên. Thể tích khối trụ bằng:",
+      "answers": [
+        "80π cm³",
+        "40π cm³",
+        "20π cm³",
+        "160π cm³"
+      ],
+      "explain": "Từ hình: r = 4 cm, h = 5 cm ⇒ V = πr²h = π·4²·5 = 80π cm³.",
+      "figure": {
+        "type": "solid_3d_dims",
+        "params": {
+          "kind": "cylinder",
+          "r": 4,
+          "h": 5,
+          "tag": "Hình trụ gắn kích thước trực tiếp"
+        }
+      }
+    },
+    {
       "question": "\n            Một thùng nước có dạng hình trụ với chiều cao bằng 2 m và bán kính đáy bằng 0,6 m.  \n            Tính diện tích xung quanh của thùng nước. <br><br>\n        ",
       "answers": [
         "Diện tích xung quanh = 2,4π m²",
@@ -2896,6 +3111,25 @@ export const LESSONS_ALL = {
     }
   ],
   "32-1": [
+    {
+      "question": "Quan sát hình nón gắn kích thước bán kính đáy và độ dài đường sinh trực tiếp trên hình vẽ bên. Diện tích xung quanh hình nón bằng:",
+      "answers": [
+        "30π cm²",
+        "60π cm²",
+        "15π cm²",
+        "48π cm²"
+      ],
+      "explain": "Từ hình: r = 3 cm, l = 10 cm ⇒ Sxq = πrl = 30π cm².",
+      "figure": {
+        "type": "solid_3d_dims",
+        "params": {
+          "kind": "cone",
+          "r": 3,
+          "l": 10,
+          "tag": "Hình nón gắn r và đường sinh l"
+        }
+      }
+    },
     {
       "question": "\n            Người ta thấy rằng lượng sơn cần dùng để sơn kín một mặt cầu bán kính R bằng với lượng sơn cần dùng để sơn kín một hình tròn bán kính 2R (khi độ dày của lớp sơn như nhau) (H.10.24). Từ đó, em hãy dự đoán công thức tính diện tích mặt cầu bán kính R.<br><br>\n            <div class=\"container-img\">\n                <img src=\"assets/images/img1.png\">\n            </div>\n        ",
       "answers": [

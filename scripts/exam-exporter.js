@@ -25,6 +25,13 @@
                 if (window.formatMathText) return window.formatMathText(text);
                 return text;
             };
+            const figHtml = (q) => {
+                if (!q || !q.figure || typeof window.renderMath9FigureSvg !== 'function') return '';
+                const res = window.renderMath9FigureSvg(q.figure);
+                if (!res || !res.svg) return '';
+                const svgHtml = typeof res.svg === 'string' ? res.svg : res.svg.outerHTML;
+                return `<div class="print-fig-wrap">${svgHtml}</div>`;
+            };
 
             let p1Html = '';
             if (examData.part1 && examData.part1.length > 0) {
@@ -50,6 +57,7 @@
                     p1Html += `
                         <div class="question-block">
                             <div class="q-title"><strong>Câu ${idx + 1}.</strong> ${fmt(q.question)}</div>
+                            ${figHtml(q)}
                             ${choicesHtml}
                         </div>
                     `;
@@ -80,6 +88,7 @@
                     p2Html += `
                         <div class="question-block">
                             <div class="q-title"><strong>Câu ${idx + 1}.</strong> ${fmt(q.question)}</div>
+                            ${figHtml(q)}
                             ${itemsHtml}
                         </div>
                     `;
@@ -98,6 +107,7 @@
                     p3Html += `
                         <div class="question-block">
                             <div class="q-title"><strong>Câu ${idx + 1}.</strong> ${fmt(q.question)}</div>
+                            ${figHtml(q)}
                             <div class="short-answer-line"><em>Đáp án: ............................................................</em></div>
                         </div>
                     `;
@@ -190,10 +200,11 @@
 <head>
     <meta charset="UTF-8">
     <title>${code} - ${title}</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap">
     <style>
         @page { size: A4; margin: 15mm 15mm 15mm 15mm; }
         body {
-            font-family: 'Times New Roman', Times, serif;
+            font-family: 'Times New Roman', 'Noto Serif', Times, serif;
             font-size: 12pt;
             line-height: 1.35;
             color: #111;
@@ -201,6 +212,10 @@
             padding: 20px;
             background: #fff;
         }
+        .print-fig-wrap { margin: 6px 0 8px; max-width: 400px; }
+        .print-fig-wrap svg { width: 100%; height: auto; display: block; }
+        .print-fig-wrap svg text { font-family: 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif; }
+        .print-fig-wrap svg .math-var { font-family: 'Times New Roman', 'Noto Serif', Georgia, serif; font-style: italic; }
         .header-table {
             width: 100%;
             margin-bottom: 16px;

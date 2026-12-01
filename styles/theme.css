@@ -1,8 +1,10 @@
 /* SuperMath9 Design System — 10 Modern Themes (5 Light + 5 Dark) */
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
 :root {
     --font-sans: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    --font-vi-svg: 'Be Vietnam Pro', 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif;
+    --font-math-svg: 'Times New Roman', 'Noto Serif', 'Cambria Math', Georgia, serif;
     --radius-sm: 8px;
     --radius-md: 14px;
     --radius-lg: 20px;

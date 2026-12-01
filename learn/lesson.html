@@ -62,11 +62,12 @@
             }
             persistHalfway();
 
-            const { question, answers, explain } = lesson[0];
+            const { question, answers, explain, figure } = lesson[0];
             const correctAnswer = answers[0];
             const shuffledAnswers = [...answers].sort(() => Math.random() - 0.5);
 
             const questionElement = document.querySelector('.question');
+            questionElement.dataset.figureSpec = figure ? JSON.stringify(figure) : '';
             const optionsContainer = document.querySelector('.options-container');
             const explainElement = document.querySelector('.explain');
             const checkButton = document.querySelector('.check-btn');

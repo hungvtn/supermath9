@@ -1,4 +1,4 @@
-const CACHE_NAME = 'supermath-v2026';
+const CACHE_NAME = 'supermath-v2026-fig2';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', (event) => {

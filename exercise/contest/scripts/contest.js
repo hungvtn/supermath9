@@ -156,7 +156,7 @@ function submitExam() {
         const qData = questions1Data[idx];
         const exEl = card.querySelector('.explain');
         if (qData && exEl) {
-            const solCard = createGeometryCard(qData.question, qData.explain || '', true);
+            const solCard = createGeometryCard(qData.question, qData.explain || '', true, qData.figure || null);
             if (solCard) exEl.appendChild(solCard);
         }
     });
@@ -165,7 +165,7 @@ function submitExam() {
         const qData = questions2Data[idx];
         const exEl = card.querySelector('.explain');
         if (qData && exEl) {
-            const solCard = createGeometryCard(qData.question, qData.explain || '', true);
+            const solCard = createGeometryCard(qData.question, qData.explain || '', true, qData.figure || null);
             if (solCard) exEl.appendChild(solCard);
         }
     });
@@ -282,7 +282,7 @@ function createMultipleChoices() {
             <div class="explain hide-explain">${explain ? ('<strong>Giải thích:</strong><br>' + formatMathText(explain)) : ''}</div>
         `;
 
-        const geoCard = createGeometryCard(question, '', false);
+        const geoCard = createGeometryCard(question, '', false, questionGroup.figure || null);
         if (geoCard) card.querySelector('.geo-slot').appendChild(geoCard);
         container.appendChild(card);
     });
@@ -315,7 +315,7 @@ function createConstructedResponse() {
             <div class="explain hide-explain">${explain ? ('<strong>Giải thích:</strong><br>' + formatMathText(explain)) : ''}</div>
         `;
 
-        const geoCard = createGeometryCard(question, '', false);
+        const geoCard = createGeometryCard(question, '', false, questionGroup.figure || null);
         if (geoCard) card.querySelector('.geo-slot').appendChild(geoCard);
         container.appendChild(card);
     });

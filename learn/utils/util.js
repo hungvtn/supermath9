@@ -113,7 +113,12 @@ function initUnitEnhancer() {
         currentQuestionHtml = questionEl.innerHTML;
         if (!currentQuestionHtml.trim()) return;
 
-        const card = createGeometryCard(currentQuestionHtml, '', false);
+        let figSpec = null;
+        try {
+            figSpec = questionEl.dataset.figureSpec ? JSON.parse(questionEl.dataset.figureSpec) : null;
+        } catch (e) {}
+
+        const card = createGeometryCard(currentQuestionHtml, '', false, figSpec);
         if (card) {
             card.classList.add('initial-diagram');
             questionEl.insertAdjacentElement('afterend', card);
@@ -131,7 +136,12 @@ function initUnitEnhancer() {
         }
         explainEl.classList.add('has-content');
 
-        const card = createGeometryCard(currentQuestionHtml || questionEl.innerHTML, exHtml, true);
+        let figSpec = null;
+        try {
+            figSpec = questionEl.dataset.figureSpec ? JSON.parse(questionEl.dataset.figureSpec) : null;
+        } catch (e) {}
+
+        const card = createGeometryCard(currentQuestionHtml || questionEl.innerHTML, exHtml, true, figSpec);
         if (card) {
             explainEl.appendChild(card);
         }
