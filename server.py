@@ -39,13 +39,20 @@ ENV = load_env(os.path.join(ROOT_DIR, '.env'))
 SUPABASE_URL = ENV.get('SUPABASE_URL', '').rstrip('/')
 SUPABASE_ANON_KEY = ENV.get('SUPABASE_ANON_KEY', '')
 GEMINI_API_KEY = ENV.get('GEMINI_API_KEY', '').strip()
-GEMINI_MODEL = (ENV.get('GEMINI_MODEL', '') or 'gemini-2.5-flash').strip()
+GEMINI_MODEL = (ENV.get('GEMINI_MODEL', '') or 'gemini-3.1-pro-preview').strip()
 PORT = int(ENV.get('PORT', '8765') or 8765)
+
+ALLOWED_GEMINI_MODELS = (
+    'auto',
+    'gemini-3.1-pro-preview',
+    'gemini-3-flash-preview',
+    'gemini-2.5-flash',
+)
 
 def proxy_request(url, method='GET', headers=None, body=None):
     req = urllib.request.Request(url, data=body, headers=headers or {}, method=method)
     try:
-        with urllib.request.urlopen(req, timeout=45) as resp:
+        with urllib.request.urlopen(req, timeout=60) as resp:
             return resp.status, resp.read()
     except urllib.error.HTTPError as e:
         return e.code, e.read()
@@ -325,40 +332,82 @@ def ask_gemini(api_key, model, payload):
 
     system_text = (
         f"Bạn là Gia sư AI chuyên môn {subj_desc}. "
-        f"Trả lời bằng tiếng Việt súc tích, chuẩn kiến thức Sách giáo khoa Việt Nam. "
-        f"Hãy trình bày công thức sạch sẽ theo văn bản SGK (KHÔNG bọc số đơn giản hay phép tính cơ bản kiểu $1+1=2$ hoặc $2$ trong dấu $). "
-        f"Nếu có ảnh đề bài, hãy chép lại vắn tắt đề bài nhận diện được trước khi trình bày. "
+        f"Trả lời bằng tiếng Việt súc tích, tự nhiên như giáo viên trực tiếp hướng dẫn trên lớp; đi thẳng vào trọng tâm, không chào hỏi rườm rà hay câu sáo rỗng. "
+        f"Dùng chính xác 100% thuật ngữ SGK GDPT 2018 (ví dụ: viết đúng 'phương pháp cộng đại số', tuyệt đối không nhầm chữ; Hóa học dùng danh pháp IUPAC chuẩn). "
+        f"Trình bày công thức rõ ràng: KHÔNG dùng các môi trường LaTeX như \\begin{{cases}}, \\begin{{aligned}}, \\begin{{array}}, \\left\\{{; với hệ phương trình, viết gọn trong {{SYS: pt1 ;; pt2}} hoặc liệt kê từng phương trình trên từng dòng rõ ràng. "
+        f"KHÔNG bọc số đơn giản hay phép tính cơ bản kiểu $1+1=2$ hoặc $2$ trong dấu $. Hạn chế gạch ngang --- và tiêu đề ### thừa. "
+        f"Nếu có ảnh đề bài, chép vắn tắt đề bài nhận diện được rồi mới giải. "
         f"{mode_desc}"
     )
     req_body = json.dumps({
         'systemInstruction': {'parts': [{'text': system_text}]},
         'contents': [{'role': 'user', 'parts': parts}],
-        'generationConfig': {'temperature': 0.35, 'maxOutputTokens': 1800},
+        'generationConfig': {'temperature': 0.2, 'maxOutputTokens': 8192},
     }).encode('utf-8')
 
-    use_model = model or 'gemini-2.5-flash'
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{use_model}:generateContent"
-    status, body = proxy_request(
-        url,
-        'POST',
-        {'Content-Type': 'application/json; charset=utf-8', 'x-goog-api-key': api_key},
-        req_body,
-    )
-    try:
-        data = json.loads(body.decode('utf-8'))
-    except Exception:
-        return status, {'error': 'Phản hồi từ Gemini không hợp lệ.'}
+    req_model = str(payload.get('model') or 'auto').strip()
+    if req_model not in ALLOWED_GEMINI_MODELS:
+        req_model = 'auto'
 
-    if status >= 400:
-        msg = (data.get('error') or {}).get('message') or 'Lỗi kết nối Gemini API.'
-        return status, {'error': msg}
+    default_model = (model or 'gemini-3.1-pro-preview').strip()
+    if req_model == 'auto':
+        raw_candidates = [default_model, 'gemini-3.1-pro-preview', 'gemini-3-flash-preview', 'gemini-2.5-flash']
+    elif req_model == 'gemini-3.1-pro-preview':
+        raw_candidates = ['gemini-3.1-pro-preview', 'gemini-3-flash-preview', 'gemini-2.5-flash']
+    elif req_model == 'gemini-3-flash-preview':
+        raw_candidates = ['gemini-3-flash-preview', 'gemini-2.5-flash']
+    else:
+        raw_candidates = ['gemini-2.5-flash', 'gemini-3-flash-preview']
 
-    candidates = data.get('candidates') or []
-    parts = (((candidates[0] if candidates else {}).get('content') or {}).get('parts') or [])
-    answer = '\n'.join(str(p.get('text') or '') for p in parts).strip()
-    if not answer:
-        return 502, {'error': 'AI không trả về nội dung.'}
-    return 200, {'answer': answer, 'model': use_model}
+    candidate_models = []
+    for m in raw_candidates:
+        if m and m not in candidate_models:
+            candidate_models.append(m)
+
+    last_status = 502
+    last_error = 'Lỗi kết nối Gemini API.'
+    for idx, cand_model in enumerate(candidate_models):
+        has_next = idx < len(candidate_models) - 1
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{cand_model}:generateContent"
+        status, body = proxy_request(
+            url,
+            'POST',
+            {'Content-Type': 'application/json; charset=utf-8', 'x-goog-api-key': api_key},
+            req_body,
+        )
+        try:
+            data = json.loads(body.decode('utf-8'))
+        except Exception:
+            last_status, last_error = status, 'Phản hồi từ Gemini không hợp lệ.'
+            if has_next and status in (404, 429, 500, 502, 503):
+                continue
+            return last_status, {'error': last_error}
+
+        if status >= 400:
+            last_status = status
+            last_error = (data.get('error') or {}).get('message') or 'Lỗi kết nối Gemini API.'
+            if has_next and status in (404, 429, 500, 502, 503):
+                continue
+            return last_status, {'error': last_error}
+
+        candidates = data.get('candidates') or []
+        resp_parts = (((candidates[0] if candidates else {}).get('content') or {}).get('parts') or [])
+        visible_parts = [str(p.get('text') or '') for p in resp_parts if not p.get('thought')]
+        answer = '\n'.join(visible_parts).strip()
+        if not answer:
+            answer = '\n'.join(str(p.get('text') or '') for p in resp_parts).strip()
+        if not answer:
+            last_status, last_error = 502, 'AI không trả về nội dung.'
+            if has_next:
+                continue
+            return last_status, {'error': last_error}
+        return 200, {
+            'answer': answer,
+            'model': cand_model,
+            'fallback': cand_model != candidate_models[0],
+        }
+
+    return last_status, {'error': last_error}
 
 class SuperMath9Handler(SimpleHTTPRequestHandler):
     extensions_map = {

@@ -1290,8 +1290,18 @@ export function renderMath9FigureSvg(figureSpec) {
         case 'circle_altitude_orthocenter': return renderDataAltitudeOrthocenter(p);
         case 'solid_composite_real': return renderDataSolidCompositeReal(p);
         case 'prob_spinner_urn': return renderDataProbSpinnerUrn(p);
+        case 'vietjack_svg': return renderCustomVietJackSvg(p);
         default: return null;
     }
+}
+
+function renderCustomVietJackSvg(p = {}) {
+    if (!p.svg || typeof DOMParser === 'undefined') return null;
+    const doc = new DOMParser().parseFromString(String(p.svg), 'image/svg+xml');
+    const svgEl = doc.querySelector('svg');
+    if (!svgEl || doc.querySelector('parsererror')) return null;
+    if (!svgEl.getAttribute('class')) svgEl.setAttribute('class', 'geometry-svg');
+    return { title: p.tag || p.caption || 'Hình vẽ bài tập', svg: svgEl };
 }
 
 if (typeof window !== 'undefined') {
@@ -1321,7 +1331,7 @@ export function createGeometryCard(questionHtml, explainHtml = '', isSolution = 
     const titleStr = (isExplicitData && figureSpec.caption) ? figureSpec.caption : result.title;
     header.innerHTML = `
         <span class="geometry-badge">
-            ${isExplicitData ? '📊 Hình dữ liệu đề bài' : (isSolution ? '✨ Hình lời giải (vẽ thêm)' : '📐 Hình minh họa đề bài')} — ${titleStr}
+            ${isExplicitData ? '📊 Hình bài tập' : (isSolution ? '✨ Hình lời giải (vẽ thêm)' : '📐 Hình minh họa bài tập')} · ${titleStr}
         </span>
         <div class="geometry-actions">
             <button type="button" class="geometry-action-btn geo-zoom-btn">Phóng to</button>

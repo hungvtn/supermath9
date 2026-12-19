@@ -74,6 +74,14 @@
             cursor: pointer; font-family: inherit;
         }
         .mode-btn.active { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); }
+        .model-select {
+            width: 100%; padding: 9px 11px; border-radius: 10px;
+            border: 1.5px solid var(--border-color); background: var(--bg-surface-2);
+            color: var(--text-primary); font-weight: 700; font-size: 0.85rem;
+            font-family: inherit; cursor: pointer;
+        }
+        .model-select:focus { outline: none; border-color: var(--primary); }
+        .model-hint { font-size: 0.75rem; color: var(--text-secondary); margin-top: 5px; line-height: 1.35; }
         .sample-list { display: flex; flex-direction: column; gap: 7px; }
         .sample-chip {
             text-align: left; padding: 9px 11px; border-radius: 10px;
@@ -109,6 +117,17 @@
         .msg-bubble.ai { align-self: flex-start; background: var(--bg-surface); }
         .msg-head { display: flex; justify-content: space-between; gap: 12px; font-weight: 800; font-size: 0.8rem; color: var(--primary); margin-bottom: 4px; }
         .msg-body code { background: var(--bg-surface-2); padding: 1px 5px; border-radius: 4px; font-size: 0.85em; }
+        .msg-body .ai-p { margin: 0 0 8px 0; }
+        .msg-body .ai-p:last-child { margin-bottom: 0; }
+        .msg-body .ai-heading { margin: 12px 0 6px 0; font-size: 0.96rem; font-weight: 800; color: var(--primary); }
+        .msg-body .ai-divider { border: 0; border-top: 1px solid var(--border-color); margin: 10px 0; opacity: 0.7; }
+        .msg-body .ai-display-math {
+            text-align: center; margin: 8px 0; padding: 9px 14px;
+            background: var(--bg-surface-2); border-radius: 10px; overflow-x: auto;
+        }
+        .msg-body .ai-aligned-block { display: inline-flex; flex-direction: column; gap: 4px; text-align: left; }
+        .msg-body .ai-li { display: flex; align-items: baseline; gap: 8px; margin: 3px 0; padding-left: 4px; }
+        .msg-body .ai-li-bullet, .msg-body .ai-li-num { font-weight: 700; color: var(--primary); flex-shrink: 0; }
         .msg-img { display: block; max-width: 260px; max-height: 220px; border-radius: 10px; border: 1px solid var(--border-color); margin-bottom: 8px; object-fit: contain; background: #fff; }
 
         .composer-wrap { display: flex; flex-direction: column; gap: 8px; }
@@ -218,6 +237,16 @@
     <main class="ai-shell">
         <aside class="ai-sidebar">
             <div id="ai-streak-slot"></div>
+            <div>
+                <div class="sec-lbl">Mô hình AI</div>
+                <select id="ai-model-select" class="model-select" aria-label="Chọn mô hình Gia sư AI">
+                    <option value="auto">✨ Tự động (Ưu tiên Gemini 3.1 Pro)</option>
+                    <option value="gemini-3.1-pro-preview">🧠 Gemini 3.1 Pro (Chính xác tối đa)</option>
+                    <option value="gemini-3-flash-preview">⚡ Gemini 3 Flash Thinking (Nhanh &amp; Sâu)</option>
+                    <option value="gemini-2.5-flash">🚀 Gemini 2.5 Flash (Tốc độ cao)</option>
+                </select>
+                <div class="model-hint">Tự động chuyển sang Gemini 3 Flash Thinking nếu Pro hết hạn mức API.</div>
+            </div>
             <div>
                 <div class="sec-lbl">Chế độ hỗ trợ</div>
                 <div class="mode-list">

@@ -9,7 +9,7 @@
 
 ## Chạy trên máy (Local)
 - **1-Click (Windows):** Nhấn đúp `Chay-SuperMath9.bat` hoặc chạy `python server.py` → mở `http://127.0.0.1:8765`.
-- **Streamlit:** Chạy `streamlit run app.py` → mở `http://localhost:8501`.
+- **Streamlit:** Cần Streamlit `>=1.68.0` (đã khai báo trong `requirements.txt`); chạy `streamlit run app.py` → mở `http://localhost:8501`.
 
 ## Deploy GitHub & Streamlit Community Cloud
 1. Tải dự án lên GitHub (đã tối ưu `< 100` tệp tin, không commit `.env` nhờ `.gitignore`).

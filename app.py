@@ -4,7 +4,6 @@ import gc
 import json
 import mimetypes
 import streamlit as st
-import streamlit.components.v1 as components
 
 try:
     import tornado.web
@@ -30,7 +29,9 @@ from server import (
 APP_ID = 'toan9'
 ROUTE_STORAGE_KEY = 'superapp_route_toan9'
 DEFAULT_IFRAME_ROUTE = '/supermath/learn/'
+DEFAULT_REL_REDIRECT = 'learn/'
 DEFAULT_REL_FILE = 'learn/index.html'
+_ROUTES_TAG = f'supermath_v2_{APP_ID}'
 
 st.set_page_config(page_title="SuperMath9 — Hỗ trợ học Toán 9 & Ôn thi vào lớp 10", page_icon="📐", layout="wide")
 
@@ -44,6 +45,9 @@ EXTRA_MIME = {
     '.svg': 'image/svg+xml',
     '.json': 'application/json; charset=utf-8',
     '.html': 'text/html; charset=utf-8',
+    '.mp3': 'audio/mpeg',
+    '.wav': 'audio/wav',
+    '.ogg': 'audio/ogg',
 }
 
 _ENV_CACHE = {'mtime': None, 'data': {}}
@@ -72,7 +76,7 @@ def _get_runtime_config():
         'supabase_url': get_secret('SUPABASE_URL', env_dict).rstrip('/'),
         'supabase_key': get_secret('SUPABASE_ANON_KEY', env_dict),
         'gemini_key': get_secret('GEMINI_API_KEY', env_dict),
-        'gemini_model': get_secret('GEMINI_MODEL', env_dict) or 'gemini-2.5-flash',
+        'gemini_model': get_secret('GEMINI_MODEL', env_dict) or 'gemini-3.1-pro-preview',
     }
 
 
@@ -110,6 +114,15 @@ def _dispatch_api_post(subpath, raw_bytes, auth_header=''):
     return 404, {'error': 'Not found'}
 
 
+def _get_base_url_prefix():
+    try:
+        raw = st.config.get_option('server.baseUrlPath') or ''
+    except Exception:
+        raw = ''
+    clean = str(raw).strip('/')
+    return ('/' + clean) if clean else ''
+
+
 def _resolve_static_file(rel_path, req_path, query_string=''):
     clean = (rel_path or DEFAULT_REL_FILE).lstrip('/').replace('\\', '/')
     if clean.endswith('/') or clean == '':
@@ -130,7 +143,8 @@ def _resolve_static_file(rel_path, req_path, query_string=''):
     if os.path.isdir(full_path):
         if not req_path.endswith('/'):
             q = ('?' + query_string) if query_string else ''
-            return 'redirect', req_path + '/' + q, None
+            last_seg = req_path.rstrip('/').rsplit('/', 1)[-1]
+            return 'redirect', (f'{last_seg}/' if last_seg else './') + q, None
         full_path = os.path.join(full_path, 'index.html')
         if not os.path.exists(full_path):
             return 'not_found', None, None
@@ -141,6 +155,8 @@ def _resolve_static_file(rel_path, req_path, query_string=''):
 
 
 async def starlette_api_handler(request):
+    if request.method == 'OPTIONS':
+        return Response(b'', status_code=204)
     subpath = request.path_params.get('subpath', '')
     auth = request.headers.get('Authorization', '')
     if request.method == 'POST':
@@ -150,41 +166,60 @@ async def starlette_api_handler(request):
         status, res = await asyncio.to_thread(
             _dispatch_api_get, subpath, lambda k, d='': request.query_params.get(k, d), auth
         )
+    if request.method == 'HEAD':
+        return Response(b'', status_code=status, media_type='application/json; charset=utf-8')
     return Response(json.dumps(res, ensure_ascii=False), status_code=status, media_type='application/json; charset=utf-8')
 
 
 async def starlette_static_handler(request):
     rel_path = request.path_params.get('rel_path', '')
-    if not rel_path and not request.url.path.endswith('/'):
-        return RedirectResponse(DEFAULT_IFRAME_ROUTE, status_code=302)
+    if not rel_path:
+        q = ('?' + request.url.query) if request.url.query else ''
+        if request.url.path.endswith('/'):
+            return RedirectResponse(DEFAULT_REL_REDIRECT + q, status_code=302)
+        return RedirectResponse('supermath/' + DEFAULT_REL_REDIRECT + q, status_code=302)
     kind, val, mime = _resolve_static_file(rel_path, request.url.path, request.url.query)
     if kind == 'redirect':
         return RedirectResponse(val, status_code=302)
     if kind == 'not_found':
         return Response('Not found', status_code=404)
+    headers = {'Cache-Control': 'no-cache'} if str(mime).startswith('text/html') else {}
     if request.method == 'HEAD':
-        return Response(b'', status_code=200, media_type=mime)
+        return Response(b'', status_code=200, media_type=mime, headers=headers)
     with open(val, 'rb') as f:
         data = f.read()
-    return Response(data, status_code=200, media_type=mime)
+    return Response(data, status_code=200, media_type=mime, headers=headers)
 
 
 def register_starlette_routes():
     if Starlette is None or Route is None:
         return False
     registered = False
+    base_prefix = _get_base_url_prefix()
+    prefixes = ['']
+    if base_prefix and base_prefix not in prefixes:
+        prefixes.append(base_prefix)
     for obj in gc.get_objects():
         if isinstance(obj, Starlette) and hasattr(obj, 'router') and hasattr(obj.router, 'routes'):
-            routes = obj.router.routes
-            routes[:] = [
-                r for r in routes
+            if getattr(obj.router, '_supermath_routes_tag', None) == _ROUTES_TAG:
+                registered = True
+                continue
+            custom_routes = []
+            for pfx in prefixes:
+                custom_routes.extend([
+                    Route(f'{pfx}/supermath/{{rel_path:path}}', endpoint=starlette_static_handler, methods=['GET', 'HEAD']),
+                    Route(f'{pfx}/supermath', endpoint=starlette_static_handler, methods=['GET', 'HEAD']),
+                    Route(f'{pfx}/api/{{subpath:path}}', endpoint=starlette_api_handler, methods=['GET', 'POST', 'HEAD', 'OPTIONS']),
+                ])
+            kept = [
+                r for r in obj.router.routes
                 if getattr(getattr(r, 'endpoint', None), '__name__', '') not in ('starlette_api_handler', 'starlette_static_handler')
             ]
-            routes[0:0] = [
-                Route('/supermath/{rel_path:path}', endpoint=starlette_static_handler, methods=['GET', 'HEAD']),
-                Route('/supermath', endpoint=starlette_static_handler, methods=['GET', 'HEAD']),
-                Route('/api/{subpath:path}', endpoint=starlette_api_handler, methods=['GET', 'POST']),
-            ]
+            obj.router.routes = custom_routes + kept
+            try:
+                setattr(obj.router, '_supermath_routes_tag', _ROUTES_TAG)
+            except Exception:
+                pass
             registered = True
     return registered
 
@@ -212,8 +247,11 @@ if tornado is not None:
 
     class SafeStaticHandler(tornado.web.RequestHandler):
         def get(self, rel_path=''):
-            if not rel_path and not self.request.path.endswith('/'):
-                return self.redirect(DEFAULT_IFRAME_ROUTE, permanent=False)
+            if not rel_path:
+                q = ('?' + self.request.query) if self.request.query else ''
+                if self.request.path.endswith('/'):
+                    return self.redirect(DEFAULT_REL_REDIRECT + q, permanent=False)
+                return self.redirect('supermath/' + DEFAULT_REL_REDIRECT + q, permanent=False)
             kind, val, mime = _resolve_static_file(rel_path, self.request.path, self.request.query)
             if kind == 'redirect':
                 return self.redirect(val, permanent=False)
@@ -221,18 +259,36 @@ if tornado is not None:
                 self.set_status(404)
                 return self.finish('Not found')
             self.set_header('Content-Type', mime)
+            if str(mime).startswith('text/html'):
+                self.set_header('Cache-Control', 'no-cache')
             with open(val, 'rb') as f:
                 self.finish(f.read())
 
     def register_tornado_routes():
         registered = False
+        base_prefix = _get_base_url_prefix()
+        prefixes = ['']
+        if base_prefix and base_prefix not in prefixes:
+            prefixes.append(base_prefix)
         for obj in gc.get_objects():
             if isinstance(obj, tornado.web.Application):
-                rules = obj.wildcard_router.rules
-                rules[:] = [r for r in rules if getattr(r.target, '__name__', '') not in ('ApiHandler', 'SafeStaticHandler')]
-                rules.insert(0, Rule(PathMatches(r'/supermath/(.*)'), SafeStaticHandler))
-                rules.insert(0, Rule(PathMatches(r'/supermath'), SafeStaticHandler))
-                rules.insert(0, Rule(PathMatches(r'/api/(.*)'), ApiHandler))
+                if getattr(obj, '_supermath_routes_tag', None) == _ROUTES_TAG:
+                    registered = True
+                    continue
+                custom_rules = []
+                for pfx in prefixes:
+                    esc = __import__('re').escape(pfx)
+                    custom_rules.extend([
+                        Rule(PathMatches(rf'{esc}/supermath/(.*)'), SafeStaticHandler),
+                        Rule(PathMatches(rf'{esc}/supermath'), SafeStaticHandler),
+                        Rule(PathMatches(rf'{esc}/api/(.*)'), ApiHandler),
+                    ])
+                kept = [r for r in obj.wildcard_router.rules if getattr(r.target, '__name__', '') not in ('ApiHandler', 'SafeStaticHandler')]
+                obj.wildcard_router.rules = custom_rules + kept
+                try:
+                    setattr(obj, '_supermath_routes_tag', _ROUTES_TAG)
+                except Exception:
+                    pass
                 registered = True
         return registered
 else:
@@ -259,21 +315,24 @@ st.markdown("""
         padding: 0 !important;
         overflow: hidden !important;
     }
-    .block-container, [data-testid="stMainBlockContainer"] {
+    .block-container, [data-testid="stMainBlockContainer"],
+    [data-testid="stVerticalBlockBorderWrapper"], [data-testid="stVerticalBlock"] {
         padding: 0 !important;
         margin: 0 !important;
+        gap: 0 !important;
         max-width: 100% !important;
         width: 100% !important;
         height: 100vh !important;
         height: 100dvh !important;
         overflow: hidden !important;
     }
-    [data-testid="stVerticalBlock"] { gap: 0 !important; }
     [data-testid="stElementContainer"]:has(style):not(:has(iframe)),
     .element-container:has(style):not(:has(iframe)) { display: none !important; height: 0 !important; margin: 0 !important; padding: 0 !important; }
+    [data-testid="stLayoutWrapper"]:has(iframe),
     [data-testid="stElementContainer"]:has(iframe),
     .element-container:has(iframe),
     [data-testid="stHtml"],
+    [data-testid="stIframe"],
     [data-testid="stIFrame"],
     iframe {
         padding: 0 !important;
@@ -281,7 +340,7 @@ st.markdown("""
         width: 100% !important;
         height: 100vh !important;
         height: 100dvh !important;
-        min-height: 0 !important;
+        min-height: 100dvh !important;
         max-height: 100dvh !important;
         border: none !important;
         display: block !important;
@@ -289,16 +348,37 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-components.html(
+_CFG_BASE_JSON = json.dumps(_get_base_url_prefix())
+IFRAME_WRAPPER_HTML = (
     '<!DOCTYPE html><html><body style="margin:0;padding:0;width:100vw;height:100vh;height:100dvh;overflow:hidden;">'
     '<iframe id="app-frame" style="width:100%;height:100%;border:none;display:block;"></iframe>'
     '<script>(function(){'
-    f'var KEY="{ROUTE_STORAGE_KEY}",DEF="{DEFAULT_IFRAME_ROUTE}",f=document.getElementById("app-frame");'
+    f'var KEY={json.dumps(ROUTE_STORAGE_KEY)},DEF={json.dumps(DEFAULT_IFRAME_ROUTE)},CFG_BASE={_CFG_BASE_JSON},f=document.getElementById("app-frame");'
+    'function detectBase(){'
+    'if(CFG_BASE)return CFG_BASE;'
+    'var paths=[];'
+    'try{paths.push(window.parent.location.pathname||"");}catch(e){}'
+    'try{paths.push(new URL(document.baseURI).pathname||"");}catch(e){}'
+    'try{paths.push(window.location.pathname||"");}catch(e){}'
+    'for(var i=0;i<paths.length;i++){var p=paths[i];if(p==="/~/+"||p.indexOf("/~/+/")===0)return "/~/+";}'
+    'var hosts=[];'
+    'try{hosts.push(window.parent.location.hostname||"");}catch(e){}'
+    'try{hosts.push(window.location.hostname||"");}catch(e){}'
+    'for(var j=0;j<hosts.length;j++){if((hosts[j]||"").toLowerCase().endsWith(".streamlit.app"))return "/~/+";}'
+    'return "";'
+    '}'
+    'var BASE=detectBase();'
     'function getStore(){try{return window.parent.sessionStorage;}catch(e){return sessionStorage;}}'
     'function getHashRoute(){try{var m=(window.parent.location.hash||"").match(/[#&]r=([^&]+)/);return m?decodeURIComponent(m[1]):"";}catch(e){return "";}}'
-    'function cleanRoute(p){return (p&&p.indexOf("/supermath/")===0)?p.replace(/([?&])mark=true(&|$)/,"$1").replace(/[?&]$/,""):"";}'
+    'function cleanRoute(p){'
+    'if(!p)return "";'
+    'if(BASE&&p.indexOf(BASE+"/")===0)p=p.slice(BASE.length);'
+    'else if(p.indexOf("/~/+/")===0)p=p.slice(4);'
+    'if(p.indexOf("/supermath/")!==0)return "";'
+    'return p.replace(/([?&])mark=true(&|$)/,"$1").replace(/[?&]$/,"");'
+    '}'
     'var saved="";try{saved=cleanRoute(getHashRoute()||getStore().getItem(KEY)||"");}catch(e){}'
-    'f.src=saved||DEF;'
+    'f.src=BASE+(saved||DEF);'
     'function remember(){try{var loc=f.contentWindow&&f.contentWindow.location;if(!loc)return;'
     'var p=cleanRoute((loc.pathname||"")+(loc.search||"")+(loc.hash||""));if(!p)return;'
     'try{getStore().setItem(KEY,p);}catch(e){}'
@@ -307,7 +387,7 @@ components.html(
     '}catch(e){}}'
     'f.addEventListener("load",remember);setInterval(remember,350);'
     '})();</script>'
-    '</body></html>',
-    height=680,
-    scrolling=False
+    '</body></html>'
 )
+
+st.iframe(IFRAME_WRAPPER_HTML, width='stretch', height=800)

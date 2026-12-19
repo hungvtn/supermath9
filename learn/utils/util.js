@@ -2,6 +2,25 @@ import { mountThemeSwitcher } from "../../scripts/theme-manager.js";
 import { saveLessonResult } from "../../scripts/auth-manager.js";
 import { recordDailyActivity } from "../../scripts/streak-manager.js";
 import { createGeometryCard } from "./geometry-drawer.js";
+import { serializeMathForAI } from "../../scripts/math-formatter.js";
+
+const ANSWER_SOUNDS = {
+    true: new URL('../assets/sounds/true.mp3', import.meta.url).href,
+    false: new URL('../assets/sounds/false.mp3', import.meta.url).href
+};
+const _audioCache = {};
+export function playAnswerSound(isCorrect) {
+    try {
+        const key = isCorrect ? 'true' : 'false';
+        if (!_audioCache[key]) {
+            _audioCache[key] = new Audio(ANSWER_SOUNDS[key]);
+            _audioCache[key].preload = 'auto';
+        }
+        const a = _audioCache[key];
+        a.currentTime = 0;
+        a.play().catch(() => {});
+    } catch {}
+}
 
 export function updateProgressBar(point, maxPoint) {
     const progressBar = document.querySelector('.progress-bar');
@@ -58,7 +77,8 @@ export function showWrongAnswerFeedback(optionsContainer, correctAnswer, explain
     }
 
     if (explainElement) {
-        const qText = (document.querySelector('.question')?.innerText || '').trim().slice(0, 600);
+        const qEl = document.querySelector('.question');
+        const qText = serializeMathForAI(qEl?.dataset?.rawQuestion || qEl, 700);
         const aiUrl = `../ai-tutor/?q=${encodeURIComponent(qText)}`;
         const body = (explainHtml && explainHtml.trim())
             ? explainHtml

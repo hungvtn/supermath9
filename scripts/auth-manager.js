@@ -85,7 +85,7 @@ function compactExamHistory(list) {
     return recent.map((item) => {
         if (!item || typeof item !== 'object') return item;
         const slim = {};
-        ['id', 'examId', 'title', 'name', 'date', 'timestamp', 'score', 'totalScore', 'correct', 'total', 'duration', 'time', 'mode'].forEach((k) => {
+        ['id', 'examId', 'examCode', 'scope', 'listIdx', 'ord', 'title', 'origin', 'name', 'date', 'timestamp', 'point', 'score', 'totalScore', 'correct', 'total', 'duration', 'time', 'mode', 'docState', 'grading'].forEach((k) => {
             if (item[k] !== undefined) slim[k] = item[k];
         });
         return Object.keys(slim).length ? slim : item;
@@ -143,9 +143,19 @@ export function getCurrentUser() {
     return getSession();
 }
 
+export function resolveApiUrl(path) {
+    const clean = path.startsWith('/') ? path : `/${path}`;
+    if (typeof window === 'undefined') return clean;
+    const p = window.location.pathname || '';
+    const idx = p.indexOf('/supermath/');
+    if (idx > 0) return `${p.slice(0, idx)}${clean}`;
+    if (p === '/~/+' || p.startsWith('/~/+/')) return `/~/+${clean}`;
+    return clean;
+}
+
 export async function getServerStatus() {
     try {
-        const res = await fetch('/api/status');
+        const res = await fetch(resolveApiUrl('/api/status'));
         if (!res.ok) return { cloudEnabled: false, aiEnabled: false };
         return await res.json();
     } catch {
@@ -154,7 +164,7 @@ export async function getServerStatus() {
 }
 
 async function apiJson(path, opts = {}) {
-    const res = await fetch(path, opts);
+    const res = await fetch(resolveApiUrl(path), opts);
     const text = await res.text();
     let json = null;
     try { json = text ? JSON.parse(text) : null; } catch { json = null; }
@@ -212,7 +222,7 @@ export function flushPendingSync() {
     pendingSyncSession = null;
     if (!session || session.mode !== 'cloud' || !session.accessToken || session.expired) return false;
     try {
-        fetch('/api/progress', {
+        fetch(resolveApiUrl('/api/progress'), {
             method: 'POST',
             headers: {
                 'Authorization': `Bearer ${session.accessToken}`,
@@ -482,6 +492,21 @@ export function saveExamRecord(exam) {
         session.examHistory = list;
         persistSession(session);
     }
+    return list.length - 1;
+}
+
+export function updateExamRecord(index, patch) {
+    const list = getExamHistory();
+    const idx = Number(index);
+    if (!Number.isInteger(idx) || idx < 0 || idx >= list.length || !list[idx]) return null;
+    list[idx] = { ...list[idx], ...patch };
+    localStorage.setItem('history_exams', JSON.stringify(list));
+    const session = getSession();
+    if (session) {
+        session.examHistory = list;
+        persistSession(session);
+    }
+    return list[idx];
 }
 
 export function deleteExamRecord(index) {

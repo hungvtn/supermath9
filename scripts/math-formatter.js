@@ -257,7 +257,13 @@ function _parseMathMLNodes(input) {
         } else if (ch === '.' && (i === 0 || !/\d/.test(s[i - 1]) || !/\d/.test(s[i + 1] || ''))) {
             out += '<mo>·</mo>';
             i++;
-        } else if (/^[+·×=<>≤≥≠∈±,|;:!]$/.test(ch)) {
+        } else if (ch === '<') {
+            out += '<mo>&lt;</mo>';
+            i++;
+        } else if (ch === '>') {
+            out += '<mo>&gt;</mo>';
+            i++;
+        } else if (/^[+·×=≤≥≠∈±,|;:!]$/.test(ch)) {
             out += `<mo>${ch}</mo>`;
             i++;
         } else if (ch === '/') {
@@ -507,4 +513,68 @@ export function normalizeMathText(html) {
     return (tmp.textContent || tmp.innerText || '')
         .replace(/\s+/g, ' ')
         .trim();
+}
+
+/**
+ * Chuyển đổi câu hỏi toán/hóa (chuỗi thô hoặc DOM đã render MathML) thành văn bản mạch lạc để gửi Gia sư AI.
+ */
+export function serializeMathForAI(rawOrEl, maxLen = 800) {
+    if (!rawOrEl) return '';
+    let out = '';
+
+    if (typeof rawOrEl !== 'string' && typeof rawOrEl === 'object') {
+        const rawDataset = rawOrEl.dataset?.rawQuestion;
+        if (rawDataset) return serializeMathForAI(rawDataset, maxLen);
+
+        const clone = rawOrEl.cloneNode(true);
+        clone.querySelectorAll('svg, style, script, .q-num-badge, .question-header-bar').forEach(el => el.remove());
+
+        clone.querySelectorAll('math.math-system').forEach(m => {
+            const fence = m.querySelector('mrow > mo')?.textContent?.trim() || '{';
+            const closeFence = fence === '[' ? ']' : '}';
+            const rows = [...m.querySelectorAll('mtable > mtr')].map(r =>
+                r.textContent.replace(/\s+/g, ' ').trim()
+            ).filter(Boolean);
+            m.replaceWith(document.createTextNode(rows.length ? ` ${fence} ${rows.join(' ; ')} ${closeFence} ` : ' '));
+        });
+
+        clone.querySelectorAll('mfrac').forEach(f => {
+            const kids = f.children;
+            if (kids.length >= 2) {
+                const n = kids[0].textContent.replace(/\s+/g, '').trim();
+                const d = kids[1].textContent.replace(/\s+/g, '').trim();
+                const wrap = s => /[+\-−*/\s]/.test(s) ? `(${s})` : s;
+                f.replaceWith(document.createTextNode(`${wrap(n)}/${wrap(d)}`));
+            }
+        });
+
+        clone.querySelectorAll('.frac').forEach(f => {
+            const kids = f.children;
+            if (kids.length >= 2) {
+                const n = kids[0].textContent.replace(/\s+/g, '').trim();
+                const d = kids[1].textContent.replace(/\s+/g, '').trim();
+                const wrap = s => /[+\-−*/\s]/.test(s) ? `(${s})` : s;
+                f.replaceWith(document.createTextNode(`${wrap(n)}/${wrap(d)}`));
+            }
+        });
+
+        clone.querySelectorAll('br').forEach(br => br.replaceWith(document.createTextNode(' ')));
+        out = (clone.textContent || '').replace(/\s+/g, ' ').trim();
+        return out.slice(0, maxLen);
+    }
+
+    let s = String(rawOrEl);
+    s = s.replace(/\{\{(SYS|OR):([\s\S]*?)\}\}/gi, (_, kind, inner) => {
+        const lines = inner.split(/\s*(?:;;|<br\s*\/?>|\n)\s*/i).map(x => x.trim()).filter(Boolean);
+        if (!lines.length) return '';
+        return kind.toUpperCase() === 'OR' ? `[ ${lines.join(' hoặc ')} ]` : `{ ${lines.join(' ; ')} }`;
+    });
+    s = s.replace(/<svg[\s\S]*?<\/svg>/gi, ' ');
+    s = s.replace(/<br\s*\/?>/gi, ' ');
+    s = s.replace(/<sup[^>]*>([\s\S]*?)<\/sup>/gi, (_, p) => (p.length === 1 ? `^${p}` : `^(${p})`));
+    s = s.replace(/<sub[^>]*>([\s\S]*?)<\/sub>/gi, (_, p) => `_${p}`);
+    s = s.replace(/<[^>]+>/g, ' ');
+    s = s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ');
+    out = s.replace(/\s+/g, ' ').trim();
+    return out.slice(0, maxLen);
 }

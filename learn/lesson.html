@@ -24,7 +24,7 @@
     </div>
     <script type="module">
         import { LESSONS_ALL } from "./data/lessons-all.js";
-        import { updateProgressBar, showWrongAnswerFeedback, finishUnitLesson } from "./utils/util.js";
+        import { updateProgressBar, showWrongAnswerFeedback, finishUnitLesson, playAnswerSound } from "./utils/util.js";
         import { saveResumeLesson, clearResumeLesson, getResumeLesson } from "../scripts/session-state.js";
         import { formatMathText, normalizeMathText } from "../scripts/math-formatter.js";
 
@@ -68,6 +68,7 @@
 
             const questionElement = document.querySelector('.question');
             questionElement.dataset.figureSpec = figure ? JSON.stringify(figure) : '';
+            questionElement.dataset.rawQuestion = question || '';
             const optionsContainer = document.querySelector('.options-container');
             const explainElement = document.querySelector('.explain');
             const checkButton = document.querySelector('.check-btn');
@@ -122,10 +123,7 @@
                 }
                 persistHalfway();
 
-                try {
-                    const audio = new Audio(`assets/sounds/${isCorrect}.mp3`);
-                    audio.play().catch(() => {});
-                } catch {}
+                playAnswerSound(isCorrect);
 
                 optionsContainer.querySelectorAll('.option').forEach(opt => { opt.style.pointerEvents = 'none'; });
                 newCheckButton.style.pointerEvents = 'none';

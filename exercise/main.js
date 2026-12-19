@@ -152,12 +152,16 @@ function renderExamList() {
                 <div>
                     <div class="exam-card-head">
                         <span class="exam-dur-tag">⏱ ${exam.duration} phút</span>
+                        ${exam.docPreviewUrl ? `<span class="exam-dur-tag">📄 Đề gốc PDF</span>` : ''}
                         ${statusBadge}
                     </div>
                     <h3 style="margin-top:10px;">${exam.title}</h3>
-                    <p style="margin-top:6px;">${exam.desc}</p>
+                    ${exam.desc ? `<p style="margin-top:6px;">${exam.desc}</p>` : ''}
                 </div>
-                <button type="button" class="start-exam-btn" data-exam-id="${exam.id}">${btnText}</button>
+                <div class="exam-card-actions">
+                    ${exam.driveUrl ? `<a class="drive-word-btn" href="${exam.driveUrl}" target="_blank" rel="noopener noreferrer" title="${exam.driveFileName || 'Mở file Word đề gốc trên Google Drive'}">📄 File Word</a>` : ''}
+                    <button type="button" class="start-exam-btn" data-exam-id="${exam.id}">${btnText}</button>
+                </div>
             </article>
         `;
     }).join('');
@@ -168,7 +172,7 @@ function renderExamList() {
             if (!exam) return;
             const customTime = Number(timeInput.value.trim());
             const finalTime = (Number.isInteger(customTime) && customTime >= 1 && customTime <= 359) ? customTime : exam.duration;
-            window.location.href = `contest/index.html?examId=${encodeURIComponent(exam.id)}&scope=${encodeURIComponent(exam.category)}&seed=${encodeURIComponent(exam.seed)}&time=${finalTime}`;
+            window.location.href = `contest/index.html?examId=${encodeURIComponent(exam.id)}&scope=${encodeURIComponent(exam.category)}&time=${finalTime}${exam.docPreviewUrl ? '&mode=doc' : ''}`;
         });
     });
 }
@@ -206,7 +210,14 @@ function renderHistoryExams() {
 
     document.querySelectorAll('.access-exam').forEach((btn, idx) => {
         btn.addEventListener('click', () => {
-            window.location.href = `history-exams/index.html?index=${encodeURIComponent(exams.length - idx - 1)}`;
+            const histIdx = exams.length - idx - 1;
+            const rec = exams[histIdx];
+            const directMeta = rec?.examId ? EXAM_CATALOG.find(e => e.id === rec.examId) : null;
+            if (directMeta?.docPreviewUrl) {
+                window.location.href = `contest/index.html?examId=${encodeURIComponent(directMeta.id)}&scope=${encodeURIComponent(directMeta.category || rec.scope || 'ts10')}&time=${encodeURIComponent(directMeta.duration || 90)}&mode=doc&review=${encodeURIComponent(histIdx)}`;
+                return;
+            }
+            window.location.href = `history-exams/index.html?index=${encodeURIComponent(histIdx)}`;
         });
     });
 }

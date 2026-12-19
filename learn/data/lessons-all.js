@@ -1,3238 +1,4787 @@
-// Consolidated lessons database (94 levels — kèm hình vẽ dữ liệu SVG)
+// Ngân hàng câu hỏi Toán 9 nguồn SGK Kết nối tri thức & VietJack (kèm hình vẽ SVG chuẩn)
 export const LESSONS_ALL = {
   "1-1": [
     {
-      "question": "Phương trình bậc nhất hai ẩn x và y là hệ thức dạng",
+      "question": "Trong các phương trình sau, phương trình nào không phải là phương trình bậc nhất hai ẩn?",
       "answers": [
-        "ax + by = c",
-        "ax² + by = c",
-        "0x + 0y = c",
-        "ax + b√y = c"
+        "0x - 0y = 5",
+        "x + 2y = 1",
+        "0x - y = 3",
+        "x + 0y = - 6"
       ],
-      "explain": "\n            Phương trình bậc nhất hai ẩn x và y là hệ thức dạng<br>\n            <p class=\"center-text highlight red\">ax + by = c</p>\n        "
+      "explain": "Phương trình 0x - 0y = 5 không phải là phương trình bậc nhất hai ẩn do a, b đồng thời bằng 0."
     },
     {
-      "question": "Quan sát hai đường thẳng d₁ và d₂ biểu diễn tập nghiệm của một hệ phương trình bậc nhất hai ẩn trên lưới tọa độ hình vẽ bên. Cặp nghiệm (x; y) của hệ là:",
+      "question": "Hệ số a, b, c tương ứng của phương trình bậc nhất hai ẩn x + 2y -1 = 0 là",
       "answers": [
-        "(2; 1)",
-        "(1; 2)",
-        "(3; 1)",
-        "(2; 3)"
+        "a = 1; b = 2; c = -1",
+        "a = 1; b = 1; c = 0",
+        "a = 1; b = 2; c = 1",
+        "a = 1; b = -2; c = 1"
       ],
-      "explain": "Nhìn trên lưới tọa độ Oxy, d₁ cắt d₂ tại điểm M(2; 1) nên nghiệm của hệ là (2; 1).",
-      "figure": {
-        "type": "linear_system_graph",
-        "params": {
-          "x0": 2,
-          "y0": 1,
-          "tag": "Đọc nghiệm hệ phương trình qua giao điểm M"
-        }
-      }
+      "explain": "Phương trình bậc nhất hai ẩn x + 2y - 1 = 0 nên a = 1; b = 2; c = -1."
     },
     {
-      "question": "Hệ thức nào <span class='highlight red'>không</span> là phương trình bậc nhất hai ẩn",
+      "question": "Cặp số nào sau đây là nghiệm của phương trình 2x-y-1 = 0?",
       "answers": [
-        "0x + 0y = 5",
-        "3x + 2y = 6",
-        "7y = 2",
-        "0x + y = -1"
+        "(1; 1)",
+        "(0; 1)",
+        "(1; 0)",
+        "(- 1; 0)"
       ],
-      "explain": "\n            Phương trình bậc nhất hai ẩn x và y là hệ thức dạng<br>\n            <p class=\"center-text\">ax + by = c</p>\n            <p>Trong đó a và b <span class=\"highlight red\">không đồng thời bằng 0</span></p>\n        "
+      "explain": "⦁ Thay x = 0 và y =1 vào phương trình 2x - y -1 = 0 ta được 2·0-1-1 = -2 ≠ 0. Do đó (0; 1) không phải là nghiệm phương trình đã cho. ⦁ Thay x = 1 và y = 0 vào phương trình 2x - y - 1 = 0 ta được 2·1-0-1 = 1 ≠ 0. Do đó (1; 0) không phải là nghiệm phương trình. ⦁ Thay x = 1 và y = 1 vào phương trình 2x - y - 1 = 0 ta được 2·1-1-1 = 0. Do đó (1; 1) là nghiệm phương trình đã cho. ⦁ Thay x = -1 và y = 0 vào phương trình 2x - y - 1 = 0 ta được 2·(-1)-0-1 = -3 ≠ 0. Do đó (-1; 0) không phải là nghiệm phương trình đã cho."
     },
     {
-      "question": "Cặp số nào sau đây là nghiệm của phương trình x + 3y = -5",
+      "question": "Trong các hệ phương trình sau, hệ nào không phải là hệ phương trình bậc nhất hai ẩn?",
       "answers": [
-        "(4; -3)",
-        "(-2; 2)",
-        "(3; 1)",
-        "(-6; 2)"
+        "{{ x²-4y² = 0 | 3x + 2y = 7 }",
+        "{{ x-y = 2 | 2x + y = 1 }",
+        "{{ 2x = 0 | x + 5y = 15 }",
+        "{{ 2x-y = -5 | 3y + 15 = 0 }"
       ],
-      "explain": "\n            Thay x = 4, y = -3 vào phương trình ta được<br>\n            4 + 3(-3) = -5<br>\n            -5 = -5 (Đúng)\n        "
-    },
-    {
-      "question": "Cặp số nào sau đây là nghiệm của phương trình 2x - y = 7",
-      "answers": [
-        "(5; 3)",
-        "(3; 1)",
-        "(2; -2)",
-        "(6; -5)"
-      ],
-      "explain": "\n            Thay từng cặp số vào phương trình 2x - y = 7<br>\n            Với (5; 3): 2(5) - 3 = 10 - 3 = 7 (Đúng)<br>\n            Các cặp còn lại không thỏa mãn.\n        "
-    },
-    {
-      "question": "Điều kiện để hệ số của phương trình ax + by = c không phải là phương trình bậc nhất hai ẩn là",
-      "answers": [
-        "a = 0 và b = 0",
-        "a = 0 hoặc b = 0",
-        "a = 1 và b = -1",
-        "c = 0"
-      ],
-      "explain": "\n            Phương trình bậc nhất hai ẩn có dạng ax + by = c<br>\n            Trong đó, a và b <span class=\"highlight red\">không đồng thời bằng 0</span>.\n        "
-    },
-    {
-      "question": "Phương trình nào sau đây là phương trình bậc nhất hai ẩn",
-      "answers": [
-        "2x - 3y = 5",
-        "x² + y = 4",
-        "y² = 7",
-        "√x + y = 1"
-      ],
-      "explain": "\n            Phương trình bậc nhất hai ẩn có dạng ax + by = c<br>\n            Phương trình 2x - 3y = 5 là đúng dạng.\n        "
-    },
-    {
-      "question": "Tìm giá trị của m để cặp số (1; -2) là nghiệm của phương trình mx - y = 5",
-      "answers": [
-        "3",
-        "5",
-        "7",
-        "0"
-      ],
-      "explain": "\n            Thay x = 1, y = -2 vào phương trình mx - y = 5<br>\n            m(1) - (-2) = 5<br>\n            m + 2 = 5 ⟹ m = 3.\n        "
-    },
-    {
-      "question": "Phương trình nào có nghiệm (2; 3)",
-      "answers": [
-        "x + 2y = 8",
-        "x - y = 5",
-        "3x + y = 10",
-        "2x - 3y = 6"
-      ],
-      "explain": "\n            Thay x = 2, y = 3 vào từng phương trình:<br>\n            Với x + 2y = 8: 2 + 2(3) = 8 (Đúng).<br>\n            Các phương trình còn lại không thỏa mãn.\n        "
-    },
-    {
-      "question": "Cặp nghiệm nào đúng với phương trình 3x + 4y = 12",
-      "answers": [
-        "(4; 0)",
-        "(2; 3)",
-        "(0; 3)",
-        "(1; 2)"
-      ],
-      "explain": "\n            Thay từng cặp nghiệm vào phương trình 3x + 4y = 12:<br>\n            Với (4; 0): 3(4) + 4(0) = 12 (Đúng).<br>\n            Các cặp còn lại không thỏa mãn.\n        "
+      "explain": "Ta thấy hệ phương trình {{ x²-4y² = 0 | 3x + 2y = 7 }có chứa số hạng có bậc của x, y là 2 nên không phải là phương trình bậc nhất hai ẩn."
     }
   ],
   "1-2": [
     {
-      "question": "Dựa vào giao điểm M của hai đường thẳng d₁, d₂ trên lưới tọa độ bên dưới, hệ phương trình có nghiệm duy nhất là:",
+      "question": "Cho hệ phương trình {{ x + y = 0 | x + 3y = 4 }, cặp số nào sau đây là nghiệm của hệ phương trình đã cho?",
       "answers": [
-        "(3; 2)",
-        "(2; 3)",
-        "(3; 1)",
-        "(1; 2)"
+        "(- 2; 2)",
+        "(0; 1)",
+        "(2; 2)",
+        "(3; - 3)"
       ],
-      "explain": "Chiếu điểm M xuống trục Ox được x = 3, chiếu sang trục Oy được y = 2 ⇒ (3; 2).",
-      "figure": {
-        "type": "linear_system_graph",
-        "params": {
-          "x0": 3,
-          "y0": 2,
-          "tag": "Đọc tọa độ giao điểm M(x; y)"
-        }
-      }
+      "explain": "⦁ Thay x = 0 và y = 1 vào phương trình x + y = 0 ta được 0 + 1 = 1 ≠ 0 nên cặp số (0; 1) không phải là nghiệm của phương trình x + y = 0. Do đó cặp số (0; 1) không phải là nghiệm của hệ phương trình đã cho. ⦁ Thay x = 2 và y = 2 vào phương trình x + y = 0 ta được 2 + 2 = 4 ≠ 0 nên cặp số (2; 2) không phải là nghiệm của phương trình x + y = 0. Do đó cặp số (2; 2) không phải là nghiệm của hệ phương trình đã cho. ⦁ Thay x = 3 và y = - 3 vào phương trình x + 3y = 4 ta được 3 + 3·(-3) = -9 ≠ 4 nên cặp số (3; - 3) không phải là nghiệm của phương trình x + 3y = 4. Do đó cặp số (3; - 3) không phải là nghiệm của hệ phương trình đã cho. ⦁ Thay x = - 2 và y = 2 vào từng phương trình của hệ phương trình đã cho, ta được: - 2 + 2 = 0; - 2 + 3. 2= 4. Do đó cặp số (- 2; 2) là nghiệm chung của hai phương trình nên (-2; 2) là một nghiệm của hệ phương trình đã cho. II. Thông hiểu"
     },
     {
-      "question": "Giải hệ phương trình<br>{{SYS: 2x + y = 5 ;; 3x − y = 5}}<br>bằng phương pháp cộng đại số:",
+      "question": "Tất cả các nghiệm của phương trình 2x - 3y = 1 được biểu diễn bằng đường thẳng nào dưới đây?",
       "answers": [
-        "(2; 1)",
-        "(3; −1)",
-        "(1; 3)",
-        "(4; −3)"
+        "y = 2/3x-1/3",
+        "y = - 2x +1",
+        "y = 2x - 1",
+        "y = 2/3x + 1/3"
       ],
-      "explain": "Cộng từng vế của hai phương trình:<br>(2x + y) + (3x − y) = 5 + 5 ⇔ 5x = 10 ⇒ x = 2.<br>Thế x = 2 vào phương trình đầu: 2(2) + y = 5 ⇒ y = 5 − 4 = 1.<br>Vậy nghiệm của hệ là (2; 1)."
+      "explain": "Từ phương trình 2x - 3y = 1 ta có 3y = 2x - 1 suy ra y = 2/3x-1/3 Do đó, tất cả các nghiệm của phương trình 2x - 3y = 1 được biểu diễn bởi đường thẳng y = 2/3x-1/3."
     },
     {
-      "question": "Giải hệ phương trình<br>{{SYS: x + 2y = 7 ;; 3x − 4y = 1}}<br>bằng phương pháp cộng đại số:",
+      "question": "Tất cả các nghiệm của phương trình 0x + 5y = 2 được biểu diễn bởi",
       "answers": [
-        "(3; 2)",
-        "(1; 3)",
-        "(2; 2,5)",
-        "(−1; 4)"
+        "đường thẳng y = 2/5",
+        "đường thẳng x = 2 - 5y",
+        "đường thẳng x = 2/5",
+        "đường thẳng y = 2/5-x"
       ],
-      "explain": "Nhân phương trình thứ nhất với 2, ta được:<br>{{SYS: 2x + 4y = 14 ;; 3x − 4y = 1}}<br>Cộng từng vế hai phương trình trên: 5x = 15 ⇒ x = 3.<br>Thế x = 3 vào phương trình đầu: 3 + 2y = 7 ⇒ 2y = 4 ⇒ y = 2.<br>Vậy nghiệm của hệ là (3; 2)."
+      "explain": "Từ phương trình 0x + 5y = 2 ta có 5y = 2 suy ra y = 2/5 Do đó, tất cả các nghiệm của phương trình đã cho được biểu diễn bởi đường thẳng y = 2/5."
     },
     {
-      "question": "Giải hệ phương trình<br>{{SYS: x + y = 5 ;; x − y = 3}}<br>bằng phương pháp cộng đại số:",
+      "question": "Tất cả các nghiệm của phương trình 3x - 0y = 1 được biểu diễn bởi",
       "answers": [
-        "(4; 1)",
-        "(3; 2)",
-        "(2; 3)",
-        "(1; 4)"
+        "đồ thị của hàm số x = 1/3",
+        "đồ thị của hàm số y = 3x-1",
+        "đồ thị của hàm số x = -1/3",
+        "đồ thị của hàm số y = 1 - 3x"
       ],
-      "explain": "Cộng từng vế của hai phương trình ta được:<br>(x + y) + (x − y) = 5 + 3 ⇔ 2x = 8 ⇒ x = 4.<br>Thế x = 4 vào phương trình thứ nhất: 4 + y = 5 ⇒ y = 1.<br>Vậy nghiệm của hệ là (4; 1)."
-    },
-    {
-      "question": "Giải hệ phương trình<br>{{SYS: 2x + y = 9 ;; 3x − y = 6}}<br>bằng phương pháp cộng đại số:",
-      "answers": [
-        "(3; 3)",
-        "(2; 5)",
-        "(1; 7)",
-        "(4; 1)"
-      ],
-      "explain": "Cộng từng vế của hai phương trình ta được:<br>(2x + y) + (3x − y) = 9 + 6 ⇔ 5x = 15 ⇒ x = 3.<br>Thế x = 3 vào phương trình thứ nhất: 2(3) + y = 9 ⇒ y = 3.<br>Vậy nghiệm của hệ là (3; 3)."
-    },
-    {
-      "question": "Giải hệ phương trình<br>{{SYS: 4x + 3y = 18 ;; 2x − 3y = 0}}<br>bằng phương pháp cộng đại số:",
-      "answers": [
-        "(3; 2)",
-        "(2; 1)",
-        "(4; 0)",
-        "(1; 3)"
-      ],
-      "explain": "Cộng từng vế của hai phương trình ta được:<br>(4x + 3y) + (2x − 3y) = 18 + 0 ⇔ 6x = 18 ⇒ x = 3.<br>Thế x = 3 vào phương trình thứ hai: 2(3) − 3y = 0 ⇒ 3y = 6 ⇒ y = 2.<br>Vậy nghiệm của hệ là (3; 2)."
-    },
-    {
-      "question": "Giải hệ phương trình<br>{{SYS: 5x + y = 20 ;; 3x − y = 12}}<br>bằng phương pháp cộng đại số:",
-      "answers": [
-        "(4; 0)",
-        "(5; −5)",
-        "(3; 5)",
-        "(2; 10)"
-      ],
-      "explain": "Cộng từng vế của hai phương trình ta được:<br>(5x + y) + (3x − y) = 20 + 12 ⇔ 8x = 32 ⇒ x = 4.<br>Thế x = 4 vào phương trình đầu: 5(4) + y = 20 ⇒ y = 0.<br>Vậy nghiệm của hệ là (4; 0)."
-    },
-    {
-      "question": "Giải hệ phương trình<br>{{SYS: 3x + 2y = 12 ;; 2x − y = 8}}<br>bằng phương pháp cộng đại số:",
-      "answers": [
-        "(4; 0)",
-        "(3; 1)",
-        "(2; 3)",
-        "(1; −6)"
-      ],
-      "explain": "Nhân hai vế của phương trình thứ hai với 2, ta được:<br>{{SYS: 3x + 2y = 12 ;; 4x − 2y = 16}}<br>Cộng từng vế hai phương trình trên: 7x = 28 ⇒ x = 4.<br>Thế x = 4 vào phương trình 2x − y = 8: 2(4) − y = 8 ⇒ y = 0.<br>Vậy nghiệm của hệ là (4; 0)."
-    },
-    {
-      "question": "Giải hệ phương trình<br>{{SYS: x + 3y = 10 ;; 2x − y = 6}}<br>bằng phương pháp cộng đại số:",
-      "answers": [
-        "(4; 2)",
-        "(3; 1)",
-        "(2; 3)",
-        "(1; 3)"
-      ],
-      "explain": "Nhân hai vế phương trình thứ hai với 3, ta được:<br>{{SYS: x + 3y = 10 ;; 6x − 3y = 18}}<br>Cộng từng vế hai phương trình: 7x = 28 ⇒ x = 4.<br>Thế x = 4 vào phương trình đầu: 4 + 3y = 10 ⇒ 3y = 6 ⇒ y = 2.<br>Vậy nghiệm của hệ là (4; 2)."
-    },
-    {
-      "question": "Giải hệ phương trình<br>{{SYS: 3x + y = 9 ;; 4x − 2y = 2}}<br>bằng phương pháp cộng đại số:",
-      "answers": [
-        "(2; 3)",
-        "(1; 6)",
-        "(3; 0)",
-        "(4; −3)"
-      ],
-      "explain": "Nhân phương trình thứ nhất với 2, ta được:<br>{{SYS: 6x + 2y = 18 ;; 4x − 2y = 2}}<br>Cộng từng vế hai phương trình: 10x = 20 ⇒ x = 2.<br>Thế x = 2 vào phương trình đầu: 3(2) + y = 9 ⇒ y = 3.<br>Vậy nghiệm của hệ là (2; 3)."
-    },
-    {
-      "question": "Giải hệ phương trình<br>{{SYS: x − 2y = −7 ;; 3x + y = 14}}<br>bằng phương pháp cộng đại số:",
-      "answers": [
-        "(3; 5)",
-        "(2; 4)",
-        "(4; 2)",
-        "(1; 11)"
-      ],
-      "explain": "Nhân phương trình thứ hai với 2, ta được:<br>{{SYS: x − 2y = −7 ;; 6x + 2y = 28}}<br>Cộng từng vế hai phương trình: 7x = 21 ⇒ x = 3.<br>Thế x = 3 vào phương trình thứ hai: 3(3) + y = 14 ⇒ y = 5.<br>Vậy nghiệm của hệ là (3; 5)."
+      "explain": "Từ phương trình 3x - 0y = 1 ta có 3x = 1 suy ra x = 1/3 Do đó, tất cả các nghiệm của phương trình đã cho được biểu diễn bởi đồ thị của hàm số x = 1/3."
     }
   ],
   "1-3": [
     {
-      "question": "Hệ thức nào <span class='highlight red'>không</span> là phương trình bậc nhất hai ẩn",
+      "question": "Giá trị nào của y₀ để cặp số (1;y₀) là nghiệm của phương trình -3x + 2y = 7 ?",
       "answers": [
-        "0x + 0y = 1",
-        "5x - 8y = 0",
-        "4x + 0y = -2",
-        "0x - 3y = 9"
+        "y₀ = 5",
+        "y₀ = 2",
+        "y₀ = -2",
+        "y₀ = -5"
       ],
-      "explain": "\n            Phương trình bậc nhất hai ẩn x và y là hệ thức dạng<br>\n            <p class=\"center-text\">ax + by = c</p>\n            <p> Trong đó a và b <span class=\"highlight red\">không đồng thời bằng 0\n            </span></p>\n        "
+      "explain": "Để cặp số (1;y₀) là nghiệm của phương trình -3x + 2y = 7 thì x = 1 và y = y₀ thỏa mãn phương trình - 3x + 2y = 7. Thay x = 1 và y = y₀ vào phương trình đó, ta được: -3·1 + 2y₀ = 7 suy ra 2y₀ = 10 nên y₀ = 5. III. Vận dụng"
     },
     {
-      "question": "Cặp số nào sau đây là nghiệm của phương trình 4x - 3y = 21",
+      "question": "Cho phương trình 3x + (m² + m)y = 6 có nghiệm (- 2; 6) . Có bao nhiêu giá trị m thỏa mãn điều kiện trên?",
       "answers": [
-        "(3; -3)",
-        "(9; 3)",
-        "(6; -2)",
-        "(-9; 0)"
+        "2",
+        "0",
+        "1",
+        "3"
       ],
-      "explain": "\n            Thay x = 3, y = -3 vào phương trình ta được<br>\n            4.3 - 3(-3) = 21<br>\n            21 = 21 (Luôn đúng)\n        "
+      "explain": "Thay x = 2, y = 6 vào phương trình đã cho, ta được: 3·(-2) + (m² + m)·6 = 6. Giải phương trình: 3·(-2) + (m² + m)·6 = 6 6(m² + m) = 12 m² + m = 2 m² + m-2 = 0 m²-m + 2m-2 = 0 m(m-1) + 2(m-1) = 0 (m-1)(m + 2) = 0 m-1 = 0 hoặc m + 2 = 0 m = 1 hoặc m = 2 Vậy có hai giá trị m thỏa mãn yêu cầu đề bài."
     },
     {
-      "question": "Đâu <span class='highlight red'>không</span> phải là hệ phương trình bậc nhất hai ẩn",
+      "question": "Tìm giá trị nguyên của m thỏa mãn sao cho phương trình 2x + my = 4 nhận cặp số (0;1) làm nghiệm.",
       "answers": [
-        "{{SYS: 3x = 9 ;; 8x − 2y² = 9}}",
-        "{{SYS: −x − 3y = 3 ;; 8x + 2y = −6}}",
-        "{{SYS: 7x + y = 0 ;; x − y = 2}}",
-        "{{SYS: −y = 1 ;; 6x + y = 4}}"
+        "4",
+        "5",
+        "3",
+        "6"
       ],
-      "explain": "Phương trình 8x − 2y² = 9 chứa y² (bậc hai), không phải phương trình bậc nhất hai ẩn."
+      "explain": "Do phương trình 2x+my=4 nhận cặp số (0;1) làm nghiệm nên x=0 và y=1 thỏa mãn phương trình 2x + my = 4. Thay x=0 và y=1 vào phương trình đó, ta được: 2·0 + m·1 = 4 suy ra m=4."
     },
     {
-      "question": "Một mảnh vườn hình chữ nhật có chu vi 34m. Nếu tăng \n        chiều dài thêm 3m và tăng chiều rộng thêm 2m thì diện tích tăng \n        thêm 45m². Đâu là hệ phương trình tính chiều dài, chiều rộng của \n        mảnh vườn.",
+      "question": "Tìm giá trị nguyên của m thỏa mãn sao cho phương trình mx-5y+1=0 nhận cặp số (1;2) làm nghiệm.",
       "answers": [
-        "{{SYS: 2(x + y) = 34 ;; (x + 2)(y + 3) = xy + 45}}",
-        "{{SYS: 2(x − y) = 10 ;; (x + 1)(y − 2) = xy − 20}}",
-        "{{SYS: 3(x + y) = 45 ;; (x + 3)(y + 5) = xy + 80}}",
-        "{{SYS: x + y = 20 ;; (x + 4)(y − 1) = xy + 15}}"
+        "9",
+        "10",
+        "8",
+        "11"
       ],
-      "explain": "Gọi chiều rộng và chiều dài của mảnh vườn lần lượt là x, y (m).<br>Chu vi hình chữ nhật là 2(x + y) = 34 (1).<br>Khi tăng chiều rộng thêm 2 m và chiều dài thêm 3 m, diện tích tăng 45 m² nên (x + 2)(y + 3) = xy + 45 (2).<br>Vậy hệ phương trình là:<br>{{SYS: 2(x + y) = 34 ;; (x + 2)(y + 3) = xy + 45}}"
-    },
-    {
-      "question": "Một công ty dự định sản xuất 1000 hộp khẩu trang theo kế hoạch. Do đẩy nhanh tiến độ mỗi ngày thêm 10 hộp nên công ty hoàn thành sớm hơn kế hoạch 5 ngày. Gọi thời gian dự kiến ban đầu là x (ngày) và năng suất dự kiến ban đầu là y (hộp/ngày). Hệ phương trình biểu diễn bài toán trên là:",
-      "answers": [
-        "{{SYS: xy = 1000 ;; (x − 5)(y + 10) = 1000}}",
-        "{{SYS: xy = 1000 ;; (x − 3)(y + 8) = 1200}}",
-        "{{SYS: xy = 1000 ;; (x − 4)(y + 12) = 800}}",
-        "{{SYS: xy = 1500 ;; (x − 5)(y + 10) = xy + 15}}"
-      ],
-      "explain": "Tổng số hộp khẩu trang theo kế hoạch: xy = 1000 (1).<br>Thực tế làm xong trong (x − 5) ngày với năng suất (y + 10) hộp/ngày nên (x − 5)(y + 10) = 1000 (2).<br>Từ (1) và (2) ta có hệ phương trình:<br>{{SYS: xy = 1000 ;; (x − 5)(y + 10) = 1000}}"
+      "explain": "Do phương trình mx-5y+1=0 nhận cặp số (1;2) làm nghiệm nên x=1; y=2 thỏa mãn phương trình mx-5y+1=0. Thay x=1; y=2 vào phương trình đó, ta được: m·1-5·2 + 1 = 0 m-10 + 1 = 0 m = 9 Vậy m=9. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 2: Giải hệ hai phương trình bậc nhất hai ẩn Trắc nghiệm Toán 9 Bài 3: Giải bài toán bằng cách lập hệ phương trình Trắc nghiệm tổng hợp Toán 9 Chương 1 Trắc nghiệm Toán 9 Bài 4: Phương trình quy về phương trình bậc nhất một ẩn Trắc nghiệm Toán 9 Bài 5: Bất đẳng thức và tính chất Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
     }
   ],
   "2-1": [
     {
-      "question": "Giải hệ phương trình<br>{{SYS: x + y = 3 ;; 2x − 3y = 1}}<br>bằng phương pháp thế:",
+      "question": "Hệ phương trình {{ x + y = 3 | x + 2y = -5 } nhận cặp số nào sau đây là nghiệm?",
       "answers": [
-        "(2; 1)",
-        "(3; 0)",
-        "(1; 2)",
-        "(-1; 4)"
+        "(11; - 8)",
+        "(-11; 8)",
+        "(-11; - 8)",
+        "(11; 8)"
       ],
-      "explain": "\n            1. Từ phương trình thứ nhất ta có y = 3 - x.<br>\n            2. Thế vào phương trình thứ hai, ta được<br>\n            2x - 3(3 - x) = 1, hay 2x - 9 + 3x = 1, nên 5x = 10, suy ra x = 2.<br>\n            Từ đó y = 3 - 2 = 1.<br>\n            Vậy hệ phương trình đã cho có nghiệm là (2; 1).\n        "
+      "explain": "Cách 1. ⦁ Thay x = - 11> và y = 8 vào hệ phương trình đã cho, ta được: {{ -11 + 8 = -3 ≠ 3 | -11 + 2·8 = 5 ≠ -5 }. Do đó cặp số (-11; 8) không là nghiệm của hệ phương trình {{ x + y = 3 | x + 2y = -5 }. ⦁ Tương tự, ta thay lần lượt các cặp số ở, C, D vào hệ phương trình đã cho thì thấy rằng chỉ có cặp số (11; -8) là nghiệm của hệ phương trình đó. Cách 2. Bấm máy tính. Hệ phương trình {{ x + y = 3 | x + 2y = -5 } Sử dụng máy tính cầm tay, ta lần lượt bấm các phím theo thứ tự: Trên màn hình hiện ra kết quả x =11 ấn thêm phím ta thấy màn hình hiện kết quả y = - 8. Vậy hệ phương trình đã cho có nghiệm là (11; - 8) Cách 3. Giải hệ phương trình {{ x + y = 3(1) | x + 2y = -5(2) } Từ phương trình (1) ta có x = 3 - y. Thế x = 3 - y vào phương trình (2) ta được phương trình 3 - y + 2y = - 5 hay y = - 8 Thay y = - 8 vào phương trình x = 3 - y, ta được x = 3 - (- 8)= 3 + 8 = 11. Như vậy, hệ phương trình đã cho có nghiệm là (11; - 8)."
     },
     {
-      "question": "Giải hệ phương trình<br>{{SYS: x − 3y = 2 ;; −2x + 5y = 1}}<br>bằng phương pháp thế:",
+      "question": "Cho hệ phương trình {{ x + y = 5(1) | 2x + y = -3(2) }. Khi giải hệ phương trình bằng phương pháp cộng đại số, để được phương trình bậc nhất một ẩn, cách đơn giản nhất là",
       "answers": [
-        "(-13; -5)",
-        "(8; 6)",
-        "(1; 2)",
-        "(0; -2)"
+        "Trừ từng vế của phương trình (1) cho phương trình (2)",
+        "Cộng từng vế của phương trình (1) với phương trình (2)",
+        "Nhân hai vế phương trình (1) với 2 rồi trừ từng vế của phương trình mới cho phương trình (2)",
+        "Nhân hai vế phương trình (1) với 2 rồi cộng từng vế của phương trình mới với phương trình (2)"
       ],
-      "explain": "\n            Từ phương trình thứ nhất ta có x = 3y + 2. Thế vào phương trình thứ hai, \n            ta được<br>\n            -2(3y + 2) + 5y = 1, tức là -6y - 4 + 5y = 1, suy ra -y = 5 hay y = -5.<br>\n            Từ đó x = 3 . (-5) + 2 = -13.<br>\n            Vậy hệ phương trình đã cho có nghiệm là (-13; -5).\n        "
+      "explain": "Từ hệ phương trình đã cho, cách đơn giản nhất để thu được phương trình bậc nhất một ẩn bằng phương pháp cộng đại số là trừ từng vế của phương trình (1) cho phương trình (2). Khi đó ta thu được x + y-2x-y = 5-(-3) Tức là - x = 8, đây là phương trình bậc nhất một ẩn."
     },
     {
-      "question": "\n            Một mảnh vườn được đánh thành nhiều luống, mỗi luống trồng cùng một số \n            cây cải bắp. Hãy tính số cây cải bắp được trồng trên mảnh vườn đó, biết \n            rằng:<br>\n            - Nếu tăng thêm 8 luống, nhưng mỗi luống trồng ít đi 3 cây cải bắp thì số \n            cải bắp của cả vườn sẽ ít đi 108 cây;<br>\n            - Nếu giảm đi 4 luống, nhưng mỗi luống trồng thêm 2 cây thì số cải bắp cả \n            vườn sẽ tăng thêm 64 cây.<br>\n        ",
+      "question": "Cho hệ phương trình {{ -2x + 2y = -1 | 3x + y = 7 }. Khi giải hệ phương trình bằng phương pháp thế (biểu diễn y theo x, ta được hệ thức biểu diễn y theo x là",
       "answers": [
-        "720",
-        "1080",
-        "648",
-        "900"
+        "y = 7 - 3x",
+        "y = 7+ 3x",
+        "y = 3x - 7",
+        "y = -1 + 2x"
       ],
-      "explain": "Gọi x là số luống, y là số cây cải bắp ở mỗi luống (x, y ∈ ℕ*). Số cây cả vườn là xy.<br>• Khi tăng 8 luống, giảm 3 cây/luống: (x + 8)(y − 3) = xy − 108 ⇔ −3x + 8y = −84 ⇔ 3x − 8y = 84 (1).<br>• Khi giảm 4 luống, thêm 2 cây/luống: (x − 4)(y + 2) = xy + 64 ⇔ 2x − 4y = 72 ⇔ x − 2y = 36 (2).<br>Ta có hệ:<br>{{SYS: 3x − 8y = 84 ;; x − 2y = 36}}<br>Từ (2) suy ra x = 2y + 36, thế vào (1): 3(2y + 36) − 8y = 84 ⇔ 6y + 108 − 8y = 84 ⇔ −2y = −24 ⇒ y = 12.<br>Suy ra x = 2(12) + 36 = 60.<br>Vậy số cây cải bắp cả vườn là: 60 × 12 = 720 (cây)."
+      "explain": "Xét phương trình {{ -2x + 2y = -1(1) | 3x + y = 7(2) } Từ phương trình (2), ta có: y = 7 - 3x."
+    },
+    {
+      "question": "Cho hệ phương trình {{ 4x + 7y = 1(1) | -x-5y = 0(2) }. Khi giải hệ phương trình bằng phương pháp cộng đại số, để được phương trình bậc nhất một ẩn, một trong những cách đơn giản nhất là",
+      "answers": [
+        "Nhân phương trình (2) với 4 rồi cộng từng vế của phương trình mới với phương trình (1)",
+        "Cộng từng vế của phương trình (1) với phương trình (2)",
+        "Trừ từng vế của phương trình (1) cho phương trình (2)",
+        "Nhân hai vế phương trình (1) với 5 và nhân hai vế phương trình (2) với 7, rồi cộng từng vế của hai phương trình mới với nhau"
+      ],
+      "explain": "Từ hệ phương trình đã cho, cách đơn giản nhất để thu được phương trình bậc nhất một ẩn bằng phương pháp cộng đại số là nhân phương trình (2) với 4, ta được phương trình mới là - 4x - 20y = 0 rồi cộng từng vế của phương trình này với phương trình (1). Khi đó ta thu được 4x + (-4x) + 7y + (- 20y)= 1+ 0, tức là -13y = 1"
     }
   ],
   "2-2": [
     {
-      "question": "Giải hệ phương trình<br>{{SYS: 3x + 2y = 6 ;; 2x − 2y = 14}}<br>bằng phương pháp cộng đại số:",
+      "question": "Biết hệ phương trình {{ ax-3y = 1 | x + by = -5 } nhận cặp số (2; - 3) là một nghiệm. Khi đó, giá trị của a, b là",
       "answers": [
-        "(4; -3)",
-        "(1; 2)",
-        "(4; 0)",
-        "(3; -4)"
+        "a = - 4; b = 7/3",
+        "a = 4; b = 7/3",
+        "a = 4; b = -7/3",
+        "a = - 4; b = -7/3"
       ],
-      "explain": "\n            Cộng từng vế của hai phương trình ta được 3x + 2y + 2x - 2y = 20 \n            hay 5x = 20, suy ra x = 4.<br><br>\n            Thế x = 4 vào phương trình thứ nhất, ta được 3 . 4 + 2y = 6 \n            hay 2y = -6, suy ra y = -3.<br><br>\n            Vậy hệ phương trình đã cho có nghiệm là (4; -3).<br><br>\n        "
+      "explain": "Vì hệ phương trình {{ ax-3y = 1 | x + by = -5 } nhận cặp số (2; -3) là nghiệm nên ta thay x = 2 và y = - 3 vào hai phương trình của hệ đã cho, ta được: {{ a·2-3·(-3) = 1 | 2 + b·(-3) = -5 } hay {{ 2a = -8 | -3b = -7 } nên {{ a = -4 | b = 7/3 }. Vậy a = - 4; b = 7/3."
     },
     {
-      "question": "Giải hệ phương trình<br>{{SYS: 0,3x + 0,5y = 3 ;; 1,5x − 2y = 1,5}}<br>bằng phương pháp cộng đại số:",
+      "question": "Hệ phương trình {{ 3(x + y) + 2(x-y) = 6 | (x + y) + 3(x-y) = 4 } nhận cặp số nào sau đây là nghiệm?",
       "answers": [
-        "(5; 3)",
-        "(4; 6)",
-        "(-2; 7)",
-        "(1; 1)"
+        "(8/7;2/7)",
+        "(-8/7;2/7)",
+        "(8/7;-2/7)",
+        "(-8/7;-2/7)"
       ],
-      "explain": "Nhân hai vế phương trình thứ nhất với 10 và phương trình thứ hai với 2, ta được:<br>{{SYS: 3x + 5y = 30 ;; 3x − 4y = 3}}<br>Trừ từng vế hai phương trình: 9y = 27 ⇒ y = 3.<br>Thế y = 3 vào 3x − 4y = 3: 3x − 12 = 3 ⇒ 3x = 15 ⇒ x = 5.<br>Vậy nghiệm của hệ là (5; 3)."
+      "explain": "Từ phương trình thứ nhất của hệ ta có: 3x + 3y + 2x-2y = 6 hay 5x + y = 6. Từ phương trình thứ hai của hệ ta có: x + y + 3x-3y = 4 hay 4x-2y = 4 suy ra 2x-y = 2. Từ đó, ta có hệ phương trình {{ 5x + y = 6 | 2x-y = 2 }. Sử dụng máy tính cầm tay, ta lần lượt bấm các phím theo thứ tự: Trên màn hình hiện ra kết quả x = 8/7, ấn thêm phím ta thấy màn hình hiện kết quả y = 2/7. Vậy hệ phương trình đã cho có nghiệm là (8/7;2/7)."
+    },
+    {
+      "question": "Cho hệ phương trình {{ x + y = 2 | 2x-5y = 11 }có nghiệm là (x; . Khi đó tổng của x và y bằng",
+      "answers": [
+        "2",
+        "- 1",
+        "3",
+        "- 2"
+      ],
+      "explain": "Cách 1. Sử dụng máy tính cầm tay, ta lần lượt bấm các phím theo thứ tự: Trên màn hình hiện ra kết quả x = 3 ấn thêm phím ta thấy màn hình hiện kết quả y = -1. Như vậy, hệ phương trình đã cho có nghiệm là (3; - 1). Khi đó, x + y = 3 + (-1) = 2. Cách 2. Xét hệ phương trình {{ x + y = 2(1) | 2x-5y = 11(2) } Từ phương trình (1) ta có x = 2 - y. Thế x = 2- y vào phương trình (2) ta được phương trình 2(2-y)-5y = 11. Giải phương trình: 2(2-y)-5y = 11 4-2y-5y = 11 -7y = 7 y = - 1 Thay y = -1 vào phương trình x = 2 - y, ta được x = 2-(-1) = 3. Như vậy, hệ phương trình đã cho có nghiệm là (3; - 1). Khi đó, x + y = 3 + (-1) = 2."
+    },
+    {
+      "question": "Cho hệ phương trình {{ x + 3y = 1 | 2x-y = -5 } có nghiệm là (x; y). Tổng lập phương của x và y là",
+      "answers": [
+        "-7",
+        "- 1",
+        "1",
+        "5"
+      ],
+      "explain": "Cách 1. Sử dụng máy tính cầm tay, ta lần lượt bấm các phím theo thứ tự: Trên màn hình hiện ra kết quả x = - 2 ấn thêm phím ta thấy màn hình hiện kết quả y = 1. Như vậy, hệ phương trình đã cho có nghiệm là (- 2; 1). Khi đó, x³ + y³ = (-2)³ + 1³ = -7. Cách 2. Xét hệ phương trình {{ x + 3y = 1(1) | 2x-y = -5(2) } Từ (1) suy ra x = 1 - 3y. Thế x = 1 - 3y vào (2) ta được phương trình 2(1-3y)-y = -5. Giải phương trình: 2(1-3y)-y = -5 2 - 6y - y = - 5 - 7y = - 7 y = 1 Thay y = 1 vào phương trình x = 1 - 3y, ta được: x = 1 - 3.1= - 2 Như vậy, hệ phương trình đã cho có nghiệm là (- 2; 1). Khi đó, x³ + y³ = (-2)³ + 1³ = -7. III. Vận dụng"
     }
   ],
   "2-3": [
     {
-      "question": "Giải hệ phương trình<br>{{SYS: 2x − y = −3 ;; −2m²x + 9y = 3(m + 3)}}<br>trong trường hợp m = −2:",
+      "question": "Cho (x; y) là nghiệm của hệ phương trình {{ 3/x + 2/y = 7 | 2/x-5/y = -27 } và cùng với các khẳng định sau: (i) Hệ phương trình cho điều kiện xác định là x ≠ 0 và y ≠ 0. (ii) Hệ phương trình có nghiệm là (- 1; 5). (iii) Tổng bình phương của x và y lớn hơn 20. Có bao nhiêu khẳng định đúng trong các khẳng định trên?",
       "answers": [
-        "(-<sup>12</sup>/<sub>5</sub>; -<sup>9</sup>/<sub>5</sub>)",
-        "Vô nghiệm",
-        "(3; 2)",
-        "(-1; 5)"
+        "1",
+        "0",
+        "2",
+        "3"
       ],
-      "explain": "Với m = −2 ta có hệ phương trình:<br>{{SYS: 2x − y = −3 ;; −8x + 9y = 3}}<br>Nhân hai vế phương trình thứ nhất với 4:<br>{{SYS: 8x − 4y = −12 ;; −8x + 9y = 3}}<br>Cộng từng vế hai phương trình: 5y = −9 ⇒ y = -9/5.<br>Thế vào 2x − y = −3 ⇒ 2x = −3 − 9/5 = -24/5 ⇒ x = -12/5.<br>Vậy nghiệm của hệ là (-12/5; -9/5)."
+      "explain": "Hệ phương trình cho điều kiện xác định là x ≠ 0 và y ≠ 0. Nhân hai vế của phương trình thứ nhất của hệ với 2 và nhân hai vế của phương trình thứ hai của hệ với 3, ta được hệ mới: {{ 6/x + 4/y = 14 | 6/x-15/y = -81 } Trừ từng vế phương trình thứ nhất cho phương trình thứ hai của hệ mới, ta được: 19/y = 95, suy ra 1/y = 5 nên y = 1/5 (thỏa mãn). Thay 1/y = 5 vào phương trình 3/x + 2/y = 7, ta được: 3/x + 2·5 = 7 suy ra 3/x = -3 nên x = - 1 (thỏa mãn). Như vậy, hệ phương trình đã cho có nghiệm là (-1;1/5). Tổng bình phương của x và y là: − 1 2 + 1 5 2 = 26 25"
     },
     {
-      "question": "Giải hệ phương trình<br>{{SYS: 2x − y = −3 ;; −2m²x + 9y = 3(m + 3)}}<br>trong trường hợp m = −3:",
+      "question": "Để mở chương trình giải hệ phương trình bậc nhất hai ẩn bằng máy tính cầm tay, ta ấn liên tiếp các phím:",
       "answers": [
-        "Vô nghiệm",
-        "(-3; -2)",
-        "(5; 5)",
-        "(-1; 6)"
+        "A. [MODE] [5] [2]",
+        "B. [MODE] [5] [1]",
+        "C. [MODE] [5] [3]",
+        "D. [MODE] [1]"
       ],
-      "explain": "Với m = −3 ta có hệ phương trình:<br>{{SYS: 2x − y = −3 ;; −18x + 9y = 0}}<br>Chia hai vế phương trình thứ hai cho 9:<br>{{SYS: 2x − y = −3 ;; −2x + y = 0}}<br>Cộng từng vế hai phương trình: 0x + 0y = −3 (vô lí).<br>Vậy hệ phương trình đã cho vô nghiệm."
+      "explain": "Khi tìm nghiệm (đúng hoặc gần đúng) của hệ hai phương trình bậc nhất hai ẩn bằng cách sử dụng máy tính cầm tay, trước tiên, ta cần mở chương trình giải hệ phương trình bậc nhất hai ẩn. Khi đó ta ấn liên tiếp các phím: II. Thông hiểu",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Phím bấm máy tính mở hệ phương trình",
+        "params": {
+          "tag": "Phím bấm máy tính mở hệ phương trình",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 80\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><text x=\"10\" y=\"45\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#000000\">A.</text><rect x=\"35\" y=\"20\" width=\"65\" height=\"32\" rx=\"3\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"42\" y=\"41\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#2563eb\">MODE</text><rect x=\"108\" y=\"20\" width=\"28\" height=\"32\" rx=\"3\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"118\" y=\"41\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">5</text><rect x=\"144\" y=\"20\" width=\"28\" height=\"32\" rx=\"3\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"154\" y=\"41\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">2</text><circle cx=\"180\" cy=\"42\" r=\"2\" fill=\"#000000\"/><text x=\"195\" y=\"45\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#000000\">B.</text><rect x=\"220\" y=\"20\" width=\"65\" height=\"32\" rx=\"3\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"227\" y=\"41\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#2563eb\">MODE</text><rect x=\"293\" y=\"20\" width=\"28\" height=\"32\" rx=\"3\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"303\" y=\"41\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">5</text><rect x=\"329\" y=\"20\" width=\"28\" height=\"32\" rx=\"3\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"339\" y=\"41\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">1</text><circle cx=\"365\" cy=\"42\" r=\"2\" fill=\"#000000\"/><text x=\"380\" y=\"45\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#000000\">C.</text><rect x=\"405\" y=\"20\" width=\"65\" height=\"32\" rx=\"3\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"412\" y=\"41\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#2563eb\">MODE</text><rect x=\"478\" y=\"20\" width=\"28\" height=\"32\" rx=\"3\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"488\" y=\"41\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">5</text><rect x=\"514\" y=\"20\" width=\"28\" height=\"32\" rx=\"3\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"524\" y=\"41\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e293b\">3</text><circle cx=\"550\" cy=\"42\" r=\"2\" fill=\"#000000\"/><text x=\"565\" y=\"45\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#000000\">D.</text><rect x=\"590\" y=\"20\" width=\"50\" height=\"32\" rx=\"3\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"597\" y=\"41\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#2563eb\">MODE</text></svg>"
+        }
+      }
     },
     {
-      "question": "Giải hệ phương trình<br>{{SYS: 2x − y = −3 ;; −2m²x + 9y = 3(m + 3)}}<br>trong trường hợp m = 3:",
+      "question": "Với giá trị nào của tham số m thì hệ phương trình {{ 2x + y = 3 | (2m + 1)x + 2y = 7 } có nghiệm duy nhất x=y?",
       "answers": [
-        "Vô nghiệm",
-        "(-3; -2)",
-        "(5; 5)",
-        "(-1; 6)"
+        "2",
+        "3",
+        "1",
+        "4"
       ],
-      "explain": "Với m = 3 ta có hệ phương trình:<br>{{SYS: 2x − y = −3 ;; −18x + 9y = 18}}<br>Chia hai vế phương trình thứ hai cho 9:<br>{{SYS: 2x − y = −3 ;; −2x + y = 2}}<br>Cộng từng vế hai phương trình: 0x + 0y = −1 (vô lí).<br>Vậy hệ phương trình đã cho vô nghiệm."
+      "explain": "Thay x=y vào hệ phương trình đã cho, ta được: {{ 2y + y = 3 | (2m + 1)y + 2y = 7 } hay {{ 3y = 3 | (2m + 3)y = 7(1) } Với 3y=3, ta có: y=1. Thay y=1 vào phương trình (1), ta được: (2m + 3)·1 = 7 2m + 3 = 7 2m = 4 m = 2 Vậy m=2 thỏa mãn yêu cầu bài toán."
+    },
+    {
+      "question": "Có bao nhiêu giá trị nguyên của m để hệ phương trình {{ mx + 2my = m + 1 | x + (m + 1)y = 2 }có nghiệm duy nhất (x;y) sao cho G=x-y nhận giá trị nguyên?",
+      "answers": [
+        "3",
+        "4",
+        "2",
+        "5"
+      ],
+      "explain": "Ta có: {{ mx + 2my = m + 1(1) | x + (m + 1)y = 2(2) } Từ phương trình (2), ta có: x = 2-(m + 1)y. Thay x = 2-(m + 1)y vào phương trình (1), ta được: m[2-(m + 1)y] + 2my = m + 1 2m-(m² + m)y + 2my = m + 1 (-m² + m)y = -m + 1 -m(m-1)y = -(m-1) Để phương trình có nghiệm duy nhất thì m ≠ 0 và m ≠ 1 Khi đó ta có y = (-(m-1))/(-m(m-1)) = 1/m. Suy ra x = 2-(m + 1)·1/m= (2m-m-1)/(m) = (m-1)/(m). Vì vậy G = x-y = (m-1)/(m)-1/m= 1-1/m-1/m = 1-2/m. Với m ∈ ℤ, để biểu thức A nhận giá trị nguyên thì 2/m nhận giá trị nguyên. Suy ra m ∈ Ư(2) = {-2;-1;1;2}. So với điều kiện m ≠ 0 và m ≠ 1 ta nhận m ∈ {-2;-1;2}. Do đó, có 3 giá trị thỏa mãn. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 1: Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn Trắc nghiệm Toán 9 Bài 3: Giải bài toán bằng cách lập hệ phương trình Trắc nghiệm tổng hợp Toán 9 Chương 1 Trắc nghiệm Toán 9 Bài 4: Phương trình quy về phương trình bậc nhất một ẩn Trắc nghiệm Toán 9 Bài 5: Bất đẳng thức và tính chất Trắc nghiệm Toán 9 Bài 6: Bất phương trình bậc nhất một ẩn Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
     }
   ],
   "2-4": [
     {
-      "question": "Cặp số nào sau đây là nghiệm của hệ phương trình:<br>{{SYS: 5x + 7y = −1 ;; 3x + 2y = −5}}",
+      "question": "Trong các hệ thức sau, hệ thức nào không phải là phương trình bậc nhất hai ẩn?",
       "answers": [
-        "(-3; 2)",
-        "(-1; 1)",
-        "(2; -3)",
-        "(5; 5)"
+        "0x + 0y = 2",
+        "2x + 3y = - 5",
+        "0x - 7y = 1",
+        "4x - 0y = 11"
       ],
-      "explain": "Nhân hai vế phương trình thứ nhất với 3 và phương trình thứ hai với 5, ta được:<br>{{SYS: 15x + 21y = −3 ;; 15x + 10y = −25}}<br>Trừ từng vế hai phương trình: 11y = 22 ⇒ y = 2.<br>Thế y = 2 vào 3x + 2y = −5: 3x + 4 = −5 ⇒ 3x = −9 ⇒ x = −3.<br>Vậy nghiệm của hệ là (−3; 2)."
+      "explain": "Phương trình bậc nhất hai ẩn x, y là hệ thức dạng: ax + by = c trong đó a, b, c là những số cho trước, a ≠ 0 hoặc b ≠ 0. Ta thấy hệ thức ởcó cả hai số a, b đều bằng 0. Do đó hệ thức ởkhông phải là phương trình bậc nhất hai ẩn."
     },
     {
-      "question": "\n            Trên mặt phẳng tọa độ Oxy, cho các điểm A(1; 2), B(5; 6), C(2; 3), \n            D(-1; -1). Đường thẳng 4x - 3y = -1 đi qua hai điểm nào trong các \n            điểm đã cho?\n        ",
+      "question": "Hệ số a, b và c tương ứng của phương trình bậc nhất hai ẩn -7x - 12 = 0 là",
       "answers": [
-        "C và D",
-        "A và B",
-        "B và C",
-        "D và A"
+        "a = -7, b= 0, c = 12",
+        "a = -7, b = -12, c = 0",
+        "a = 0, b = -7, c = 12",
+        "a = 0, b = -12, c =0"
       ],
-      "explain": "\n            • Thay x = 1; y = 2 vào phương trình đường thẳng, ta có:<br><br>\n            4 . 1 - 3 . 2 = 4 - 6 = -2 ≠ -1.<br><br>\n            Suy ra đường thẳng 4x - 3y = -1 không đi qua A(1; 2).<br><br>\n            Do đó, loại đáp án (A và D).<br><br>\n            • Thay x = 5; y = 6 vào phương trình đường thẳng, ta có:<br><br>\n            4 . 5 - 3 . 6 = 20 - 18 = 2 ≠ -1.<br><br>\n            Suy ra đường thẳng 4x - 3y = -1 không đi qua B(5; 6).<br><br>\n            Do đó, loại đáp án (B và C).<br><br>\n            • Thay x = 2; y = 3 vào phương trình đường thẳng, ta có:<br><br>\n            4 . 2 - 3 . 3 = 8 - 9 = -1.<br><br>\n            Suy ra đường thẳng 4x - 3y = -1 đi qua C(2; 3).\n        "
+      "explain": "Phương trình bậc nhất hai ẩn x, y là hệ thức dạng ã + by = c với a ≠ 0 hoặc b ≠ 0. Ta viết phương trình -7x -12 = 0 thành -7x + 0y = 12. Do đó, ta có a = -7, b = 0, c = 12."
     },
     {
-      "question": "\n            Tìm các hệ số x, y trong phản ứng hóa học đã được cân bằng sau:\n            <p class=\"highlight red indent\">4Al + xO<sub>2</sub> → \n            yAl<sub>2</sub>O<sub>3</sub></p>\n        ",
+      "question": "Cặp số nào sau đây là nghiệm của phương trình 3x - 2y + 1 = 0?",
       "answers": [
-        "x = 3; y = 2",
-        "x = 1; y = 2",
-        "x = 1; y = 1",
-        "x = 2; y = 2"
+        "(-1; -1)",
+        "(- 1; 1)",
+        "(5; 3)",
+        "(0;1)"
       ],
-      "explain": "Cân bằng số nguyên tử Al và O ở hai vế ta có hệ:<br>{{SYS: 4 = 2y ;; 2x = 3y}}<br>Suy ra y = 2 và x = 3."
+      "explain": "⦁ Thay x = -1, y = 1 vào phương trình 3x -2y +1 = 0 ta được: 3·(-1)-2·1 + 1 = -4 ≠ 0. Do đó cặpa = 2,b = 9,c = 10 số (-1; 1) không là nghiệm của phương trình 3x - 2y +1 =0. ⦁ Thay x = 5, y = 3 vào phương trình 3x - 2y + 1 = 0, ta được: 3·5-2·3 + 1 = 10 ≠ 0. Do đó cặp số (5; 3) không là nghiệm của phương trình 3x - 2y +1 = 0 ⦁ Thay x = 0, y = 1 vào phương trình 3x - 2y + 1 = 0 ta được: Do đó cặp số (0; 1) không là nghiệm của phương trình 3x - 2y + 1 = 0. ⦁ Thay x = -1, y = -1 vào phương trình 3x - 2y +1 = 0 ta được: 3·(-1)-2·(-1) + 1 = 0 (đúng). Do đó cặp số (-1; 1) là nghiệm của phương trình 3x - 2y + 1= 0"
     },
     {
-      "question": "Tìm a và b sao cho hệ phương trình:<br>{{SYS: ax + by = 1 ;; ax + (2 − b)y = 3}}<br>có nghiệm là (1; −2):",
+      "question": "Cho hệ phương trình {{ 2x + 9y = 10 | 5y-3x = -6 }, hệ số a, b, c và a^',b^',c^' của hệ phương trình theo dạng hệ hai phương trình bậc nhất một ẩn là",
       "answers": [
-        "a = 4; b = <sup>3</sup>/<sub>2</sub>",
-        "a = <sup>2</sup>/<sub>5</sub>; b = <sup>4</sup>/<sub>7</sub>",
-        "a = 1; b = -2",
-        "Không có giá trị của a và b thoả mãn"
+        "a = 2,b = 9,c = 10 và a^' = -3,b^' = 5,c^' = -6",
+        "a = 9,b = 10,c = 2 và a^' = 5,b^' = -3,c^' = -6",
+        "a = 9,b = 2,c = -10 và a^' = 5,b^' = 3,c^' = -6",
+        "a = 2,b = 9,c = 10 và a^' = -3,b^' = -5,c^' = 6"
       ],
-      "explain": "Thay x = 1, y = −2 vào hệ phương trình ta được:<br>{{SYS: a − 2b = 1 ;; a − 2(2 − b) = 3}} ⇔ {{SYS: a − 2b = 1 ;; a + 2b = 7}}<br>Cộng từng vế hai phương trình: 2a = 8 ⇒ a = 4.<br>Thế a = 4 vào a − 2b = 1 ⇒ 4 − 2b = 1 ⇒ 2b = 3 ⇒ b = 3/2.<br>Vậy a = 4 và b = 3/2."
+      "explain": "Ta viết hệ phương trình {{ 2x + 9y = 10 | 5y-3x = -6 } thành {{ 2x + 9y = 10 | -3x + 5y = -6 } có dạng {{ ax + by = c | a^'x + b^'y = c^' }. Trong đó,a = 2,b = 9,c = 10 và a^' = -3,b^' = 5,c^' = -6."
     }
   ],
   "3-1": [
     {
-      "question": "\n            Tìm số nhiên n có hai số, biết rằng tổng của hai chữ số bằng 12, \n            và nếu viết hai chữ số theo thứ tự ngược lại thì được một số lớn \n            hơn n là 36 đơn vị.\n        ",
+      "question": "Cho các hoạt động sau: (1) Lập hệ phương trình và đặt điều kiện thích hợp cho ẩn. (2) Kiểm tra điều kiện của nghiệm. (3) Giải hệ phương trình vừa tìm được. (4) Kết luận. Để giải bài toán bằng cách lập hệ phương trình, ta thực hiện các bước trên theo thứ tự nào?",
       "answers": [
-        "48",
-        "64",
-        "36",
-        "20"
+        "(1), (3), (2), (4)",
+        "(1), (3), (4), (2)",
+        "(3), (2), (1), (4)",
+        "(1), (2), (3), (4)"
       ],
-      "explain": "Gọi số cần tìm là ab (1 ≤ a ≤ 9; 0 ≤ b ≤ 9; a, b ∈ ℕ).<br>Tổng hai chữ số bằng 12 nên a + b = 12 (1).<br>Số viết ngược là ba = 10b + a, lớn hơn số ban đầu 36 nên (10b + a) − (10a + b) = 36 ⇔ b − a = 4 (2).<br>Ta có hệ phương trình:<br>{{SYS: a + b = 12 ;; −a + b = 4}}<br>Cộng từng vế hai phương trình: 2b = 16 ⇒ b = 8, suy ra a = 4.<br>Vậy số cần tìm là 48."
+      "explain": "Để giải bài toán bằng cách lập hệ phương trình, ta thực hiện như sau: Bước 1. Lập hệ phương trình: – Chọn ẩn số (thường chọn hai ẩn số) và đặt điều kiện thích hợp cho các ẩn số. – Biểu diễn các đại lượng chưa biết theo ẩn và các đại lượng đã biết. – Lập hệ phương trình biểu thị mối quan hệ giữa các đại lượng. Bước 2. Giải hệ phương trình vừa tìm được ở Bước 1. Bước 3. Trả lời: Kiểm tra xem trong các nghiệm vừa tìm được của hệ phương trình, nghiệm nào thỏa mãn, nghiệm nào không thỏa mãn điều kiện của ẩn. Bước 4. Kết luận. Vậy để giải bài toán bằng cách lập hệ phương trình, ta thực hiện các bước đã cho theo thứ tự (1), (3), (2), (4)."
     },
     {
-      "question": "\n            Một chiếc xe khách đi từ Thành phố Hồ Chí Minh đến Cần Thơ, \n            quãng đường dài 170 km. Sau khi xe khách xuất phát 1 giờ 40 phút, \n            một chiếc xe tải bắt đầu đi từ Cần Thơ về Thành phố Hồ Chí Minh \n            (trên cùng một tuyến đường với xe khách) và gặp xe khách sau đó \n            40 phút. Tính vận tốc mỗi xe, biết rằng mỗi giờ xe khách đi nhanh \n            hơn xe tải 15 km.\n        ",
+      "question": "Cho các hoạt động sau: (1) Biểu diễn các đại lượng chưa biết theo ẩn và các đại lượng đã biết. (2) Đặt điều kiện thích hợp cho ẩn. (3) Lập hệ phương trình biểu thị mối quan hệ giữa các đại lượng. (4) Chọn ẩn số (thường chọn hai ẩn số). Khi lập hệ phương trình để giải bài toán cách lập hệ phương trình, ta thực hiện các bước trên theo thứ tự nào?",
       "answers": [
-        "<p>xe khách: 60km/h</p>\n             <p>xe tải: 45km/h</p>",
-        "<p>xe khách: 45km/h</p>\n             <p>xe tải: 60km/h</p>",
-        "<p>xe khách: 40km/h</p>\n             <p>xe tải: 55km/h</p>",
-        "<p>xe khách: 35km/h</p>\n             <p>xe tải: 50km/h</p>"
+        "(4), (2), (1), (3)",
+        "(4), (1), (2), (3)",
+        "(2), (4), (1), (3)",
+        "(2), (4), (3), (1)"
       ],
-      "explain": "Gọi vận tốc xe khách và xe tải lần lượt là x, y (km/h; x > 15, y > 0).<br>Xe khách đi nhanh hơn xe tải 15 km/h nên x − y = 15 (1).<br>Thời gian xe khách đi là 1 giờ 40 phút + 40 phút = 7/3 giờ; xe tải đi 40 phút = 2/3 giờ nên (7/3)x + (2/3)y = 170 ⇔ 7x + 2y = 510 (2).<br>Từ hệ {{SYS: x − y = 15 ;; 7x + 2y = 510}} ⇒ y = x − 15 ⇒ 7x + 2(x − 15) = 510 ⇒ 9x = 540 ⇒ x = 60, y = 45."
+      "explain": "Khi lập hệ phương trình để giải bài toán cách lập hệ phương trình, ta thực hiện như sau: – Chọn ẩn số (thường chọn hai ẩn số). – Đặt điều kiện thích hợp cho các ẩn số. – Biểu diễn các đại lượng chưa biết theo ẩn và các đại lượng đã biết. – Lập hệ phương trình biểu thị mối quan hệ giữa các đại lượng. Vậy khi lập hệ phương trình để giải bài toán cách lập hệ phương trình, ta thực hiện các bước đã cho theo thứ tự (4), (2), (1), (3)."
+    },
+    {
+      "question": "Khi giải bài toán bằng cách lập hệ phương trình, kiểm tra điều kiện của nghiệm là",
+      "answers": [
+        "Kiểm tra xem trong các nghiệm vừa tìm được của hệ phương trình, nghiệm nào thỏa mãn, nghiệm nào không thỏa mãn điều kiện của ẩn",
+        "Kiểm tra ít nhất một nghiệm trong các nghiệm vừa tìm được của hệ phương trình, xemx ≤ 15,y ≤ 15. nghiệm đó thỏa mãn hay không thỏa mãn điều kiện của ẩn",
+        "Kiểm tra bất kì một nghiệm trong các nghiệm vừa tìm được của hệ phương trình, xem nghiệm đó thỏa mãn hay không thỏa mãn điều kiện của ẩn",
+        "Cả A, B, C đều sai"
+      ],
+      "explain": "Khi giải bài toán bằng cách lập hệ phương trình, kiểm tra điều kiện của nghiệm là kiểm tra xem trong các nghiệm vừa tìm được của hệ phương trình, nghiệm nào thỏa mãn, nghiệm nào không thỏa mãn điều kiện của ẩn."
+    },
+    {
+      "question": "Một nhóm học sinh mua tổng cộng 15 cốc trà sữa và hồng trà. Giá của cốc trà sữa, hồng trà lần lượt là 25 000 đồng và 22 000 đồng. Tổng số tiền nhóm học sinh đó phải trả là 363 000 đồng. Gọi x, y lần lượt là số cốc trà sữa và hồng trà nhóm học sinh đó đã mua. Khi đó điều kiện của hai ẩn x, y là",
+      "answers": [
+        "x,y ∈ ℕ và x ≤ 15,y ≤ 15",
+        "x,y ∈ ℕ và x ≤ 15",
+        "x,y ∈ ℕ và x ≤ y ≤ 15",
+        "x,y ∈ ℕ và x>y ≥ 15"
+      ],
+      "explain": "Vì số cốc trà sữa và hồng trà nhóm học sinh đó đã mua là số tự nhiên nên ta có x,y ∈ ℕ (1) Vì nhóm học sinh đó mua tổng cộng 15 cốc trà sữa và hồng trà nên x ≤ 15,y ≤ 15 (2) Từ (1), (2), ta thu được điều kiện của hai ẩn x, y là x,y ∈ ℕ và x ≤ 15,y ≤ 15."
+    },
+    {
+      "question": "Một mảnh vườn hình chữ nhật có chu vi 50 m. Nếu chiều dài tăng thêm 5m và chiều rộng giảm đi 6m thì diện tích của mảnh vườn giảm đi 50m².Giả sử x, y lần lượt là chiều dài, chiều rộng của mảnh vườn. Từ dữ kiện mảnh vườn hình chữ nhật có chu vi 50m, khi biểu diễn theo hai ẩn x, y ta được phương trình nào trong các phương trình sau đây?",
+      "answers": [
+        "x + y = 25",
+        "2x + y = 5",
+        "x - 2y = 25",
+        "x + y = 50"
+      ],
+      "explain": "Nửa chu vi của mảnh vườn hình chữ nhật là: 50: 2 = 25 (m). Vì mảnh vườn hình chữ nhật có nửa chu vi 25m nên ta có phương trình x + y = 25. II. Thông hiểu"
+    },
+    {
+      "question": "Một đoàn xe cần vận chuyển hàng hóa thiết yếu tới các vùng có lũ. Nếu xếp mỗi xe 15 tấn thì còn thừa lại 5 tấn, còn nếu xếp mỗi xe 16 tấn thì chở được thêm 3 tấn nữa. Gọi x và y lần lượt là số xe và số tấn hàng cần vận chuyển. Khi đó hệ phương trình biểu diễn mối quan hệ giữa x và y là",
+      "answers": [
+        "{{ 15x-y = -5 | 16x-y = 3. }",
+        "{{ 15x-y = 5 | 16x-y = -3. }",
+        "{{ 15x-y = 5 | 16x-y = 3. }",
+        "{{ 15x-y = -5 | 16x-y = -3. }"
+      ],
+      "explain": "Xếp mỗi xe 15 tấn thì còn thừa lại 5 tấn, suy ra số hàng chở được là 15x tấn. Do đó ta có phương trình 15x = y - 5 hay 15x - y = - 5 (1) Xếp mỗi xe 16 tấn thì chở được thêm 3 tấn nữa, suy ra số hàng chở được là 16x tấn. Do đó ta có phương trình 16x = y + 3 hay 16x - y = 3 (2) Từ (1), (2), ta có hệ phương trình {{ 15x-y = -5 | 16x-y = 3. }"
     }
   ],
   "3-2": [
     {
-      "question": "Giải hệ phương trình:<br>{{SYS: 1,5x − 0,6y = 0,3 ;; −2x + y = −2}}",
+      "question": "Một ô tô dự định đi từ A đến B trong một thời gian nhất định với một vận tốc xác định. Dữ kiện 1. Nếu ô tô tăng vận tốc thêm 15 km/h thì sẽ đến B sớm hơn 2 giờ so với dự định. Dữ kiện 2. Nếu ô tô giảm vận tốc đi 5 km/h thì sẽ đến B muộn 1 giờ so với dự định. Gọi x và y lần lượt là vận tốc dự định và thời gian dự định của ô tô đi hết quãng đường AB. Khẳng định nào sau đây là đúng?",
       "answers": [
-        "(-3; -8)",
-        "(0; -0,5)",
-        "(1; 0)",
-        "Vô nghiệm"
+        "Từ dữ kiện 2, ta có phương trình x - 5y = 5",
+        "Từ dữ kiện 1, ta có phương trình 2x - 15y = 30",
+        "Hệ phương trình biểu diễn mối quan hệ giữa x và y là {{ 2x-15y = 30 | x-5y = 5. }",
+        "Cả A, B, C đều đúng"
       ],
-      "explain": "Chia hai vế phương trình thứ nhất cho 0,3 và nhân phương trình thứ hai với 2:<br>{{SYS: 5x − 2y = 1 ;; −4x + 2y = −4}}<br>Cộng từng vế hai phương trình: x = −3.<br>Thế x = −3 vào −2x + y = −2: 6 + y = −2 ⇒ y = −8.<br>Vậy nghiệm của hệ là (−3; −8)."
+      "explain": "Quãng đường AB là xy (km). ⦁ Nếu ô tô tăng vận tốc thêm 15 km/h thì vận tốc của ô tô là x + 15(km/h). Khi đó ô tô đến B sớm hơn dự định là 2 giờ nên thời gian ô tô đi từ A đến B là y - 2 (giờ). Vì vậy ta có phương trình (x +15) (y - 2) = xy hay xy - 2x + 15y - 30 = xy. Tức là, -2x + 15 y = 30 (1) ⦁ Nếu ô tô giảm vận tốc đi 5km/h thì vận tốc của ô tô là x - 5 (km/h). Khi đó ô đến B muộn hơn dự định là 1 giờ nên thời gian ô tô đi là y + 1 (giờ). Vì vậy ta có phương trình (x - 5)(y + 1) = xy hay xy + x - 5y - 5 = xy"
     },
     {
-      "question": "Giải hệ phương trình:<br>{{SYS: 2(x − 2) + 3(1 + y) = −2 ;; 3(x − 2) − 2(1 + y) = −3}}",
+      "question": "Một sàn phòng hội trường dạng hình chữ nhật có chu vi 330m. Biết chiều dài hơn chiều rộng sàn phòng hội trường là 3 m. Gọi x và y lần lượt là chiều dài và chiều rộng của sàn phòng hội trường. Khẳng định nào sau đây là đúng?",
       "answers": [
-        "(1; −1)",
-        "(−1; 1)",
-        "(3; 2)",
-        "(4; −2)"
+        "Từ dữ kiện sàn phòng hội trường có chu vi 330 m ta có phương trình x + y = 165",
+        "Từ dữ kiện chiều dài hơn chiều rộng sàn phòng hội trường 3m ta có phương trình y - x = 3",
+        "Hệ phương trình biểu diễn mối quan hệ giữa x và y là {{ x + y = 330 | x-y = 3. }",
+        "Cả A, B, C đều đúng"
       ],
-      "explain": "Đặt a = x − 2, b = 1 + y. Hệ phương trình trở thành:<br>{{SYS: 2a + 3b = −2 ;; 3a − 2b = −3}}<br>Nhân phương trình đầu với 2, phương trình sau với 3 rồi cộng lại: 13a = −13 ⇒ a = −1 ⇒ b = 0.<br>• Với a = −1 ⇒ x − 2 = −1 ⇒ x = 1.<br>• Với b = 0 ⇒ 1 + y = 0 ⇒ y = −1.<br>Vậy nghiệm của hệ là (1; −1)."
+      "explain": "Nửa chu vi của sàn phòng hội trường là: 330: 2 = 165 (m) Vì nửa chu vi của sàn phòng hội trường là 165 m nên ta có phương trình x + y = 165 (1) Vì sàn phòng hội trường có chiều dài hơn chiều rộng 3 m nên ta có phương trình x - y = 3 (2) Từ (1), (2), ta có hệ phương trình {{ x + y = 165(1) | x-y = 3(2) }"
     },
     {
-      "question": "\n            Tìm số tự nhiên n có hai chữ số, biết rằng nếu viết thêm chữ số 3 \n            vào giữa hai chữ số của số n thì được một số lớn hơn số 2n là 585 \n            đơn vị, và nếu viết hai chữ số của số n theo thứ tự ngược lại thì \n            được một số nhỏ hơn số n là 18 đơn vị.\n        ",
+      "question": "Một khu đất dạng hình chữ nhật có chu vi 270 m. Biết chiều dài gấp 5 lần chiều rộng. Gọi x và y lần lượt là chiều dài, chiều rộng của khu đất. Cho các khẳng định sau: (i) Từ dữ kiện khu đất có chu vi 270 m ta có phương trình x + y = 270. (ii) Từ dữ kiện khu đất có chiều dài gấp 5 lần chiều rộng ta có phương trình x = 5y. (iii) Hệ phương trình biểu diễn mối quan hệ giữa x và y là {{ x + y = 270 | x = 5y. } Có bao nhiêu khẳng định đúng?",
       "answers": [
-        "75",
-        "82",
-        "31",
-        "77"
+        "1",
+        "0",
+        "2",
+        "3"
       ],
-      "explain": "\n            Gọi số có hai chữ số cần tìm là n = <span class=\"overline-text\">\n            ab</span> (10 <= <span class=\"overline-text\">ab</span>,\n            a ∈ N, b ∈ N)<br><br>\n            Sau khi viết thêm chữ số 3 vào giữa hai chữ số của số n thì ta được \n            số mới có dạng <span class=\"overline-text\">a3b</span><br><br>\n            Nếu viết thêm chữ số 3 vào giữa hai chữ số của số n thì được một số \n            lớn hơn số 2n là 585 đơn vị nên ta có phương trình<br>\n            <span class=\"overline-text\">a3b</span> - \n            2<span class=\"overline-text\">ab</span> = 585 <br><br>\n            100a + 30 + b - 2(10a + b) = 585<br>\n            100a + 30 + b - 20a - 2b = 585<br>\n            80a - b = 555 (1)<br><br>\n            Khi viết hai chữ số của số n theo thứ tự ngược lại thì ta được số có \n            dạng <span class=\"overline-text\">ba</span><br><br>\n            Theo bài, số <span class=\"overline-text\">ba</span> nhỏ hơn số\n            n = <span class=\"overline-text\">ab</span> 18 đơn vị nên ta có pt<br>\n            <span class=\"overline-text\">ab</span> - \n            <span class=\"overline-text\">ba</span> = 18<br>\n            10a + b - (10b + a) = 18<br>\n            10a + b - 10b - a = 18<br>\n            9a - 9b = 18<br>\n            a - b = 2 (2)<br><br>\n            Từ (1) và (2) ta có hệ phương trình:<br>{{SYS: 80a − b = 555 ;; a − b = 2}}<br>\n            <p class=\"highlight red indent\">a - b = 2</p><br>\n            Trừ từng vế của hai phương trình ta có<br><br> \n            (80a - b) - (a - b) = 555 - 2 hay 79a = 553, suy ra a = 7 \n            (thỏa mãn điều kiện).<br><br> \n            • Với a = 7 thay vào phương trình thứ hai ta được b = 5 \n            (thỏa mãn điều kiện).<br><br> \n            Vậy số tự nhiên n có hai chữ số cần tìm là 75.\n        "
+      "explain": "Gọi chiều dài, chiều rộng của khu đất lần lượt là x(m), y(m). Điều kiện: x > y > 0 Nửa chu vi của khu đất là: 270: 2 = 135 (m) Vì nửa chu vi của khu đất là 135 m nên ta có phương trình x + y = 135 (1) Vì khu đất có chiều dài gấp 5 lần chiều rộng nên ta có phương trình x = 5y (2) Từ (1), (2), ta có hệ phương trình {{ x + y = 135 | x = 5y. } Như vậy chỉ có khẳng định (ii) là đúng. III. Vận dụng"
     },
     {
-      "question": "\n            Trên cánh đồng có diện tích 160 ha của một đơn vị sản xuất, \n            người ta dành 60 ha để cấy thí điểm giống lúa mới, còn lại \n            vẫn cấy giống lúa cũ. Khi thu hoạch, đầu tiên người ta gặt \n            8 ha giống lúa cũ và 7 ha giống lúa mới để đối chứng. Kết quả \n            là 7 ha giống lúa mới cho thu hoạch nhiều hơn 8 ha giống lúa \n            cũ là 2 tấn thóc. Biết rằng tổng số thóc (cả hai giống) thu hoạch \n            cả vụ trên 160 ha là 860 tấn. Hỏi năng suất của mỗi giống lúa trên \n            1 ha là bao nhiêu tấn thóc?\n        ",
+      "question": "Một phòng học có 200 ghế được xếp thành từng dãy, số ghế ở mỗi dãy như nhau. Nếu kê thêm 2 dãy và mỗi dãy tăng thêm 1 ghế thì kê được 242 ghế. Kết luận nào sau đây đúng?",
       "answers": [
-        "Lúa cũ: 5 tấn thóc/ha<br>\n             Lúa mới: 6 tấn thóc/ha",
-        "Lúa cũ: 6 tấn thóc/ha<br>\n             Lúa mới: 5 tấn thóc/ha",
-        "Lúa cũ: 10 tấn thóc/ha<br>\n             Lúa mới: 3 tấn thóc/ha",
-        "Lúa cũ: 7 tấn thóc/ha<br>\n             Lúa mới: 4 tấn thóc/ha"
+        "Phòng học ban đầu có 20 dãy ghế, mỗi dãy có 10 ghế",
+        "Phòng học ban đầu có 10 dãy ghế, mỗi dãy có 20 ghế",
+        "Phòng học ban đầu có 12 dãy ghế, mỗi dãy có 15 ghế",
+        "Phòng học ban đầu có 10 dãy ghế, mỗi dãy có 25 ghế"
       ],
-      "explain": "Số ha cấy lúa cũ là 160 − 60 = 100 (ha). Gọi năng suất lúa cũ và lúa mới là x, y (tấn/ha; x, y > 0).<br>Ta có hệ phương trình:<br>{{SYS: 7y − 8x = 2 ;; 100x + 60y = 860}}<br>Giải hệ tìm được x = 5 (tấn/ha) và y = 6 (tấn/ha)."
+      "explain": "Gọi x, y lần lượt là số dãy và số ghế trong một dãy (x ∈ ℕ^*,y ∈ ℕ^*). Vì phòng học có tất cả 200 ghế nên ta có xy = 200 (1) Nếu kê thêm 2 dãy và mỗi dãy tăng thêm 1 ghế thì kê được 242 ghế nên ta có phương trình (x + 2)(y + 1) = 242 hay xy + x + 2y + 2 = 242 Tức là, xy + x + 2y = 240 (2) Thế xy = 200 vào phương trình (2), ta được 200 + x + 2y = 240 hay x + 2y = 40 (3) Từ (1), (3), ta có hệ phương trình {{ xy = 200(1) | x + 2y = 40(3) } Từ phương trình (3), ta có x = 40 - 2y (*) Thế (*) vào phương trình (1), ta được (40 - 2y)y = 200 hay 2y²-40y + 200 = 0. Giải phương trình: 2y²-40y + 200 = 0 y²-20y + 100 = 0. (y-10)² = 0. y - 10 = 0 y = 10 (thỏa mãn điều kiện) Với y = 10, ta có x = 40 - 2y = 40 - 2.10= 20 (thỏa mãn điều kiện). Vậy phòng học ban đầu có 20 dãy ghế, mỗi dãy có 10 ghế."
+    },
+    {
+      "question": "Bác Xuân đến siêu thị mua một máy hút ẩm và một cái quạt cây với tổng số tiền theo giá niêm yết là 9 triệu đồng. Tuy nhiên do siêu thị khuyến mại để tri ân khách hàng nên giá của máy hút ẩm và quạt cây đã lần lượt được giảm 20% và 10% so với giá niêm yết. Do đó bác Xuân đã được giảm 1,6 triệu đồng khi mua hai sản phẩm trên. Hỏi theo giá niêm yết, nếu bác Xuân mua hai máy hút ẩm và ba cái quạt cây thì bác Xuân phải trả cho siêu thị bao nhiêu tiền?",
+      "answers": [
+        "20",
+        "21",
+        "19",
+        "22"
+      ],
+      "explain": "Gọi x (triệu đồng) là giá niêm yết của máy hút ẩm và y (triệu đồng) là giá niêm yết của quạt cây (0<x<9, 0<y<9) Tổng số tiền của máy hút ẩm và quạt cây là 9 triệu đồng nên ta có phương trình x+y=9 (1) Khi máy hút ẩm được giảm 20% so với giá niêm yết và quạt cây được giảm 10% so với giá niêm yết thì số tiền được giảm giá là 1,6 triệu đồng nên ta có phương trình: 20%.x + 10%.y = 1,6 hay 1/5x + 1/10y = 1,6(2) Từ (1), (2), ta có hệ phương trình {{ x + y = 9(1) | 1/5x + 1/10y = 1,6(2) } Từ phương trình (1), ta có x=9-y (*) Thế (*) vào phương trình (2), ta được 1/5(9-y) + 1/10y = 1,6 Giải phương trình: 1/5(9-y) + 1/10y = 1,6 9/5-1/5y + 1/10y = 1,6 -1/10y = -1/5 y=2 (thỏa mãn điều kiện). Thế y = 2 vào phương trình (*), ta được x=9-y=9-2=7 (thỏa mãn điều kiện). Vì vậy giá niêm yết của máy hút ẩm là 7 triệu đồng và quạt cây là 2 triệu đồng. Do đó số tiền theo giá niêm yết bác Xuân phải trả cho siêu thị khi mua hai máy hút ẩm và ba cái quạt cây là: 2.7+3.2=20 (triệu đồng)."
+    },
+    {
+      "question": "Một mảnh đất hình chữ nhật có chu vi 56 m. Nếu tăng chiều rộng thêm 2 m và giảm chiều dài đi 1 m thì diện tích của mảnh đất tăng thêm 18 m². Hỏi diện tích mảnh đất đó bằng bao nhiêu mét vuông?",
+      "answers": [
+        "192",
+        "193",
+        "191",
+        "194"
+      ],
+      "explain": "Gọi chiều dài, chiều rộng của mảnh đất hình chữ nhật lần lượt là x (m), y (m) (x>y>0,x>1). Vì chu vi của mảnh đất là 56 m nên ta có phương trình 2(x + y) = 56 hay x + y = 28(1) Diện tích của mảnh đất ban đầu là xy (m²) Nếu tăng chiều rộng thêm 2 m và giảm chiều dài đi 1 m thì lúc này, chiều dài mảnh đất là x-1 (m) và chiều rộng mảnh đất là y+2 (m). Khi đó diện tích mảnh đất tăng thêm 18 m²nên ta có phương trình (x-1)(y + 2) = xy + 18 hay xy + 2x-y-2 = xy + 18 Tức là, 2x-y=20 (2) Từ (1), (2), ta có hệ phương trình {{ x + y = 28(1) | 2x-y = 20(2) } Từ phương trình (2), ta có y=2x-20 (*) Thế (*) vào phương trình (1), ta được: x + 2x-20 = 28 hay 3x = 48, tức là, x = 16 (thỏa mãn điều kiện). Thế x=16 vào (*), ta được y = 2·16-20 = 12 (thỏa mãn điều kiện). Do đó chiều dài và chiều rộng của mảnh đất đó lần lượt là 16 m và 12 m. Như vậy, diện tích mảnh đất đó bằng 16·12 = 192(m²). TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 2: Giải hệ hai phương trình bậc nhất hai ẩn Trắc nghiệm tổng hợp Toán 9 Chương 1 Trắc nghiệm Toán 9 Bài 4: Phương trình quy về phương trình bậc nhất một ẩn Trắc nghiệm Toán 9 Bài 5: Bất đẳng thức và tính chất Trắc nghiệm Toán 9 Bài 6: Bất phương trình bậc nhất một ẩn Trắc nghiệm tổng hợp Toán 9 Chương 2 Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
     }
   ],
   "4-1": [
     {
-      "question": "\n            Giải phương trình (x + 1)(3x - 1) = 0\n        ",
+      "question": "Phương trình nào sau đây là phương trình tích?",
       "answers": [
-        "(-1; <sup>1</sup>/<sub>3</sub>)",
-        "(1; -2)",
-        "(-<sup>3</sup>/<sub>4</sub>; <sup>1</sup>/<sub>7</sub>)",
-        "(3; 2)"
+        "(x + 5)(x - 3 )= 0",
+        "x + 5 = x - 3",
+        "(x +5 )(x - 3) = 1",
+        "(x + 5)(x-3) ≠ 0"
       ],
-      "explain": "\n            Ta giải hai phương trình sau:<br><br>\n            ⦁ x + 1 = 0 suy ra x = -1.<br><br>\n            ⦁ 3x - 1 = 0 hay 3x = 1, suy ra x = \n            <sup>1</sup>/<sub>3</sub><br><br>\n            Vậy phương trình đã cho có hai nghiệm là x = -1 và \n            x = <sup>1</sup>/<sub>3</sub>\n        "
+      "explain": "Phương trình tích là (x + 5)(x - 3 )= 0."
     },
     {
-      "question": "\n            Giải phương trình (3x + 1)(2 - 4x) = 0\n        ",
+      "question": "Phương trình 3( x - 5) - 2x(5 - x) = 0 biến đổi về phương trình tích có dạng là",
       "answers": [
-        "(-<sup>1</sup>/<sub>3</sub>; <sup>1</sup>/<sub>2</sub>)",
-        "(0; -4)",
-        "(-<sup>5</sup>/<sub>2</sub>; <sup>3</sup>/<sub>2</sub>)",
-        "(-5; -2)"
+        "(x - 5) (3+ 2x) = 0",
+        "(x - 5) (3 - 2x) = 0",
+        "(x - 5) (2x - 3) = 0",
+        "(5- x) (3 - 2x) = 0"
       ],
-      "explain": "\n            Ta giải hai phương trình sau:<br><br>\n            ⦁ 3x + 1 = 0 hay 3x = -1, suy ra \n            x = -<sup>1</sup>/<sub>3</sub>.<br><br>\n            ⦁ 2 - 4x = 0 hay -4x = -2, suy ra \n            x = <sup>1</sup>/<sub>2</sub><br><br>\n            Vậy phương trình đã cho có hai nghiệm là \n            x = -<sup>1</sup>/<sub>3</sub> và \n            x = <sup>1</sup>/<sub>2</sub>\n        "
+      "explain": "Ta có: 3(x - 5) - 2x( 5 - x) = 0 3(x - 5) + 2x(x - 5) = 0 (x - 5)(3 + 2x) = 0"
     },
     {
-      "question": "\n            Trong một khu vườn hình vuông có cạnh bằng 15 m người ta làm một \n            lối đi xung quanh vườn có bề rộng là x (m) (H.2.1). Để diện tích \n            phần đất còn lại là 169 m2 thì bề rộng x của lối đi là bao nhiêu?<br>\n            <div class=\"container-img\">\n                <img class=\"center-content\" src=\"images/img1.png\">\n            </div>\n            \n        ",
+      "question": "Phương trình nào dưới đây là phương trình chứa ẩn ở mẫu?",
       "answers": [
-        "1m",
-        "2m",
-        "3m",
-        "1,5m"
+        "(x + 1)/(2x) + 3 = 0",
+        "2x/3-4 = 0",
+        "(x + 1)/(2) = (x + 3)/(4)",
+        "(x-1)/(2) = 0"
       ],
-      "explain": "\n            Phần đất còn lại có dạng hình vuông có độ dài cạnh là: \n            15 - x - x = 15 - 2x (m). Do độ dài cạnh của phần đất còn \n            lại lớn hơn 0 nên 15 - 2x > 0.<br><br>\n            Diện tích phần đất còn lại là: (15 - 2x)²(m²).<br><br>\n            Theo bài, diện tích phần đất còn lại là 169m² nên ta có phương \n            trình:<br><br>\n            (15 - 2x)² = 169.<br><br>\n            Giải phương trình: <br>\n            (15 - 2x)² = 169<br>\n            (15 - 2x)² - 132 = 0<br>\n            (15 - 2x - 13)(15 - 2x + 13) = 0<br>\n            (2 - 2x)(28 - 2x) = 0<br><br>\n            Ta giải hai phương trình sau:<br><br>\n            ⦁ 2 - 2x = 0 hay -2x = -2, suy ra x = 1.<br><br>\n            ⦁ 28 - 2x = 0 hay -2x = -28, suy ra x = 14.<br><br>\n            Với x = 1 thì độ dài cạnh của phần đất còn lại là 15 - 2.1 = 13 (m).<br>\n            Với x = 14 thì độ dài cạnh của phần đất còn lại là \n            15 - 2.14 = -13 < 0 (vô lí).<br>\n            Vậy để diện tích phần đất còn lại là 169m² thì bề rộng \n            của lối đi là 1m.\n        "
+      "explain": "Phương trình chứa ẩn ở mẫu là (x + 1)/(2x) + 3 = 0."
+    },
+    {
+      "question": "Điều kiện xác định của phương trình (x + 1)/(x-6) + 3x = (x-5)/(x² + 6) là",
+      "answers": [
+        "x ≠ 6",
+        "x ≠ -6",
+        "x ≠ 6 và x ≠ 0",
+        "x ≠ 6 và x ≠ -6"
+      ],
+      "explain": "Điều kiện xác định của phương trình là: x-6 ≠ 0 (do x² + 6>0 với mọi x ∈ ℝ) hay x ≠ 6."
     }
   ],
   "4-2": [
     {
-      "question": "\n            Tìm điều kiện xác định của phương trình sau: \n            <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">3x + 1</mi><mi style=\"font-weight: 600;\">2x - 1</mi></mfrac></math> = 1\n        ",
+      "question": "Mẫu thức chung đơn giản nhất khi quy đồng mẫu thức hai vế của phương trình (x + 3)/(x-3) + (2x-1)/(3-x) = 5 là",
       "answers": [
-        "x ≠ <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">1</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>",
-        "x ≠ 0",
-        "x ≠ <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">-1</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>",
-        "x > <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">1</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>"
+        "x - 3",
+        "(x-3)²",
+        "(x - 3) (3 - x)",
+        "5(x - 3)"
       ],
-      "explain": "\n            Vì 2x - 1 ≠ 0 khi 2x ≠ 1 hay x ≠ <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">1</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math> nên điều \n            kiện xác định của phương trình đã cho là x ≠ <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">1</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>\n        "
+      "explain": "Ta viết phương trình (x + 3)/(x-3) + (2x-1)/(3-x) = 5 thành (x + 3)/(x-3)-(2x-1)/(x-3) = 5 Do đó mẫu chung đơn giản nhất khi quy đồng mẫu thức hai vế của phương trình đó là x - 3. II. Thông hiểu"
     },
     {
-      "question": "\n            Tìm điều kiện xác định của phương trình sau: \n            <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">x</mi><mi style=\"font-weight: 600;\">x - 1</mi></mfrac></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">x + 1</mi><mi style=\"font-weight: 600;\">x</mi></mfrac></math> = 2\n        ",
+      "question": "Gọi S là tập hợp tất cả các nghiệm của phương trình - 4( x - 5) (9 - 3x) = 0. Khẳng định nào sau đây là đúng?",
       "answers": [
-        "x ≠ 1 và x ≠ 0",
-        "x ≠ 0",
-        "x ≠ 1",
-        "x ≠ <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">1</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>"
+        "S = {5;3}",
+        "S = {-5;3}",
+        "S = {5;-3}",
+        "S = {-5;-3}"
       ],
-      "explain": "\n            Ta có: x - 1 ≠ 0 khi x ≠ 1.<br><br>\n            Vậy điều kiện xác định của phương trình đã cho là x ≠ 1 và x ≠ 0.\n        "
+      "explain": "Giải phương trình: - 4(x - 5) (9 - 3x) = 0 (x - 5) (9 - 3x) = 0 x - 5 = 0 hoặc 9 - 3x = 0 x = 5 hoặc x = 3. Như vậy, các nghiệm của phương trình đã cho là x = 5; x = 3 Khi đó tập hợp tất cả các nghiệm của phương trình đã cho là S = {5;3}."
+    },
+    {
+      "question": "Phương trình (x + 6)/(x + 5) + 3/2 = 2 có nghiệm là",
+      "answers": [
+        "x = - 7",
+        "x = 7",
+        "x = -7/3",
+        "x = -3/7"
+      ],
+      "explain": "Điều kiện xác định: x ≠ -5. Giải phương trình: (x + 6)/(x + 5) + 3/2 = 2 (x + 6)/(x + 5) = 1/2 2(x + 6) = x + 5 2x + 12 = x + 5 x = - 7. Ta thấy x = - 7 thỏa mãn điều kiện xác định của phương trình. Vậy phương trình đã cho có nghiệm là x = - 7"
+    },
+    {
+      "question": "Điều kiện xác định của phương trình (2)/(x + 3)-(5x)/(x³ + 27) = (-x)/(x²-3x + 9) là",
+      "answers": [
+        "x ≠ -3",
+        "x ≠ 0 và x ≠ 3",
+        "x ≠ 3",
+        "x ∈ ℝ"
+      ],
+      "explain": "Ta có x³ + 27 = (x + 3)(x²-3x + 9). Ta thấy rằng x²-3x + 9 = (x-3/2)² + 27/4 ≠ 0 với mọi x ∈ ℝ. Điều kiện xác định của phương trình đã cho là: x + 3 ≠ 0, tức là x ≠ -3."
     }
   ],
   "4-3": [
     {
-      "question": "\n            Giải phương trình sau: x(x - 2) = 0\n        ",
+      "question": "Gọi S là tập hợp tất cả các nghiệm của phương trình x(4x + 8) - 16x - 32 = 0. Khẳng định nào sau đây là đúng?",
       "answers": [
-        "x = 0 hoặc x = 2",
-        "x = 0",
-        "x = 2",
-        "x = 1"
+        "S = {4;-2}",
+        "S = {4}",
+        "S = {-2}",
+        "S = ∅"
       ],
-      "explain": "\n            x(x - 2) = 0<br><br>\n            Suy ra x = 0 hoặc x - 2 = 0<br><br>\n            Do đó x = 0 hoặc x = 2.<br><br>\n            Vậy phương trình đã cho có nghiệm x = 0 hoặc x = 2.\n        "
+      "explain": "Giải phương trình: x(4x + 8) - 16x - 32 = 0 x(4x + 8) - 4(4x + 8) = 0 (x - 4) (4x + 8) = 0 4(x - 4)(x + 2) = 0 x - 4 = 0 hoặc x + 2 = 0 x = 4 hoặc x = - 2. Vì vậy phương trình đã cho có hai nghiệm là x = 4 và x = - 2 nên S = {4;-2}. III. Vận dụng"
     },
     {
-      "question": "\n            Giải phương trình sau: (x² - 4) + x(x - 2) = 0\n        ",
+      "question": "Cho hai biểu thức A = (3)/(3x + 1) + (2)/(1-3x) và B = (x-5)/(9x²-1). Có bao nhiêu giá trị nào của x để hai biểu thức A và B có cùng một giá trị?",
       "answers": [
-        "x = 2 và x = -1",
-        "x = 2 và x = -3",
-        "x = 1",
-        "x = -1 và x = 3"
-      ],
-      "explain": "\n            (x2 - 4) + x(x - 2) = 0<br><br>\n            (x - 2)(x + 2) + x(x - 2) = 0<br><br>\n            (x - 2)(x + 2 + x) = 0<br><br>\n            (x - 2)(2x + 2) = 0.<br><br>\n            Ta giải hai phương trình sau:<br><br>\n            ⦁ x - 2 = 0, suy ra x = 2.<br><br>\n            ⦁ 2x + 2 = 0 hay 2x = -2, suy ra x = -1.<br><br>\n            Vậy phương trình đã cho có nghiệm là x = 2 và x = -1.\n        "
-    },
-    {
-      "question": "\n            Bác An có một mảnh đất hình chữ nhật với chiều dài 14 m và \n            chiều rộng 12 m. Bác dự định xây nhà trên mảnh đất đó và dành \n            một phần diện tích đất để làm sân vườn như Hình 2.2. Biết diện \n            tích đất làm nhà là 100 m2. Hỏi x bằng bao nhiêu mét?<br>\n            <div class=\"container-img\">\n                <img src=\"assets/images/img1.png\">\n            </div>\n        ",
-      "answers": [
+        "1",
+        "0",
         "2",
-        "3",
-        "4",
-        "5"
+        "3"
       ],
-      "explain": "\n            Chiều dài của phần đất làm nhà là: 14 - (x + 2) = 12 - x(m). \n            Điều kiện x < 12.<br><br>\n            Chiều rộng của phần đất làm nhà là: 12 - x(m).<br><br>\n            Diện tích đất làm nhà là: (12 - x)² (m²).<br><br>\n            Theo bài, diện tích đất làm nhà là 100m² nên ta có phương trình:<br><br>\n            (12 - x)² = 100. (*)<br><br>\n            Giải phương trình (*):<br><br>\n            (12 - x)² - 10² = 0<br><br>\n            (12 - x - 10)(12 - x + 10) = 0<br><br>\n            (2 - x)(22 - x) = 0<br><br>\n            Suy ra 2 - x = 0 hoặc 22 - x = 0<br><br>\n            Do đó x = 2 hoặc x = 22.<br><br>\n            Ta thấy x = 2 thỏa mãn điều kiện x < 12.<br><br>\n            Vậy x = 2.<br><br>\n        "
+      "explain": "Theo đề, ta có A = B Tức là, (3)/(3x + 1) + (2)/(1-3x) = (x-5)/(9x²-1) (1) Điều kiện xác định: x ≠ 1/3 và x ≠ -1/3. Từ (1), ta có: (3)/(3x + 1)-(2)/(3x-1) = (x-5)/((3x + 1)(3x-1)) (3(3x-1))/((3x + 1)(3x-1))-(2(3x + 1))/((3x-1)(3x + 1)) = (x-5)/((3x + 1)(3x-1)) 3(3x - 1) - 2(3x + 1) = x - 5 9x - 3 - 6x - 2 = x - 5 2x = 0 x = 0 (thỏa mãn điều kiện xác định). Vậy khi x = 0 thì A = B"
+    },
+    {
+      "question": "Cho phương trình (2)/(x-2)-(3)/(x-3) =(3x-20)/((x-3)(x-2)). Hỏi phương trình có bao nhiêu nghiệm?",
+      "answers": [
+        "1",
+        "2",
+        "0",
+        "3"
+      ],
+      "explain": "Điều kiện xác định: x ≠ 2 và x ≠ 3. (2)/(x-2)-(3)/(x-3) = (3x-20)/((x-3)(x-2)) (2(x-3))/((x-3)(x-2))-(3(x-2))/((x-3)(x-2)) = (3x-20)/((x-3)(x-2)) 2(x - 3) - 3(x - 2) = 3x - 20 2x - 6 - 3x + 6 = 3x - 20 -4x = -20 x = 5 Ta thấy x = 5 thỏa mãn điều kiện của phương trình đã cho. Vậy phương trình đã cho có một nghiệm là x = 5."
+    },
+    {
+      "question": "Điều kiện xác định của phương trình (1)/(x² + 4) = (1)/(x-2) là",
+      "answers": [
+        "x ≠ 2",
+        "x ≠ -2",
+        "x ≠ 2;x ≠ -2",
+        "x ≠ -4"
+      ],
+      "explain": "Ta có: x² + 4>0 với mọi x ∈ ℝ. Do đó điều kiện xác định của phương trình đã cho là x-2 ≠ 0, hay x ≠ 2."
     }
   ],
   "5-1": [
     {
-      "question": "\n            Viết bất đẳng thức để mô tả tốc độ cho phép trong tình huống: \n            <p class=\"highlight red indent\">Ô tô ở làn giữa</p><br>\n            Gọi tốc độ của ô tô di duyển ở làn giữa là x(km/h)\n            <div class=\"container-img\">\n                <img src=\"assets/images/img1.png\">\n            </div>\n        ",
+      "question": "Bất đẳng thức mô tả phát biểu “ x là số không âm” là",
       "answers": [
-        "x &lt;= 50",
-        "x &gt;= 50",
-        "x &lt; 50",
-        "x &gt; 50"
+        "x ≥ 0",
+        "x ≤ 0",
+        "x < 0",
+        "x > 0"
       ],
-      "explain": "\n            Bất đẳng thức mô tả tốc độ cho phép ô tô di chuyển ở làn giữa là x <= 50\n        "
+      "explain": "Ta có: x là số không âm nên x ≥ 0."
     },
     {
-      "question": "\n            Viết bất đẳng thức để mô tả tốc độ cho phép trong tình huống: \n            <p class=\"highlight red indent\">Xe máy ở làn bên phải</p><br>\n            Gọi tốc độ của xe máy di duyển ở làn bên phải là x(km/h)\n            <div class=\"container-img\">\n                <img src=\"assets/images/img1.png\">\n            </div>\n        ",
+      "question": "Cho bất đẳng thức m > n Chọn kết luận đúng trong các kết luận sau:",
       "answers": [
-        "x &lt;= 50",
-        "x &gt;= 50",
-        "x &lt; 50",
-        "x &gt; 50"
+        "m - 4 > n - 4",
+        "m + 4 < n + 4",
+        "m - 1 < n - 1",
+        "n + 1 > m + 1"
       ],
-      "explain": "\n            Bất đẳng thức mô tả tốc độ cho phép xe máy di duyển ở làn bên phải là \n            x <= 50\n        "
+      "explain": "Vì m > n nên: ⦁ m + 4 > n + 4. ⦁ m - 4 > n - 4. ⦁ m - 1 > n - 1. ⦁ m + 1> n + 1 hay n + 1< m + 1."
+    },
+    {
+      "question": "Cho x-2 ≥ y-2. Bất đẳng thức thể hiện mối quan hệ giữa x và y là",
+      "answers": [
+        "y ≤ x",
+        "x < y",
+        "x > y",
+        "x ≤ y"
+      ],
+      "explain": "Vì x-2 ≥ y-2 nên x-2 + 2 ≥ y-2 + 2 hay x ≥ y."
+    },
+    {
+      "question": "Trong các cặp bất đẳng thức sau, cặp bất đẳng thức nào cùng chiều?",
+      "answers": [
+        "-1>-2√5 và 2>√3",
+        "2,5 < 5, 8 và 2>√3",
+        "4,7 < 8 và 8 > a",
+        "2√7>b và − 4 b"
+      ],
+      "explain": "Các cặp bất đẳng thức ở, C, D là các cặp bất đẳng thức ngược chiều. Cặp bất đẳng thức ởlà cặp bất đẳng thức cùng chiều."
     }
   ],
   "5-2": [
     {
-      "question": "\n            Không thực hiện phép tính, hãy so sánh:<br><br>\n            <p class=\"red indent\">A = 19 + 2023 và B = -31 + 2023</p>\n        ",
+      "question": "Giả sử t là số giờ làm việc tối thiểu của công nhân trong một ngày. Dùng kí hiệu để viết bất đẳng thức trong trường hợp: “Số giờ làm việc tối thiểu của công nhân trong một ngày là 8 giờ” ta được",
       "answers": [
-        "A &gt; B",
-        "A = B",
-        "A &lt; B",
-        "A &lt;= B"
+        "t ≥ 8",
+        "t > 8",
+        "t = 8",
+        "t < 8"
       ],
-      "explain": "\n            Vì 19 > -31 nên 19 + 2023 > -31 + 2023.\n        "
+      "explain": "Vì số giờ làm việc tối thiểu của công nhân trong một ngày là 8 giờ nên ta có t ≥ 8. II. Thông hiểu"
     },
     {
-      "question": "\n            Không thực hiện phép tính, hãy so sánh:<br><br>\n            <p class=\"highlight red indent\">A = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>2</mn></msqrt></math> + 2 và B = 4</p>\n        ",
+      "question": "Nếu a < b thì",
       "answers": [
-        "A &lt; B",
-        "A &gt; B",
-        "A = B",
-        "A &lt;= B"
+        "2a < 2b",
+        "-3a < - 3b",
+        "4a > 4b",
+        "3(b + 1) < 3(a +1)"
       ],
-      "explain": "\n            Ta có 2 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>4</mn></msqrt></math><br><br>\n            Vì 2 < 4 nên <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>2</mn></msqrt></math> < <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>4</mn></msqrt></math> hay <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>2</mn></msqrt></math> < 2<br><br>\n            Suy ra <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>2</mn></msqrt></math> + 2 < 2 + 2 hay <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>2</mn></msqrt></math> + 2 < 4\n        "
+      "explain": "– Nếu a < b thì: ⦁ 2a < 2b ⦁ -3a > - 3b ⦁ 4a < 4 b – Nếu a < b thì a + 1 < b + 1 Khi đó 3(a + 1) < 3( b +1). Vì"
+    },
+    {
+      "question": "Với hai số thực a, b khi ab < 0 thì ta nói:",
+      "answers": [
+        "a, b trái dấu",
+        "a, b cùng dương",
+        "a, b cùng âm",
+        "a, b cùng dấu"
+      ],
+      "explain": "Với hai số thực a, b, khi ab < 0 thì ta nói a, b trái dấu và ngược lại. Với hai số thực a, b, khi ab > 0 thì ta nói a, b cùng dương hoặc a, b cùng âm (hay a, b cùng dấu) và ngược lại."
+    },
+    {
+      "question": "Biết m + 2/3 = n , so sánh m , n ta được",
+      "answers": [
+        "m < n",
+        "n ≤ m",
+        "m > n",
+        "m ≤ n"
+      ],
+      "explain": "Vì m + 2/3 = n nên m-n = -2/3. Mà − 2 3"
     }
   ],
   "5-3": [
     {
-      "question": "\n            Thay |?| trong các biểu thức sau bởi dấu thích hợp (<, >) để được \n            khẳng định đúng.\n            <p class=\"highlight red indent\">13 . (-10,5) |?| 13 . 11,2</p> \n        ",
+      "question": "Biết a - 3 < b, so sánh a + 10 và b + 13 ta được",
       "answers": [
-        "&lt;",
-        "&gt;"
+        "a +10 < b +13",
+        "a + 10 > b + 13",
+        "a + 10 ≤ b + 13",
+        "a + 10 = b + 13"
       ],
-      "explain": "Vì 13 > 0 và −10,5 < 11,2 nên nhân hai vế với số dương 13 giữ nguyên chiều: 13 · (−10,5) < 13 · 11,2."
+      "explain": "Vì a - 3 < b nên a - 3 < b + 13 hay a + 10 < b + 13. III. Vận dụng"
     },
     {
-      "question": "\n            Một nhà tài trợ dự kiến tổ chức một buổi đi dã ngoại tập thể nhằm \n            giúp các bạn học sinh vùng cao trải nghiệm thực tế tại một trang \n            trại trong 1 ngày (từ 14h00 ngày hôm trước đến 12h00 ngày hôm sau). \n            Cho biết số tiền tài trợ dự kiến là 30 triệu đồng và giá thuê các \n            dịch vụ và phòng nghỉ là 17 triệu đồng 1 ngày, giá mỗi suất ăn trưa, \n            ăn tối là 60 000 đồng và mỗi suất ăn sáng là 30 000 đồng. Hỏi có thể \n            tổ chức cho nhiều nhất bao nhiêu bạn tham gia được?\n        ",
+      "question": "Cho các khẳng dịnh sau: Nếu a < b thì: i) 5a - 6 < 5b - 6. ii) 2a + 3 < 2b + 7. iii) 8 - 7a < 8 - 7b. iv) 11 - 4a > 9 - 4b. Hỏi có bao nhiêu khẳng định đúng trong các khẳng định trên?",
       "answers": [
-        "86",
-        "28",
-        "102",
-        "73"
+        "3",
+        "4",
+        "2",
+        "5"
       ],
-      "explain": "\n            Gọi x là số bạn học sinh có thể tham gia được (học sinh) (x ∈ N*)<br><br>\n            Theo bài, số tiền còn lại sau khi thu dịch vụ và phòng nghỉ là:<br><br>\n            30 - 17 = 13 (triệu đồng) = 13 000 (nghìn đồng).<br><br>\n            Số tiền ăn sáng, ăn trưa và ăn tối của 1 bạn là:<br><br>\n            60 000 + 30 000 + 60 000 = 150 000 (đồng) = 150 (nghìn đồng).<br><br>\n            Như vậy, số tiền ăn của x bạn học sinh trong chuyến đi là 150x \n            (nghìn đồng).<br><br>\n            Khi đó ta có: 150x ≤ 13 000.<br><br>\n            Suy ra x ≤ <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">13000</mi><mi style=\"font-weight: 600;\">150</mi></mfrac></math> hay \n            x ≤ <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">260</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math> = 86,(6)<br><br>\n            Mà x ∈ N* nên số bạn học sinh nhiều nhất có thể tham gia được là \n            86 bạn.<br><br>\n            Vậy nhà tài trợ có thể tổ chức cho nhiều nhất 86 bạn tham gia \n            được chuyến đi.\n        "
+      "explain": "⦁ Vì a < b nên 5a < 5b. Suy ra 5a - 6 < 5b - 6. Do đó khẳng định i) đúng. ⦁ Vì a < b nên 2a < 2b. Suy ra 2a + 3 < 2b + 3. Mà 2b + 3 < 2b + 7 nên 2a + 3 < 2b + 7. Do đó khẳng định ii) là đúng. ⦁ Vì a < b nên -7a > -7b. Suy ra 8 - 7a > 8 - 7b. Do đó khẳng định iii) là sai. ⦁ Vì a < b nên -4a > -4b. Suy ra 9 - 4a > 9 - 4b Mà 11 - 4a > 9 - 4a nên 11 - 4a > 9 - 4b. Do đó khẳng định iv) là đúng. Vậy có 3 khẳng định đúng."
+    },
+    {
+      "question": "Cho các số a, b thỏa mãn 4a + 1001b > 1001b + 6. Tính giá trị của biểu thức A = 7a +10 với a là số nguyên nhỏ nhất thỏa mãn bất đẳng thức trên.",
+      "answers": [
+        "24",
+        "25",
+        "23",
+        "26"
+      ],
+      "explain": "Ta có: 4a + 1001b > 1001b + 6 4a + 1001b + (-1001b) > 1001b + 6 + (-1001b) 4a > 6 a>3/2 Mà theo đề, a là số tự nhiên nhỏ nhất nên a = 2 Thay a = 2 vào A = 7a + 10 được A = 7.2 + 10 = 24. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 4: Phương trình quy về phương trình bậc nhất một ẩn Trắc nghiệm Toán 9 Bài 6: Bất phương trình bậc nhất một ẩn Trắc nghiệm tổng hợp Toán 9 Chương 2 Trắc nghiệm Toán 9 Bài 7: Căn bậc hai và căn thức bậc hai Trắc nghiệm Toán 9 Bài 8: Khai căn bậc hai với phép nhân và phép chia Trắc nghiệm Toán 9 Bài 9: Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
+    },
+    {
+      "question": "Phương trình (ax + b)(cx + d) = 0(a ≠ 0,c ≠ 0) có nhiều nhất bao nhiêu nghiệm?",
+      "answers": [
+        "2 nghiệm",
+        "Vô nghiệm",
+        "1 nghiệm",
+        "3 nghiệm"
+      ],
+      "explain": "Giải phương trình (ax + b)(cx + d) = 0(a ≠ 0,c ≠ 0) ta được nhiều nhất là hai nghiệm, đó là x = -b/a và x = -d/c nếu d/c ≠ b/a."
     }
   ],
   "5-4": [
     {
-      "question": "\n            Dùng kí hiệu để viết bất đẳng thức tương ứng với truờng hợp:<br>\n            <p class=\"highlight indent\">m là số âm</p>\n        ",
+      "question": "Cho a > b và các khẳng định sau: (I) a - 5 > b - 5. (II) a - 5 > b. (III) a + 3 > b + 2. Có bao nhiêu khẳng định đúng trong các khẳng định sau:",
       "answers": [
-        "m &lt; 0",
-        "m ≤ 0",
-        "m = -1",
-        "m &gt; 0"
+        "2",
+        "0",
+        "1",
+        "3"
       ],
-      "explain": "Số âm là số nhỏ hơn 0, nên viết bằng kí hiệu bất đẳng thức là m < 0."
+      "explain": "⦁ Vì a > b nên a - 5 > b - 5. Do đó (I) đúng. ⦁ Ta có a - 5 > b - 5, mà b > b - 5 nên ta chưa đủ dữ kiện để kết luận a - 5 > b. Do đó (II) sai. ⦁ Vì a > b nên a + 2 > b + 2. Mà a + 3 > a + 2 (do a + 3 = a + 2 + 1>a + 2). Suy ra a + 3 > b + 2. Do đó (III) đúng. Vì vậy có hai khẳng định đúng là (I) và (III)."
     },
     {
-      "question": "\n            Viết một bất đẳng thức phù hợp trong trường hợp:<br>\n            <p class=\"highlight indent\">Xe buýt chở được tối đa 45 người</p>\n            Gọi y (người) là số người xe buýt có thể chở được\n        ",
+      "question": "Khi nhân cả hai vế của bất đẳng thức -5x ≤ 45 với (-2)/(5), ta được bất đẳng thức nào sau đây?",
       "answers": [
-        "y ≤ 45",
-        "y = 45",
-        "y &ge; 45",
-        "y &lt; 45"
+        "2x ≥ -18",
+        "2x ≤ 18",
+        "2x > 18",
+        "2x ≤ -18"
       ],
-      "explain": "Tối đa 45 người nghĩa là số người y không vượt quá 45, tức là y ≤ 45."
+      "explain": "Khi nhân cả hai vế của bất đẳng thức -5x ≤ 45 với (-2)/(5) (là một số âm), thì bất đẳng thức đổi chiều, ta được -5x·((-2)/(5)) ≥ 45·((-2)/(5)) Tức là, 2x ≥ -18."
     },
     {
-      "question": "\n            So sánh hai số a và b, nếu:<br>\n            <p class=\"highlight indent\">a + 1 954 < b + 1 954</p>\n        ",
+      "question": "Giả sử a là số tiết học của học sinh trong một ngày. Dùng kí hiệu để viết bất đẳng thức trong trường hợp: “Trong một ngày, học sinh có thể học tối đa 8 tiết học” ta được",
       "answers": [
-        "a &lt; b",
-        "a &gt; b",
-        "a = b",
-        "a &le; b"
+        "a ≤ 8",
+        "a ≥ 8",
+        "a ≠ 8",
+        "a > 8"
       ],
-      "explain": "\n            Ta có: a + 1 954 < b + 1 954<br><br>\n            Suy ra: a + 1 954 - 1 954 < b + 1 954 - 1 954 hay a < b.<br><br>\n            Vậy a < b.\n        "
+      "explain": "Vì trong một ngày, học sinh có thể học tối đa 8 tiết học nên ta có a ≤ 8. II. Thông hiểu"
+    },
+    {
+      "question": "Tổng các nghiệm của phương trình (1/3x-3)(x + 8) = 0 là",
+      "answers": [
+        "1",
+        "5",
+        "- 5",
+        "- 1"
+      ],
+      "explain": "Giải phương trình: (1/3x-3)(x + 8) = 0 1/3x-3 = 0 hoặc x + 8 = 0 x = 9 hoặc x = - 8. Do đó phương trình đã cho có hai nghiệm là x = 9 và x = - 8. Vậy tổng các nghiệm của phương trình đó là: 9 + ( - 8) = 1"
     }
   ],
   "5-5": [
     {
-      "question": "\n            Giải phương trình sau:<br><br>\n            2(x + 1) = (5x - 1)(x + 1)\n        ",
+      "question": "Số nghiệm của phương trình (1)/(x-1)-(7)/(x-2) = (1)/((x-1)(2-x)) là",
       "answers": [
-        "x = -1 hoặc \n             x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">3</mi><mi style=\"font-weight: 600;\">5</mi></mfrac></math>",
-        "x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">-1</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math> hoặc \n             x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">3</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>",
-        "x = 0 hoặc \n             x = 3",
-        "Vô nghiệm"
+        "0",
+        "1",
+        "2",
+        "3"
       ],
-      "explain": "\n            2(x + 1) = (5x - 1)(x + 1)<br><br>\n            2(x + 1) - (5x - 1)(x + 1) = 0<br><br>\n            (x + 1)(2 - 5x + 1) = 0<br><br>\n            (x + 1)(3 - 5x) = 0<br><br>\n            x + 1 = 0 hoặc 3 - 5x = 0<br><br>\n            x = -1 hoặc 5x = 3<br><br>\n            x = -1 hoặc x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">3</mi><mi style=\"font-weight: 600;\">5</mi></mfrac></math>\n        "
+      "explain": "Điều kiện xác định: x ≠ 1;x ≠ 2. (1)/(x-1)-(7)/(x-2) = (1)/((x-1)(2-x)) (1·(x-2))/((x-1)(x-2))-(7·(x-1))/((x-1)(x-2)) = (-1)/((x-1)(x-2)) 1·(x-2)-7·(x-1) = -1 x - 2 - 7x + 7 = - 1 - 6x = - 6 x = 1 (không thỏa mãn điều kiện). Vậy phương trình vô nghiệm."
     },
     {
-      "question": "\n            Giải phương trình sau:<br><br>\n            (-4x + 3)x = (2x + 5)x\n        ",
+      "question": "Nếu m < n thì",
       "answers": [
-        "x = 0 hoặc \n             x = -<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">1</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>",
-        "x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">-1</mi><mi style=\"font-weight: 600;\">5</mi></mfrac></math> hoặc \n             x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">2</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>",
-        "x = 4",
-        "Vô nghiệm"
+        "- 2m + 4 > - 2n + 4",
+        "2 - m < 2 - n",
+        "-7m < - 7n",
+        "3m - 2 > 3n - 2"
       ],
-      "explain": "\n            (-4x + 3)x = (2x + 5)x <br><br>\n            (-4x + 3)x - (2x + 5)x = 0 <br><br>\n            x(-4x + 3 - 2x - 5) = 0<br><br>\n            x(-6x - 2) = 0<br><br>\n            x = 0 hoặc -6x - 2 = 0<br><br>\n            x = 0 hoặc -6x = 2<br><br>\n            x = 0 hoặc x = -<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">1</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>\n        "
+      "explain": "⦁ Vì m < n nên - m > - n. Suy ra 2 - m > 2 - n. ⦁ Vì m < n nên -7m < - 7n. ⦁ Vì m < n nên 3m < 3n. Suy ra 3m - 2 < 3n - 2. ⦁ Vì m < n nên -2m > - 2n. Suy ra - 2m + 4 > - 2n + 4."
     },
     {
-      "question": "\n            Để loại bỏ x% một loại tảo độc khỏi một hồ nước, người ta \n            ước tính chi phí cần bỏ ra là <br><br>\n            C(x) = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">50x</mi><mi style=\"font-weight: 600;\">100 - x</mi></mfrac></math> (triệu đồng), với\n            0 ≤ x < 100 <br><br>\n            Nếu bỏ ra 450 triệu đồng, người ta có thể loại bỏ được bao \n            nhiêu phần trăm loại tảo độc đó? <br><br>\n        ",
+      "question": "Cho phương trình (1)/(x + 1)-(2x²-m)/(x³ + 1) = (4)/(x²-x + 1). Biết x = 0 là một nghiệm của phương trình. Nghiệm còn lại là",
       "answers": [
-        "90%",
-        "70%",
-        "50%",
-        "80%"
+        "x = - 5",
+        "x = 5",
+        "x = 2",
+        "x = -1"
       ],
-      "explain": "\n            Theo bài, chi phí để loại bỏ tảo độc là C = 450 triệu đồng, nên ta \n            có phương trình: <br><br>\n            <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">50x</mi><mi style=\"font-weight: 600;\">100 - x</mi></mfrac></math> = 450 <br><br>\n            Giải phương trình: <br><br>\n            50x = 450.(100 - x) <br><br>\n            x = 90 (thoả mãn điều kiện)\n        "
+      "explain": "Với x = 0 ta có: (1)/(0 + 1)-(2·0²-m)/(0³ + 1) = (4)/(0²-0 + 1). 1 - ( - m) = 4 1 + m = 4 m = 3 Với m = 3 ta có phương trình: (1)/(x + 1)-(2x²-3)/(x³ + 1) = (4)/(x²-x + 1) (1) Điều kiện xác định: x ≠ -1. Từ (1), ta có: (1)/(x + 1)-(2x²-3)/((x + 1)(x²-x + 1)) = (4)/(x²-x + 1) (x²-x + 1)/((x + 1)(x²-x + 1))-(2x²-3)/((x + 1)(x²-x + 1)) = (4(x + 1))/((x + 1)(x²-x + 1)) x²-x + 1-(2x²-3) = 4(x + 1) x²-x + 1-2x² + 3 = 4x + 4 -x²-5x = 0 x = 0 hoặc x + 5 = 0 x = 0 hoặc x = - 5 Do đó phương trình (2) có hai nghiệm là x = 0 và x = - 5. Ta thấy, hai nghiệm x = 0 và x = - 5 đều thỏa mãn điều kiện của phương trình (1). Vậy nghiệm còn lại của phương trình đã cho là x = - 5"
+    },
+    {
+      "question": "Hỏi có bao nhiêu giá trị x thỏa mãn phương trình (1)/(x-1)-(7)/(x-2) = (1)/((x-1)(2-x)) ?",
+      "answers": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "explain": "Điều kiện xác định: x ≠ 1;x ≠ 2. (1)/(x-1)-(7)/(x-2) = (1)/((x-1)(2-x)) (1·(x-2))/((x-1)(x-2))-(7·(x-1))/((x-1)(x-2)) = (-1)/((x-1)(x-2)) 1.(x - 2) - 7.(x - 1) = -1 x - 2 - 7x + 7 = -1 -6x = -6 x = 1(không thỏa mãn điều kiện). Vậy phương trình vô nghiệm. Do đó, 0 có giá trị nào thỏa mãn."
     }
   ],
   "6-1": [
     {
-      "question": "\n            Bất phương trình nào sau đây là bất phương trình bậc nhất một ẩn x?\n        ",
+      "question": "Bất phương trình nào sau đây là bất phương trình bậc nhất một ẩn?",
       "answers": [
-        "-3x + 7 ≤ 0",
-        "x³ &gt; 0",
-        "x² - 3 ≤ 0",
-        "x - y &lt; 0"
+        "6x ≥ 12-x",
+        "y ≤ 3x-4",
+        "x²-4x + 5>0",
+        "1 2 x + 7 x"
       ],
-      "explain": "Bất phương trình bậc nhất một ẩn x có dạng ax + b > 0 (hoặc <, ≥, ≤) với a ≠ 0. Vậy −3x + 7 ≤ 0 là bất phương trình bậc nhất một ẩn."
+      "explain": "Bất phương trình ởkhông là bất phương trình một ẩn vì có hai ẩn là x, y. Bất phương trình ởkhông là bất phương trình bậc nhất vì có chứa x². Bất phương trình ởlà bất phương trình một ẩn (ẩn x) Bất phương trình ởkhông là bất phương trình bậc nhất vì có chứa ẩn x ở dưới mẫu."
     },
     {
-      "question": "\n            Trong các số sau, số nào là nghiệm của bất phương trình 2x - 10 < 0\n        ",
+      "question": "Giá trị x = 3 là một nghiệm của phương trình nào sau đây?",
       "answers": [
-        "-2",
-        "7",
-        "5",
-        "10"
+        "3x-8 ≥ -7x",
+        "2x² ≤ 5 + x",
+        "- 4x + 7 > - 1 - x",
+        "5 - 3x < - 4x + 2"
       ],
-      "explain": "\n            ⦁ Khi thay giá trị x = -2 vào bất phương trình, ta được: \n            2.(-2) - 10 < 0 là một khẳng định đúng. <br><br>\n            Do đó x = -2 là một nghiệm của bất phương trình.\n        "
+      "explain": "⦁ Khi thay x = 3 vào bất phương trình ở, ta được: 2·3² ≤ 5 + 3 hay 18 ≤ 8, đây là khẳng định sai. Do đó x = 3 không là nghiệm của bất phương trình ở ⦁ Khi thay x = 3 vào bất phương trình ở, ta được: - 4.3 + 7 > - 1 - 3 hay - 5 > - 4, đây là khẳng định sai. Do đó x = 3 không là nghiệm của bất phương trình ở ⦁ Khi thay x = 3 vào bất phương trình ở, ta được: 3·3-8 ≥ -7·3 hay 1 ≥ -21, đây là khẳng định đúng. Do đó x = 3 là nghiệm của bất phương trình ở ⦁ Khi thay x = 3 vào bất phương trình ở, ta được: 5 - 3.3 < - 4.3 + 2 hay - 4 < - 10, đây là khẳng định sai. Do đó x = 3 không là nghiệm của bất phương trình ở"
+    },
+    {
+      "question": "Hệ số a, b của bất phương trình bậc nhất một ẩn 6x-23 ≥ 0 là",
+      "answers": [
+        "a = 6; b = - 23",
+        "a = x; b = - 23",
+        "a = 6; b = 23",
+        "a = 6x; b = - 23"
+      ],
+      "explain": "Hệ số a, b của bất phương trình bậc nhất một ẩn 6x-23 ≥ 0 là a = 6; b = - 23."
+    },
+    {
+      "question": "Cho bất phương trình - x + 5 < 3 Phép biến đổi nào sau đây là đúng?",
+      "answers": [
+        "- x < 3 - 5",
+        "- x > 3 + 5",
+        "- x > 3 - 5",
+        "-x < 3 + 5"
+      ],
+      "explain": "Từ bất phương trình - x + 5 < 3 ta cộng hai vế với - 5 ta được bất phương trình - x < 3 + ( - 5) hay - x < 3 - 5. II. Thông hiểu"
     }
   ],
   "6-2": [
     {
-      "question": "\n            Giải các bất phương trình sau:\n            <p class=\"highlight indent\">5x + 7 > 8x - 5</p>\n        ",
+      "question": "x là nghiệm của bất phương trình nào sau đây?",
       "answers": [
-        "x &lt; 4",
-        "x &lt; -4",
-        "x &gt; 2",
-        "x &lt; 1"
+        "- 5x - 2 > 5",
+        "-5x + 2 ≥ -5",
+        "- 5x + 2 > 5",
+        "- 5x - 2 < 5"
       ],
-      "explain": "\n            5x + 7 > 8x - 5 <br><br>\n            5x - 8x > -5 - 7 <br><br>\n            -3x > -12 <br><br>\n            x < 4.\n        "
+      "explain": "Giải từng bất phương trình: ⦁ -5x + 2 ≥ -5 -5x ≥ -7 x ≤ 7/5. Do đó x"
     },
     {
-      "question": "\n            Giải các bất phương trình sau:\n            <p class=\"highlight indent\">-4x + 3 ≤ 3x - 1</p>\n        ",
+      "question": "Bạn An có 200 000 đồng. Bạn An mua một cây thước kẻ giá 6 000 đồng và một số quyển vở với giá 9 000 đồng. Giả sử x(x ∈ ℕ^*) là số quyển vở bạn An đã mua thì x phải thỏa mãn bất phương trình nào sau đây?",
       "answers": [
-        "x ≥ <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">4</mi><mi style=\"font-weight: 600;\">7</mi></mfrac></math>",
-        "x ≤ <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">1</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>",
-        "x ≥ <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">-4</mi><mi style=\"font-weight: 600;\">5</mi></mfrac></math>",
-        "x &lt; -1"
+        "9000x + 6000 ≤ 200000",
+        "6000x + 9000 ≥ 200000",
+        "9000x + 6000 ≥ 200000",
+        "6000x + 9000 ≤ 200000"
       ],
-      "explain": "\n            -4x + 3 ≤ 3x - 1 <br><br>\n            -4x + 3 ≤ 3x - 1 <br><br>\n            -4x - 3x ≤ -1 - 3 <br><br>\n            -7x ≤ -4 <br><br>\n            x ≥ <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">4</mi><mi style=\"font-weight: 600;\">7</mi></mfrac></math>\n        "
+      "explain": "Giả sử x(x ∈ ℕ^*) là số quyển vở bạn An đã mua. Khi đó tổng số tiền bạn An mua vở là 9 000x (đồng). Suy ra tổng số tiền bạn An mua vở và thước kẻ là 9 000x + 6 000 (đồng). Vì bạn An chỉ có 200 000 đồng nên số tiền bạn An mua đồ không được lớn hơn số tiền bạn An có, do đó ta có bất phương trình 9000x + 6000 ≤ 200000."
+    },
+    {
+      "question": "Giá trị của m để bất phương trình m + 2 x + m 2 − 4",
+      "answers": [
+        "B",
+        "0",
+        "1",
+        "2"
+      ],
+      "explain": "Để bất phương trình m + 2 x + m 2 − 4"
+    },
+    {
+      "question": "Số nguyên lớn nhất thỏa mãn bất phương trình 4 x − 1 9",
+      "answers": [
+        "A",
+        "0",
+        "1",
+        "2"
+      ],
+      "explain": "Ta có: 4 x − 1 9"
     }
   ],
   "6-3": [
     {
-      "question": "\n            Giải bất phương trình sau:\n            <p class=\"highlight indent\">x - 5 ≥ 0</p>\n        ",
+      "question": "Tìm số nguyên lớn nhất thỏa mãn bất phương trình 4 x − 1 9",
       "answers": [
-        "x ≥ 5",
-        "x ≥ 3",
-        "x ≥ 1",
-        "x ≤ 5"
+        "0",
+        "1",
+        "2",
+        "3"
       ],
-      "explain": "Chuyển −5 sang vế phải (đổi dấu thành +5), ta được x − 5 ≥ 0 ⇔ x ≥ 5."
+      "explain": "Ta có: 4 x − 1 9 2 4 x − 1 18 2(4x - 1) < 3 (5 - 3x) 8x - 2 < 15 - 9x 17x < 17 x < 1. Do đó số nguyên lớn nhất thỏa mãn bất phương trình đã cho là 0"
     },
     {
-      "question": "\n            Trong một cuộc thi tuyển dụng việc làm, ban tổ chức quy định mỗi \n            người ứng tuyển phải trả lời 25 câu hỏi ở vòng sơ tuyển. Mỗi câu \n            hỏi này có săn bốn đáp án, trong đó chỉ có một đáp án đúng. Người \n            ứng tuyển chọn đáp án đúng sẽ được cộng thêm 2 điểm, chọn đáp án \n            sai bị trừ đi 1 điểm. Ở vòng sơ tuyển, ban tổ chức tặng cho mỗi \n            người dự thi 5 điểm và theo quy định người ứng tuyển phải trả lời \n            hết 25 câu hỏi; người nào có số điểm từ 25 trở lên mới được dự thi \n            vòng tiếp theo. Hỏi người ứng tuyển phải trả lời chính xác ít nhất \n            bao nhiêu câu hỏi ở vòng sơ tuyển thì mới được vào vòng tiếp theo?\n        ",
+      "question": "Tìm số nguyên lớn nhất thỏa mãn bất phương trình 7,5-(2x + 9,5) ≥ 4(x + 3,5) + 3,5.",
       "answers": [
-        "17",
-        "19",
-        "16",
-        "18"
+        "−4",
+        "0",
+        "1",
+        "2"
       ],
-      "explain": "\n            Gọi x là số câu trả lời đúng (0 ≤ x ≤ 25, x ∈ N*). <br><br>\n            Số câu trả lời sai là: 25 - x (câu). <br><br>\n            Trả lời đúng x câu hỏi được cộng 2x (điểm). <br><br>\n            Trả lời sai 25 - x câu hỏi bị trừ 25 - x (điểm). <br><br>\n            Vì vậy, sau khi trả lời 25 câu thì người dự thi sẽ có số \n            điểm là: <br><br>\n            2x - (25 - x) = 2x - 25 + x = 3x - 25 (điểm). <br><br>\n            Theo bài, để được dự thi tiếp vòng sau thì cần có số điểm từ 25 trở \n            lên, nên ta có bất phương trình: <br><br>\n            3x - 25 ≥ 25 <br><br>\n            3x ≥ 50 <br><br>\n            x ≥ <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">50</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>. <br><br>\n            Mà 0 ≤ x ≤ 25, x ∈ N* nên người ứng tuyển cần phải trả lời chính xác \n            ít nhất là 17 câu hỏi thì mới được dự thi tiếp vòng sau.\n        "
+      "explain": "Ta có: 7,5-(2x + 9,5) ≥ 4(x + 3,5) + 3,5 7,5-2x-9,5 ≥ 4x + 14 + 3,5 -2x-2 ≥ 4x + 17,5 -6x ≥ 19,5 x ≤ -3,25. Do đó nghiệm của bất phương trình đã cho là x ≤ -3,25. Vậy số nguyên lớn nhất thỏa mãn bất phương trình là - 4. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 5: Bất đẳng thức và tính chất Trắc nghiệm tổng hợp Toán 9 Chương 2 Trắc nghiệm Toán 9 Bài 7: Căn bậc hai và căn thức bậc hai Trắc nghiệm Toán 9 Bài 8: Khai căn bậc hai với phép nhân và phép chia Trắc nghiệm Toán 9 Bài 9: Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai Trắc nghiệm Toán 9 Bài 10: Căn bậc ba và căn thức bậc ba Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
     },
     {
-      "question": "\n            Một hãng taxi có giá mở cửa là 15 nghìn đồng và giá 12 nghìn đồng \n            cho mỗi kilômét tiếp theo. Hỏi với 200 nghìn đồng thì hành khách \n            có thể di chuyển được tối đa bao nhiêu kilômét (làm tròn đến hàng \n            đơn vị)?\n        ",
+      "question": "Nghiệm nguyên lớn nhất của bất phương trình (3x + 52)/(10)>(3(3x + 1))/(20) + 1 là bao nhiêu?",
       "answers": [
-        "15",
-        "19",
-        "16",
-        "18"
+        "26",
+        "27",
+        "25",
+        "28"
       ],
-      "explain": "\n            Gọi x là số kilômét mà hành khách đó có thể di chuyển với 200 nghìn đồng (x > 0). <br><br>\n            Giá tiền cho x km là 12x (nghìn đồng). <br><br>\n            Giá mở cửa của taxi là 15 nghìn đồng nên số tiền cần thanh toán khi đi x km là: 15 + 12x (nghìn đồng). <br><br>\n            Theo bài, ta có: <br><br>\n            15 + 12x ≤ 200 <br><br>\n            12x ≤ 185 <br><br>\n            x ≤ <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">185</mi><mi style=\"font-weight: 600;\">12</mi></mfrac></math>  <br><br>\n            Mà x > 0 và làm tròn đến hàng đơn vị nên với 200 nghìn đồng thì \n            hành khách có thể di chuyển được tối đa 15 kilômét.\n        "
+      "explain": "Ta có: (3x + 52)/(10)>(3(3x + 1))/(20) + 1 (2(3x + 52))/(20)>(3(3x + 1))/(20) + 20/20 2(3x + 52) > 3(3x + 1) + 20 6x + 104 > 9x + 3 + 20 -3x > -81 x < 27 Vậy nghiệm của bất phương trình đã cho là x < 27 Do đó nghiệm nguyên lớn nhất thỏa mãn bất phương trình là 26. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 6: Bất phương trình bậc nhất một ẩn Trắc nghiệm Toán 9 Bài 7: Căn bậc hai và căn thức bậc hai Trắc nghiệm Toán 9 Bài 8: Khai căn bậc hai với phép nhân và phép chia Trắc nghiệm Toán 9 Bài 9: Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai Trắc nghiệm Toán 9 Bài 10: Căn bậc ba và căn thức bậc ba Trắc nghiệm tổng hợp Toán 9 Chương 3 Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
+    },
+    {
+      "question": "Điều kiện xác định của phương trình (1)/(x² + 4) = (1)/(x-2) là",
+      "answers": [
+        "x ≠ 2",
+        "x ≠ -2",
+        "x ≠ 2;x ≠ -2",
+        "x ≠ -4"
+      ],
+      "explain": "Ta có: x² + 4>0 với mọi x ∈ ℝ. Do đó điều kiện xác định của phương trình đã cho là x-2 ≠ 0, hay x ≠ 2."
     }
   ],
   "6-4": [
     {
-      "question": "\n            Người ta dùng một loại xe tải để chở sữa tươi cho một nhà máy. Biết \n            mỗi thùng sữa loại 180 ml nặng trung bình 10 kg. Theo khuyến nghị, \n            trọng tải của xe (tức là tổng khối lượng tối đa cho phép mà xe có \n            thể chở) là 5,25 tấn. Hỏi xe có thể chở được tối đa bao nhiêu thùng \n            sữa như vậy, biết bác lái xe nặng 65 kg?\n        ",
+      "question": "Phương trình (ax + b)(cx + d) = 0(a ≠ 0,c ≠ 0) có nhiều nhất bao nhiêu nghiệm?",
       "answers": [
-        "518",
-        "517",
-        "519",
-        "520"
+        "2 nghiệm",
+        "Vô nghiệm",
+        "1 nghiệm",
+        "3 nghiệm"
       ],
-      "explain": "\n            Đổi đơn vị: 5,25 tấn = 5 250 kg. <br><br>\n            Gọi x (thùng) là số sữa mà xe có thể chở (x ∈ N*). <br><br>\n            Khi đó, khối lượng sữa mà xe chở là: 10x (kg). <br><br>\n            Tổng khối lượng sữa và bác tài xế là: 65 + 10x (kg). <br><br>\n            Do trọng tải (tổng khối lượng tối đa cho phép mà xe có thể chở) là \n            5250 kg nên ta có: <br><br>\n            65 + 10x ≤ 5250 <br><br>\n            10x ≤ 5185 <br><br>\n            x ≤ 518,5. <br><br>\n            Mà x ∈ N* nên xe tải đó có thể chở tối đa 518 thùng sữa.\n        "
+      "explain": "Giải phương trình (ax + b)(cx + d) = 0(a ≠ 0,c ≠ 0) ta được nhiều nhất là hai nghiệm, đó là x = -b/a và x = -d/c nếu d/c ≠ b/a."
     },
     {
-      "question": "\n            Nghiệm của bất phương trình -2x + 1 < 0 là\n        ",
+      "question": "Cho a > b và các khẳng định sau: (I) a - 5 > b - 5. (II) a - 5 > b. (III) a + 3 > b + 2. Có bao nhiêu khẳng định đúng trong các khẳng định sau:",
       "answers": [
-        "x &gt; <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">1</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>",
-        "x &lt; <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">1</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>",
-        "x ≤ <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">1</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>",
-        "x ≥ <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">1</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>"
+        "2",
+        "0",
+        "1",
+        "3"
       ],
-      "explain": "\n            Ta có: <br><br>\n            -2x + 1 < 0 <br><br>\n            -2x < -1 <br><br>\n            x > <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">1</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>\n        "
+      "explain": "⦁ Vì a > b nên a - 5 > b - 5. Do đó (I) đúng. ⦁ Ta có a - 5 > b - 5, mà b > b - 5 nên ta chưa đủ dữ kiện để kết luận a - 5 > b. Do đó (II) sai. ⦁ Vì a > b nên a + 2 > b + 2. Mà a + 3 > a + 2 (do a + 3 = a + 2 + 1>a + 2). Suy ra a + 3 > b + 2. Do đó (III) đúng. Vì vậy có hai khẳng định đúng là (I) và (III)."
     },
     {
-      "question": "\n            Phương trình x - 1 = m + 4 có nghiệm lớn hơn 1 với\n        ",
+      "question": "Khi nhân cả hai vế của bất đẳng thức -5x ≤ 45 với (-2)/(5), ta được bất đẳng thức nào sau đây?",
       "answers": [
-        "m &gt; -4",
-        "m ≥ -4",
-        "m ≤ -4",
-        "m &lt; -4"
+        "2x ≥ -18",
+        "2x ≤ 18",
+        "2x > 18",
+        "2x ≤ -18"
       ],
-      "explain": "\n            Từ x - 1 = m + 4, suy ra x = m + 5. <br><br>\n            Theo bài, phương trình x - 1 = m + 4 có nghiệm lớn hơn 1 nên ta có: \n            x > 1.<br><br>\n            Suy ra m + 5 >1, do đó m > -4.<br><br>\n        "
+      "explain": "Khi nhân cả hai vế của bất đẳng thức -5x ≤ 45 với (-2)/(5) (là một số âm), thì bất đẳng thức đổi chiều, ta được -5x·((-2)/(5)) ≥ 45·((-2)/(5)) Tức là, 2x ≥ -18."
+    },
+    {
+      "question": "Giả sử a là số tiết học của học sinh trong một ngày. Dùng kí hiệu để viết bất đẳng thức trong trường hợp: “Trong một ngày, học sinh có thể học tối đa 8 tiết học” ta được",
+      "answers": [
+        "a ≤ 8",
+        "a ≥ 8",
+        "a ≠ 8",
+        "a > 8"
+      ],
+      "explain": "Vì trong một ngày, học sinh có thể học tối đa 8 tiết học nên ta có a ≤ 8. II. Thông hiểu"
     }
   ],
   "7-1": [
     {
-      "question": "\n            Tìm các số thực x sao cho x² = 49\n        ",
+      "question": "Căn bậc hai của một số a không âm là",
       "answers": [
-        "x = 7 hoặc x = -7",
-        "x = 7",
-        "x = 24,5",
-        "x = -7"
+        "√a và -√a",
+        "a",
+        "√a",
+        "-√a"
       ],
-      "explain": "\n            Ta có: <br><br>\n            x² = 49<br><br>\n            x² = 72 = (-7)² <br><br>\n            Suy ra x = 7 hoặc x = -7.<br><br>\n            Vậy x ∈ {7; -7}.\n        "
+      "explain": "Căn bậc hai của một số a không âm (hay a ≥ 0 ) là √a và -√a."
     },
     {
-      "question": "\n            Tìm căn bậc hai của 121\n        ",
+      "question": "Giá trị biểu thức √64 bằng",
       "answers": [
-        "11 và −11",
-        "11",
-        "−11",
-        "121"
+        "8",
+        "64",
+        "- 8",
+        "8 và -8"
       ],
-      "explain": "Mọi số dương a đều có hai căn bậc hai là √a và −√a. Vì 11² = (−11)² = 121 nên số 121 có hai căn bậc hai là 11 và −11."
+      "explain": "Ta có √64 = √8² = 8. Vậy giá trị của biểu thức √64 là 8."
+    },
+    {
+      "question": "Căn bậc hai của (-5)² bằng",
+      "answers": [
+        "5 và –5",
+        "25",
+        "5",
+        "–5"
+      ],
+      "explain": "Ta có (-5)² = 25. Do 5² = 25 nên 25 có hai căn bậc hai là 5 và –5. Vậy căn bậc hai của (-5)² là 5 và –5."
+    },
+    {
+      "question": "Đẳng thức nào sau đây đúng?",
+      "answers": [
+        "√81 = 9",
+        "√81 = -9",
+        "√81 = 81",
+        "-√81 = 9"
+      ],
+      "explain": "Ta có √81 = √9² = 9. Vậy"
     }
   ],
   "7-2": [
     {
-      "question": "\n            Cho biểu thức C = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>2x - 1</mn></msqrt></math>. Tính giá trị của biểu thức\n            tại x = 5\n        ",
+      "question": "Điều kiện xác định của biểu thức √(-12x + 5) là",
       "answers": [
-        "3",
-        "4",
-        "5",
-        "2"
+        "x ≤ 5/12",
+        "x",
+        "x>5/12",
+        "x ≥ 5/12"
       ],
-      "explain": "\n            Thay x = 5 vào biểu thức C = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>2x - 1</mn></msqrt></math>, ta được: <br><br>\n            C = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>2.5 - 1</mn></msqrt></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>9</mn></msqrt></math> = 3 <br><br>\n            Vậy C = 3 khi x = 5.\n        "
+      "explain": "Để biểu thức √(-12x + 5) xác định thì -12x + 5 ≥ 0. -12x ≥ -5 x ≤ 5/12 Vậy biểu thức √(-12x + 5) xác định khi x ≤ 5/12. II. Thông hiểu"
     },
     {
-      "question": "\n            Tìm điều kiện xác định của căn thức <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>5 - 2x</mn></msqrt></math>\n        ",
+      "question": "Giá trị của biểu thức √((-6)².3²) bằng",
       "answers": [
-        "x ≤ <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">5</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>",
-        "x ≥ <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">5</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>",
-        "x &lt; <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">5</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>",
-        "x &gt; <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">5</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>"
+        "18",
+        "9",
+        "–9",
+        "–18"
       ],
-      "explain": "\n            Điều kiện xác định của căn thức là 5 - 2x ≥ 0 hay -2x ≥ -5, suy ra \n            x ≤ <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">5</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>\n        "
+      "explain": "Vậy giá trị của biểu thức √((-6)².3²) bằng 18."
+    },
+    {
+      "question": "Rút gọn biểu thức √(a²(5-a)²) với a>5 ta được",
+      "answers": [
+        "a(a-5)",
+        "a(5-a)",
+        "a(5 + a)",
+        "-a(5 + a)"
+      ],
+      "explain": "Vậy √(a²(5-a)²) = a(a-5)."
+    },
+    {
+      "question": "Rút gọn của biểu thức √x² + x-2024 với x",
+      "answers": [
+        "2024",
+        "x-2024",
+        "-x-2024",
+        "–2024"
+      ],
+      "explain": "Do x Do đó √x² + x-2024 = -x + x-2024 = -2024. Vậy với x III. Vận dụng"
     }
   ],
   "7-3": [
     {
-      "question": "\n            Rút gọn và tính giá trị của biểu thức \n            x + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>4x² - 4x + 1</mn></msqrt></math> tại x = -2,5\n        ",
+      "question": "Đại Kim tự tháp Giza là Kim tự tháp Ai Cập lớn nhất và là lăng mộ của Vương triều thứ Tư của pharaoh Khufu. Nền kim tự tháp có dạng hình vuông với diện tích khoảng 53052m². (Nguồn: https://vi.wikipedia.org) Độ dài cạnh của nền kim tự tháp đó là bao nhiêu? (làm tròn kết quả đến hàng phần mười)",
       "answers": [
-        "3,5",
-        "3",
-        "2,5",
-        "2"
+        "230,3m",
+        "230,4m",
+        "230,5m",
+        "230,6m"
       ],
-      "explain": "\n            Ta có: <br><br>\n            x + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>4x² - 4x + 1</mn></msqrt></math> = x + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>(2x - 1)²</mn></msqrt></math> = \n            x + |2x - 1| <br><br>\n            Tại x = -2,5, ta có giá trị của biểu thức trên là:<br><br>\n            -2,5 + |2.(-2,5) - 1| = -2,5 + |-6| = -2,5 + 6 = 3,5.\n        "
+      "explain": "Gọi a(m) là độ dài cạnh của nền kim tự tháp dạng hình vuông (a>0). Diện tích của nền kim tự tháp đó là a²(m²). Theo bài ra, ta có:a² = 53052 Suy ra a = √(53052) ≈ 230,3(m). Vậy độ dài cạnh của nền kim tự tháp đó là khoảng 230,3m."
     },
     {
-      "question": "\n            Tìm căn bậc hai của 24,5 (làm tròn đến chữ số thập phân thứ hai)\n        ",
+      "question": "Vận tốc m/s của một vật đang bay được cho bởi công thức v = √(2E/m). Trong đó E là động năng của vật (tính bằng Joule, kí hiệu là J); m là khối lượng của vật (kg). Vận tốc bay của một vật khi biết vật đó có khối lượng 3 kg và động năng 54 J là bao nhiêu m/s?",
       "answers": [
-        "4,95 và -4,95",
-        "4,96 và -4,96",
-        "4,94 và -4,94",
-        "4,97 và -4,97"
+        "6",
+        "7",
+        "5",
+        "8"
       ],
-      "explain": "Dùng máy tính cầm tay tính √24,5 ≈ 4,9497. Làm tròn đến chữ số thập phân thứ hai được 4,95; hai căn bậc hai là 4,95 và −4,95."
+      "explain": "Vận tốc bay của một vật khi biết vật đó có khối lượng 3 kg và động năng 54 J là: v = √((2·54)/(3)) = √((108)/(3)) = √36 = 6(m/ s) Vậy vận tốc bay của vật đó là 6 m/s."
     },
     {
-      "question": "\n            Tìm điều kiện xác định của <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>x + 10</mn></msqrt></math>\n        ",
+      "question": "Trong Vật lí, quãng đường S (tính bằng mét) của một vật rơi tự do được cho bởi công thức S = 4,9t², trong đó t là thời gian rơi (tính bằng giây). Hỏi thời gian để vật chạm đất nếu được thả rơi tự do từ độ cao 122,5 mét là bao nhiêu giây?",
       "answers": [
-        "x ≥ -10",
-        "x ≥ 10",
-        "x &lt; -10",
-        "x &gt; 10"
+        "5",
+        "6",
+        "4",
+        "7"
       ],
-      "explain": "Biểu thức √(x + 10) xác định khi biểu thức dưới dấu căn không âm: x + 10 ≥ 0 ⇔ x ≥ −10."
+      "explain": "Quãng đường vật rơi tự do từ độ cao 122,5 mét đến khi chạm đất là S = 122,5 (mét). Từ công thức S = 4,9t², ta có: 122,5 = 4,9t² t² = (122,5)/(4,9) t² = 25 t = √25 t = 5 (giây) Vậy sau 5 giây thì vật sẽ chạm đất nếu được thả rơi tự do từ độ cao 122,5 mét. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm tổng hợp Toán 9 Chương 2 Trắc nghiệm Toán 9 Bài 8: Khai căn bậc hai với phép nhân và phép chia Trắc nghiệm Toán 9 Bài 9: Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai Trắc nghiệm Toán 9 Bài 10: Căn bậc ba và căn thức bậc ba Trắc nghiệm tổng hợp Toán 9 Chương 3 Trắc nghiệm Toán 9 Bài 11: Tỉ số lượng giác của góc nhọn Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
+    },
+    {
+      "question": "Căn bậc hai của một số a không âm là một số x sao cho",
+      "answers": [
+        "a = x²",
+        "a = x",
+        "x = -a²",
+        "x = 2a"
+      ],
+      "explain": "Căn bậc hai của một số a không âm là một số x sao cho a = x²."
     }
   ],
   "8-1": [
     {
-      "question": "Tính và so sánh: A = √(100) · √(4) và B = √(100 · 4)",
+      "question": "Với hai số thực a,b không âm thì √(a·b) bằng",
       "answers": [
-        "A = B",
-        "A &lt; B",
-        "A &gt; B",
-        "A ≥ B"
+        "√a·√b",
+        "ab",
+        "√a·b",
+        "a√b"
       ],
-      "explain": "\n            Ta có: <br><br>\n            ● A = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>100</mn></msqrt></math>.<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>4</mn></msqrt></math> = 10 . 2 = 20 <br><br>\n            ● B = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>100.4</mn></msqrt></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>400</mn></msqrt></math> = 20 <br><br>\n        "
+      "explain": "Tính chất liên hệ giữa khai căn bậc hai và phép nhân: Với hai số thực a,b không âm thì √(a·b) = √a·√b."
     },
     {
-      "question": "\n            Tính <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>3</mn></msqrt></math> . <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>75</mn></msqrt></math>\n        ",
+      "question": "Biểu thức √3·√16·√14 bằng",
       "answers": [
-        "15",
-        "12",
-        "18",
-        "11"
+        "√(3·16·14)",
+        "√3·16·√14",
+        "√3·√4·√14",
+        "-√3·16·√14"
       ],
-      "explain": "\n            <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>3</mn></msqrt></math>.<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>75</mn></msqrt></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>3.75</mn></msqrt></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>225</mn></msqrt></math> = \n            <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>15²</mn></msqrt></math> = 15\n        "
+      "explain": "Ta có √3·√16·√14 = √(3·16·14)."
+    },
+    {
+      "question": "Với số thực a không âm và số thực b dương thì √(a/b) bằng",
+      "answers": [
+        "(√a)/(√b)",
+        "a/b",
+        "(√a)/(b)",
+        "(a)/(√b)"
+      ],
+      "explain": "Theo tính chất căn thức bậc hai của một thương: Với số thực a không âm và số thực b dương, ta có √(a/b) = (√a)/(√b)."
+    },
+    {
+      "question": "Biểu thức (√3)/(√7) bằng",
+      "answers": [
+        "√(3/7)",
+        "(3)/(√7)",
+        "(√3)/(7)",
+        "3/7"
+      ],
+      "explain": "Theo tính chất liên hệ giữa phép khai căn bậc hai và phép chia, ta có (√3)/(√7) = √(3/7)."
     }
   ],
   "8-2": [
     {
-      "question": "Tính và so sánh: A = √(100) : √(4) và B = √(100 : 4)",
+      "question": "Biểu thức √((x + 1)/(x + 2)) với x ≥ 0 bằng với biểu thức nào sau đây?",
       "answers": [
-        "A = B",
-        "A &lt; B",
-        "A &gt; B",
-        "A ≥ B"
+        "(√(x + 1))/(√(x + 2))",
+        "-(x + 1)/(√(x + 2))",
+        "(√(x + 1))/(x + 2)",
+        "(x + 1)/(√(x + 2))"
       ],
-      "explain": "\n            Ta có: <br><br>\n            ● A = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>100</mn></msqrt></math> : <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>4</mn></msqrt></math> = 10 : 2 = 5 <br><br>\n            ● B = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>100 : 4</mn></msqrt></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>25</mn></msqrt></math> = 5 <br><br>\n        "
+      "explain": "Với x ≥ 0, áp dụng tính chất căn bậc hai của một thương, ta có: √((x + 1)/(x + 2)) = (√(x + 1))/(√(x + 2)). II. Thông hiểu"
     },
     {
-      "question": "\n            Rút gọn <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>16ab²</mn></msqrt></math> : <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>4a</mn></msqrt></math> với (a > 0, b < 0)\n        ",
+      "question": "Giá trị của biểu thức M = (√(2/3) + √(50/3)-√24)·√6 là",
       "answers": [
-        "-2b",
-        "2b",
-        "a",
-        "-a"
+        "0",
+        "–1",
+        "1",
+        "2"
       ],
-      "explain": "\n            Với a > 0, b < 0 ta có:\n            <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>16ab²</mn></msqrt></math> : <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>4a</mn></msqrt></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>16ab² : (4a)</mn></msqrt></math> = \n            <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>4b²</mn></msqrt></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>(2b)²</mn></msqrt></math> = |2b| = -2b (vì b < 0)\n        "
+      "explain": "Cách 1. M = (√(2/3) + √(50/3)-√24)·√6 = √(2/3)·√6 + √(50/3)·√6-√24·√6 = √(2/3·6) + √(50/3·6)-√(24·6) = √4 + √(100)-√(144) = 2 + 10–12 = 0. Cách 2. Gõ bằng MTCT, ta thực hiện như sau: Màn hình hiện lên kết quả: 0 Nghĩa là, M =0"
+    },
+    {
+      "question": "Giá trị biểu thức √(3-√5)·√8 là",
+      "answers": [
+        "2√5-2",
+        "√5-1",
+        "1-√5",
+        "2-2√5"
+      ],
+      "explain": "Cách 1.√(3-√5)·√8 = √((3-√5)·8) = √(24-8√5) = √((2√5)²-2·2√5·2 + 4²) = √((2√5-2)²) = 2√5-2. Cách 2. Sử dụng MTCT, ta thực hiện như sau: Màn hình hiện lên kết quả: 2√5-2 Nghĩa là, √(3-√5)·√8 = 2√5-2."
+    },
+    {
+      "question": "Giá trị biểu thức (√10-√15)/(√8-√12) là",
+      "answers": [
+        "(√5)/(2)",
+        "(2)/(√5)",
+        "√5",
+        "2"
+      ],
+      "explain": "(√10-√15)/(√8-√12) = (√(5·2)-√(5·3))/(√(4·2)-√(4·3)) = (√5(√2-√3))/(√4(√2-√3)) = (√5)/(√4) = (√5)/(2)."
     }
   ],
   "8-3": [
     {
-      "question": "\n            Tính <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>12</mn></msqrt></math> . (<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>12</mn></msqrt></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>3</mn></msqrt></math> ) <br><br>\n        ",
+      "question": "Giá trị của biểu thức (1 + √(3/5))(1-√(3/5)) là a/b. Khi đó tích ab bằng",
       "answers": [
-        "18",
-        "12",
-        "9",
-        "24"
+        "10",
+        "15",
+        "20",
+        "25"
       ],
-      "explain": "Ta có: √(12) · (√(12) + √(3)) = √(12)·√(12) + √(12)·√(3) = 12 + √(36) = 12 + 6 = 18."
+      "explain": "Ta có (1 + √(3/5))(1-√(3/5)) = 1²-(√(3/5))² = 1-3/5 = 2/5. Suy ra a = 2,b = 5. Vậy ab = 2.5 = 10. III. Vận dụng"
     },
     {
-      "question": "\n            Kích thước màn hình ti vi hình chữ nhật được xác định bởi độ dài đường \n            chéo. Một loại ti vi có tỉ lệ hai cạnh màn hình là 4 : 3. <br><br>\n            Gọi x (inch) là chiều rộng của màn hình ti vi. Viết công thức \n            tính độ dài đường chéo d (inch) của màn hình ti vi theo x. <br><br>\n        ",
+      "question": "Khi một quả bóng rổ được thả xuống, nó sẽ nảy trở lại, nhưng do tiêu hao năng lượng nên nó không đạt được chiều cao như lúc bắt đầu. Hệ số phục hồi của quả bóng rổ được tính theo công thức C_R = √(h/H). Trong đó H là độ cao mà quả bóng được thả rơi; h là độ cao mà quả bóng bật lại. Một quả bóng rổ rơi từ độ cao 3, 24 m và bật lại độ cao 2,25m. Hệ số phục hồi của quả bóng là",
       "answers": [
-        "d = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">5</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>x (inch)",
-        "d = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">4</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>x (inch)",
-        "d = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">16</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>x (inch)",
-        "d = 24x (inch)"
+        "5/6",
+        "3/4",
+        "4/5",
+        "6/7"
       ],
-      "explain": "\n            Vì ti vi có tỉ lệ hai cạnh màn hình là 4 : 3 nên chiều dài của ti \n            vi là: <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">4</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>x(inch) <br><br>\n            Theo định lí Pythagore, ta có: <br><br>\n            Do đó d² = (<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">4</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>x)² + x² <br><br>\n            = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">16</mi><mi style=\"font-weight: 600;\">9</mi></mfrac></math>x² + x² = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">25</mi><mi style=\"font-weight: 600;\">9</mi></mfrac></math>x² <br><br>\n            Suy ra d = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">5</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>x(inch) (do d > 0 và x > 0)\n        "
+      "explain": "Thay H = 3,24m và h = 2,25m, ta được: C_R = √(h/H) = √((2,25)/(3,24)) = √((225)/(324)) = (√(225))/(√(324)) = 15/18 = 5/6. Vậy hệ số phục hồi của quả bóng là C_R = 5/6."
+    },
+    {
+      "question": "Khi một quả bóng rổ được thả xuống, nó sẽ nảy trở lại, nhưng do tiêu hao năng lượng nên nó không đạt được chiều cao như lúc bắt đầu. Hệ số phục hồi của quả bóng rổ được tính theo công thức C_R = √(h/H). Trong đó H là độ cao mà quả bóng được thả rơi; h là độ cao mà quả bóng bật lại. Một quả bóng rổ rơi từ độ cao 5,76m và bật lại độ cao 3,24m. Hỏi hệ số phục hồi của quả bóng là bao nhiêu?",
+      "answers": [
+        "0,75",
+        "0,85",
+        "0,65",
+        "0,95"
+      ],
+      "explain": "Thay H = 5,76m và h = 3,24m ta được: C_R = √(h/H) = √((3,24)/(5,76)) = √((324)/(576))= (√(324))/(√(576)) = 18/24 = 3/4 = 0,75. Vậy hệ số phục hồi của quả bóng là C_R = 0,75."
+    },
+    {
+      "question": "Trong Vật lí, ta có định luật Joule – Lenz để tính nhiệt lượng toả ra ở dây dẫn khi có dòng điện chạy qua: Q = I²Rt. Trong đó: Q là nhiệt lượng toả ra trên dây dẫn tính theo Jun (J); I là cường độ dòng điện chạy trong dây dẫn tính theo Ampe (A); R là điện trở dây dẫn tính theo Ohm (Ω); t là thời gian dòng điện chạy qua dây dẫn tính theo giây. Một bếp điện khi hoạt động bình thường có điện trở R = 80Ω. Biết nhiệt lượng mà dây dẫn toả ra trong 1 giây là 500 J, Cường độ dòng điện chạy trong dây dẫn là bao nhiêu Ampe?",
+      "answers": [
+        "2,5",
+        "2,6",
+        "2,4",
+        "2,7"
+      ],
+      "explain": "Theo bài, ta có R = 80Ω, t = 1(s). Q = 500 (J). Áp dụng công thức Q = I²Rt, ta có: 500 = I²·80·1 Suy ra 80I² = 500, nên I² = (500)/(80) = 25/4. Do đó I = √(25/4) = (√25)/(√4) = 5/2 = 2,5 (A). Vậy cường độ dòng điện chạy trong dây dẫn là 2,5 Ampe. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 7: Căn bậc hai và căn thức bậc hai Trắc nghiệm Toán 9 Bài 9: Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai Trắc nghiệm Toán 9 Bài 10: Căn bậc ba và căn thức bậc ba Trắc nghiệm tổng hợp Toán 9 Chương 3 Trắc nghiệm Toán 9 Bài 11: Tỉ số lượng giác của góc nhọn Trắc nghiệm Toán 9 Bài 12: Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
     }
   ],
   "9-1": [
     {
-      "question": "\n            Viết nhân tử số của biểu thức dưới dấu căn thành tích các luỹ thừa rồi đưa thừa số ra ngoài dấu căn: <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>45</mn></msqrt></math>\n        ",
+      "question": "Khử mẫu biểu thức √(3/7) ta được",
       "answers": [
-        "3<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>5</mn></msqrt></math>",
-        "5<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>3</mn></msqrt></math>",
-        "5",
-        "15"
+        "(√21)/(7)",
+        "3/7",
+        "(3√7)/(7)",
+        "(3)/(√7)"
       ],
-      "explain": "\n            Ta có: 45 = 3².5 nên <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>45</mn></msqrt></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>3².5</mn></msqrt></math> = 3<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>5</mn></msqrt></math>\n        "
+      "explain": "Ta có √(3/7) = (√3)/(√7) = (√3.√7)/(√7.√7) = (√27)/(7)."
     },
     {
-      "question": "\n            Viết nhân tử số của biểu thức dưới dấu căn thành tích các luỹ thừa rồi đưa thừa số ra ngoài dấu căn: <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>243a</mn></msqrt></math>\n        ",
+      "question": "Đưa thừa số ra ngoài dấu căn của √96, ta được",
       "answers": [
-        "9<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>3a</mn></msqrt></math>",
-        "5<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>a</mn></msqrt></math>",
-        "3a",
-        "6<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>2a</mn></msqrt></math>"
+        "4√6",
+        "3√8",
+        "5√6",
+        "3√10"
       ],
-      "explain": "\n            Ta có: 243 = 3.9² nên <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>243a</mn></msqrt></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>9².3a</mn></msqrt></math> = 9<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>3a</mn></msqrt></math>\n        "
+      "explain": "Ta có √96 = √(16·6) = √16·√6 = 4√6."
+    },
+    {
+      "question": "Đưa thừa số vào trong dấu căn của 3√11 ta được",
+      "answers": [
+        "√99",
+        "√33",
+        "√22",
+        "√14"
+      ],
+      "explain": "Ta có 3√11 = √(3².11) = √(9.11) = √99."
+    },
+    {
+      "question": "Cho biểu thức A",
+      "answers": [
+        "√(A²B) = -A√B",
+        "√(A²B) = A√B",
+        "√(A²B) = -B√A",
+        "√(A²B) = B√A"
+      ],
+      "explain": "Ta có √(A²B) = √A².√B = (A)√B = -A√B (do A"
     }
   ],
   "9-2": [
     {
-      "question": "\n            Đưa thừa số vào trong dấu căn: 3<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>5</mn></msqrt></math>\n        ",
+      "question": "Chọn phát biểu sai trong các phát biểu sau:",
       "answers": [
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>45</mn></msqrt></math>",
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>75</mn></msqrt></math>",
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>15</mn></msqrt></math>",
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>30</mn></msqrt></math>"
+        "Nếu hai số a,b không âm thì a√b = -√(a²b)",
+        "Nếu a là một số dương và b là một số không âm thì√(a²b) = a√b",
+        "Nếu a và b là hai số không âm thì √(a²b) = a√b",
+        "Với các biểu thức A, B và B > 0, ta có: (A)/(√B) = (A√B)/(B)"
       ],
-      "explain": "\n            Ta có: 3<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>5</mn></msqrt></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>9</mn></msqrt></math>.<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>5</mn></msqrt></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>45</mn></msqrt></math>\n        "
+      "explain": "Với hai số a,b không âm thì a√b = √(a²b) nên khẳng định C là khẳng định sai. II. Thông hiểu"
     },
     {
-      "question": "  \n            Đưa thừa số vào trong dấu căn: 4<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>3</mn></msqrt></math>  \n        ",
+      "question": "Giá trị của biểu thức √(200√3-100) là",
       "answers": [
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>48</mn></msqrt></math>",
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>36</mn></msqrt></math>",
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>12</mn></msqrt></math>",
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>24</mn></msqrt></math>"
+        "10√(2√3-1)",
+        "100√(√3-1)",
+        "100√(√3 + 1)",
+        "10√(2√3 + 1)"
       ],
-      "explain": "  \n            Ta có: <br><br>  \n            4<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>3</mn></msqrt></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>4²</mn></msqrt></math> . <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>3</mn></msqrt></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>16</mn></msqrt></math> . <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>3</mn></msqrt></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>48</mn></msqrt></math>.  \n        "
+      "explain": "Ta có √(200√3-100) = √(100.2√3-100) = √(100.(2√3-1)) = √(100).√(2√3-1) = 10√(2√3-1)."
     },
     {
-      "question": "  \n            Đưa thừa số vào trong dấu căn: 2<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>7</mn></msqrt></math>  \n        ",
+      "question": "Trục căn thức ở mẫu của (x + √5)/(√x) ta được",
       "answers": [
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>28</mn></msqrt></math>",
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>21</mn></msqrt></math>",
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>14</mn></msqrt></math>",
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>49</mn></msqrt></math>"
+        "(√x(x + √5))/(x)",
+        "√x + 5",
+        "(√x + √5)/(x)",
+        "(x + √5)/(x)"
       ],
-      "explain": "  \n            Ta có: <br><br>  \n            2<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>7</mn></msqrt></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>2²</mn></msqrt></math> . <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>7</mn></msqrt></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>4</mn></msqrt></math> . <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>7</mn></msqrt></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>28</mn></msqrt></math>.  \n        "
+      "explain": "Ta có (x + √5)/(√x) = ((x + √5)√x)/(√x·√x) = (√x(x + √5))/(x)."
     },
     {
-      "question": "  \n            Đưa thừa số vào trong dấu căn: 5<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>2</mn></msqrt></math>  \n        ",
+      "question": "Rút gọn biểu thức √(128a⁴b⁴)-5b² ta được",
       "answers": [
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>50</mn></msqrt></math>",
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>25</mn></msqrt></math>",
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>20</mn></msqrt></math>",
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>45</mn></msqrt></math>"
+        "b²(8√2a²-5)",
+        "8√2a²-5",
+        "b²(64√2a²-5)",
+        "64√2a²-5"
       ],
-      "explain": "  \n            Ta có: <br><br>  \n            5<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>2</mn></msqrt></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>5²</mn></msqrt></math> . <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>2</mn></msqrt></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>25</mn></msqrt></math> . <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>2</mn></msqrt></math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>50</mn></msqrt></math>.  \n        "
+      "explain": "Ta có √(128a⁴b⁴)-5b² = √(2.64a⁴b⁴)-5b² = √(2.(8a²b²)²)-5b² = √2.√((8a²b²)²)-5b² = √2.8a²b²-5b² = b²(8√2a²-5)."
     }
   ],
   "9-3": [
     {
-      "question": "  \n            Trục căn thức ở mẫu của biểu thức <br><br>  \n            <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">4</mi><mi style=\"font-weight: 600;\">√3</mi></mfrac></math>  \n        ",
+      "question": "Giá trị của biểu thức 3√5-√(6-2√5) là",
       "answers": [
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">4√3</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>",
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">4</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>",
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">3</mi><mi style=\"font-weight: 600;\">4</mi></mfrac></math>",
-        "4"
+        "2√5 + 1",
+        "2√5-1",
+        "√5-1",
+        "√5 + 1"
       ],
-      "explain": "Nhân cả tử và mẫu với √3: 4/√3 = (4√3)/(√3 · √3) = (4√3)/3."
+      "explain": "Ta có 3√5-√(6-2√5) = 3√5-√(1²-2.1.√5 + (√5)²) = 3√5-√((1-√5)²) = 3√5-(√5-1) = 2√5 + 1. III. Vận dụng"
     },
     {
-      "question": "  \n            Trục căn thức ở mẫu của biểu thức <br><br>  \n            <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">5</mi><mi style=\"font-weight: 600;\">2√7</mi></mfrac></math>  \n        ",
+      "question": "Áp suất P(lb/ in²) cần thiết để ép nước qua một ống dài L(ft) và đường kính d (in) với tốc độ v (ft/s) được cho bởi công thức: P = 0,00161·(v²L)/(d). (Nguồn: Engineering Problems Illustrating Mathematics, John W. Cell, năm 1943) Biểu thức biểu diễn của v theo P, L và d là",
       "answers": [
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">5√7</mi><mi style=\"font-weight: 600;\">14</mi></mfrac></math>",
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">10</mi><mi style=\"font-weight: 600;\">7</mi></mfrac></math>",
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">7</mi><mi style=\"font-weight: 600;\">10</mi></mfrac></math>",
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">5</mi><mi style=\"font-weight: 600;\">7</mi></mfrac></math>"
+        "v = √((Pd)/(0,00161L))",
+        "v = P√((d)/(0,00161L))",
+        "v = d√((P)/(0,00161L))",
+        "v = L√((Pd)/(0,00161))"
       ],
-      "explain": "Nhân cả tử và mẫu với √7: 5/(2√7) = (5√7)/(2 · 7) = (5√7)/14."
+      "explain": "Từ công thức P = 0,00161·(v²L)/(d), ta có: v²L = (Pd)/(0,00161) Khi đó v² = (Pd)/(0,00161L) nên v = √((Pd)/(0,00161L)). Vậy biểu thức biểu diễn của v theo P, L và d là v = √((Pd)/(0,00161L))."
     },
     {
-      "question": "  \n            Trục căn thức ở mẫu của biểu thức <br><br>  \n            <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">1</mi><mi style=\"font-weight: 600;\">√2</mi></mfrac></math>  \n        ",
+      "question": "Với x = 2, biểu thức 5√3x-√(12x) + √(75x)-15 bằng a√bx-c. Khi đó, giá trị của biểu thức S = a + b +c bằng bao nhiêu?",
       "answers": [
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">√2</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>",
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">1</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>",
-        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">2</mi><mi style=\"font-weight: 600;\">√2</mi></mfrac></math>",
-        "1"
+        "27",
+        "28",
+        "26",
+        "29"
       ],
-      "explain": "Nhân cả tử và mẫu với √2: 1/√2 = √2/2."
+      "explain": "Với x = 2, ta có: 5√3x-√(12x) + √(75x)-15 = 5√(3.2)-√(12.2) + √(75.2)-15 = 5√6-√24 + √(150)-15 = 5√6-√(4.6) + √(25.6)-15 = 5√6-√4.√6 + √25.√6-15 = 5√6-2.√6 + 5.√6-15 = √6.(5-2 + 5)-15 = 8√6-15 = 8√(3.2)-15 Suy ra a = 8, b = 3, c = 15. Vậy S = a + b+ c = 9 + 3 + 15 = 27."
+    },
+    {
+      "question": "Cho biểu thức A = (√x + 15)/(x-9)-(x)/(x-3√x) + (2√x + 5)/(√x + 3) với x>0,x ≠ 9. Hỏi có bao nhiêu giá trị của x để A nhận giá trị là số nguyên?",
+      "answers": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "explain": "Với x>0,x ≠ 9, ta có: A = (√x + 15)/(x-9)-(x)/(x-3√x) + (2√x + 5)/(√x + 3) A = ((√x + 15)√x)/(√x(√x + 3)(√x-3))-(x(√x + 3))/(√x(√x-3)(√x + 3)) + ((2√x + 5)√x(√x-3))/(√x(√x-3)(√x + 3)) A = (x + 15√x-x√x-3x + 2x√x + 5x-6x-15√x)/(√x(√x + 3)(√x-3)) A = (x√x-3x)/(√x(√x-3)(√x + 3))= (x(√x-3))/(√x(√x-3)(√x + 3)) = (√x)/(√x + 3) Với A = (√x)/(√x + 3)>0 Lại có: A = 1 − 3 x + 3 Do đó 0 < A < 1. Vậy x>0,x ≠ 9 không tồn tại giá trị của x để A nhận giá trị là số nguyên. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 8: Khai căn bậc hai với phép nhân và phép chia Trắc nghiệm Toán 9 Bài 10: Căn bậc ba và căn thức bậc ba Trắc nghiệm tổng hợp Toán 9 Chương 3 Trắc nghiệm Toán 9 Bài 11: Tỉ số lượng giác của góc nhọn Trắc nghiệm Toán 9 Bài 12: Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng Trắc nghiệm tổng hợp Toán 9 Chương 4 Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
     }
   ],
   "9-4": [
     {
-      "question": "  \n            Rút gọn biểu thức\n            A = 2<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>3</mn></msqrt></math> - <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>48</mn></msqrt></math>\n        ",
+      "question": "Số nào sau đây là căn bậc hai của 9?",
       "answers": [
-        "A = -2<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>3</mn></msqrt></math>",
-        "A = -2 - 2<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>3</mn></msqrt></math>",
-        "A = 2<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>3</mn></msqrt></math>",
-        "A = -1 - <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>3</mn></msqrt></math>"
+        "3",
+        "5",
+        "9",
+        "81"
       ],
-      "explain": "Ta có √48 = √(16 · 3) = 4√3. Suy ra A = 2√3 − 4√3 = −2√3."
+      "explain": "Do 3² = 9 nên 3 là căn bậc hai của 9."
     },
     {
-      "question": "  \n            Rút gọn biểu thức  \n            B = 5<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>2</mn></msqrt></math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>18</mn></msqrt></math>  \n        ",
+      "question": "Giá trị của biểu thức ∛(27·28) bằng",
       "answers": [
-        "B = 8<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>2</mn></msqrt></math>",
-        "B = 5 + <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>2</mn></msqrt></math>",
-        "B = 3<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>2</mn></msqrt></math>",
-        "B = 10<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>2</mn></msqrt></math>"
+        "3∛28",
+        "9∛28",
+        "27∛28",
+        "-3∛28"
       ],
-      "explain": "Ta có √18 = √(9 · 2) = 3√2. Suy ra B = 5√2 + 3√2 = 8√2."
+      "explain": "∛(27·28) = ∛(3³·28) = ∛3³·∛28 = 3∛28."
     },
     {
-      "question": "  \n            Rút gọn biểu thức  \n            C = 4<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>5</mn></msqrt></math> - <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>80</mn></msqrt></math>  \n        ",
+      "question": "Trục căn thức ở mẫu của biểu thức (√16)/(√5) ta được",
       "answers": [
-        "C = 0",
-        "C = −4√5",
-        "C = 4 − √5",
-        "C = −2 − 2√5"
+        "(4√5)/(5)",
+        "(√16)/(5)",
+        "(16√5)/(5)",
+        "-(4√5)/(5)"
       ],
-      "explain": "Ta có √80 = √(16 · 5) = 4√5. Suy ra C = 4√5 − √80 = 4√5 − 4√5 = 0."
+      "explain": "Ta có (√16)/(√5) = (4)/(√5) = (4.√5)/(√5.√5) = (4√5)/(5). II. Thông hiểu"
+    },
+    {
+      "question": "Giá trị của x để căn thức (3)/(√(-x²-2021)) có nghĩa là",
+      "answers": [
+        "Không có giá trị của x",
+        "x < 0",
+        "x > 0",
+        "x > 3"
+      ],
+      "explain": "Biểu thức (3)/(√(-x²-2021)) có nghĩa khi -x²-2021>0. Do x² ≥ 0 với mọi x nên -x² ≤ 0 với mọi x, do đó − x 2 − 2021 Vậy không có giá trị của x để biểu thức có nghĩa."
     }
   ],
   "9-5": [
     {
-      "question": "\n            Đưa thừa số vào trong dấu căn: 4√6\n        ",
+      "question": "Với m = 2, giá trị của biểu thức √(m/75)·√((121)/(16m))·√(3/64) bằng",
       "answers": [
-        "√96",
-        "√24",
-        "√36",
-        "√48"
+        "(11)/(160)",
+        "11/40",
+        "33/20",
+        "8/10"
       ],
-      "explain": "\n            Ta có: <br><br>\n            4√6 = √(4²)√6 = √(16 × 6) = √96.\n        "
+      "explain": "Ta có √(m/75)·√((121)/(16m))·√(3/64) = √(m/75.(121)/(16m).3/64) = √((121)/(25.16.64)) = (√(121))/(√25.√(16.)√64) = (11)/(5.4.8) = (11)/(160)."
     },
     {
-      "question": "\n            Rút gọn biểu thức  \n            B = 5√2 + √18\n        ",
+      "question": "Một hình lập phương có thể tích bằng 729cm³. Độ dài cạnh của hình lập phương đó là",
       "answers": [
-        "B = 8√2",
-        "B = 5 + √2",
-        "B = 3√2",
-        "B = 10√2"
+        "9",
+        "10",
+        "11",
+        "12"
       ],
-      "explain": "\n            Ta có: <br><br>\n            √18 = 3√2. <br>\n            Do đó: <br>\n            B = 5√2 + √18 = 5√2 + 3√2 = 8√2.\n        "
+      "explain": "Gọi độ dài cạnh hình lập phương là a cm. Thể tích hình lập phương là a³ = 729 Do đó a = ∛(729) = ∛9³ = 9(cm). Vậy độ dài cạnh hình lập phương đó là 9(cm)."
     },
     {
-      "question": "\n            Đưa thừa số vào trong dấu căn: 6√3\n        ",
+      "question": "Rút gọn biểu thức ((3)/(√(1 + a)) + √(1-a)):((3)/(√(1-a²)) + 1) với − 1",
       "answers": [
-        "√108",
-        "√72",
-        "√18",
-        "√54"
+        "√(1-a)",
+        "√(1 + a)",
+        "1-3√a",
+        "1 + 3√a"
       ],
-      "explain": "\n            Ta có: <br><br>\n            6√3 = √(6²)√3 = √(36 × 3) = √108.\n        "
+      "explain": "Với − 1 ((3)/(√(1 + a)) + √(1-a)):((3)/(√(1-a²)) + 1) = (3 + (√(1 + a))(√(1-a)))/(√(1 + a)):(3 + √(1-a²))/(√(1-a²)) = (3 + √(1-a²))/(√(1 + a))·(√(1-a²))/(3 + √(1-a²)) = (√(1-a²))/(√(1 + a)) = ((√(1 + a))(√(1-a)))/(√(1 + a)) = √(1-a). III. Vận dụng"
     },
     {
-      "question": "\n            Rút gọn biểu thức  \n            C = 4√5 - √80\n        ",
+      "question": "Hệ quả của hiện tượng nóng lên toàn cầu là băng của một số sông băng đang tan chảy. Mười hai năm sau khi băng biến mất, những loài thực vật nhỏ bé, được gọi là địa y, bắt đầu mọc trên đá. Mỗi nhóm địa y phát triển ở dạng (gần như) một hình tròn. Đường kính d(mm) của hình tròn này có thể được tính gần đúng bằng công thức: d = 7√(t-12) với t là số năm tính từ khi băng biến mất (t ≥ 12). Đường kính của hình tròn do địa y tạo nên sau khi băng biến mất 13 năm và 16 năm lần lượt là",
       "answers": [
-        "C = 0",
-        "C = −4√5",
-        "C = 4 − √5",
-        "C = −2 − 2√5"
+        "7 mm và 14 mm",
+        "7 mm và 12 mm",
+        "8 mm và 12 mm",
+        "8 mm và 14 mm"
       ],
-      "explain": "\n            Ta có: <br><br>\n            √80 = 4√5. <br>\n            Do đó: <br>\n            C = 4√5 - √80 = 4√5 - 4√5 = 0.\n        "
+      "explain": "Với t = 13năm, đường kính của hình tròn do địa y tạo nên là: d = 7√(13-12) = 7√1 = 7(mm). Với t = 16năm, đường kính của hình tròn do địa y tạo nên là: d = 7√(16-12) = 7√4 = 7√2² = 7·2 = 14(mm). Vậy đường kính của hình tròn do địa y tạo nên sau khi băng biến mất 13 năm và 16 năm lần lượt là 7 mm và 14 mm."
     }
   ],
   "10-1": [
     {
-      "question": "\n            Tính ∛(27)\n        ",
+      "question": "Căn bậc ba của 64 là",
       "answers": [
-        "3",
-        "9",
-        "6",
-        "2"
-      ],
-      "explain": "\n            Ta có: <br><br>\n            ∛(27) = 3, vì 3³ = 27.\n        "
-    },
-    {
-      "question": "\n            Tính ∛(8)\n        ",
-      "answers": [
-        "2",
-        "3",
         "4",
-        "1"
+        "16",
+        "1",
+        "–4"
       ],
-      "explain": "\n            Ta có: <br><br>\n            ∛(8) = 2, vì 2³ = 8.\n        "
+      "explain": "Ta thấy 64 = 4³ nên căn bậc 3 của 64 là 4."
     },
     {
-      "question": "\n            Tính ∛(125)\n        ",
+      "question": "Khẳng định nào sau đây đúng?",
       "answers": [
-        "5",
-        "3",
-        "10",
-        "2"
+        "∛a = x thì a = x³",
+        "∛a = x thì a³ = x",
+        "∛a = -x thì a³ = -x",
+        "∛a = -x thì a = -x³"
       ],
-      "explain": "\n            Ta có: <br><br>\n            ∛(125) = 5, vì 5³ = 125.\n        "
+      "explain": "Lập phương hai vế của biểu thức ∛a = x ta được (∛a)³ = x³ hay a = x³."
+    },
+    {
+      "question": "Cho A = ∛12 và B = ∛15. Khẳng định đúng trong các khẳng định sau là:",
+      "answers": [
+        "A",
+        "A>B",
+        "A = B",
+        "A + B = 0"
+      ],
+      "explain": "Do 12"
+    },
+    {
+      "question": "Khẳng định đúng trong các khẳng định sau là:",
+      "answers": [
+        "∛ab = ∛a.∛b",
+        "∛ab = √a.√b",
+        "(∛a)³ = -a,a>0",
+        "(∛a)/(∛b) = a/b"
+      ],
+      "explain": "Khẳng định A đúng. Khẳng định B sai vì ∛ab = ∛a.∛b. Khẳng định C sai vì (∛a)³ = a. Khẳng định D sai vì (∛a)/(∛b) = ∛(a/b). II. Thông hiểu"
     }
   ],
   "10-2": [
     {
-      "question": "\n            Tính giá trị của căn thức ∛(x + 8) tại x = 56\n        ",
+      "question": "Cho hai biểu thức: M = ∛((17√5 + 38)³)-∛((17√5-38)³) vàN = ∛((17√5-38)³)-∛((17√5 + 38)³). Khẳng định đúng trong các khẳng định sau là",
       "answers": [
-        "4",
-        "2",
-        "3",
-        "1"
+        "M>N",
+        "M",
+        "M = N",
+        "Không có đáp án đúng"
       ],
-      "explain": "Thay x = 56 vào biểu thức: ∛(56 + 8) = ∛(64) = 4."
+      "explain": "Ta có M = ∛((17√5 + 38)³)-∛((17√5-38)³) = (17√5 + 38)-(17√5-38) = 17√5 + 38-17√5 + 38 = 76. N = ∛((17√5-38)³)-∛((17√5 + 38)³) = (17√5-38)-(17√5 + 38) = 17√5-38-17√5-38 = –76. Vậy M>N."
     },
     {
-      "question": "\n            Tính giá trị của căn thức ∛(x + 1) tại x = 7\n        ",
+      "question": "Giá trị biểu thức 5√(144)-∛(125) + 7 là",
       "answers": [
-        "2",
-        "1",
-        "3",
-        "4"
+        "62",
+        "-72",
+        "-62",
+        "-58.x ≠ 0"
       ],
-      "explain": "\n            Ta có: <br><br>\n            ∛(x + 1) tại x = 7: <br>\n            Thay x = 7 vào: ∛(7 + 1) = ∛8 = 2.\n        "
+      "explain": "5√(144)-∛(125) + 7 = 5√(12²)-∛5³ + 7 = 5·12-5 + 7 = 62-5 + 7 = 62."
     },
     {
-      "question": "\n            Tính giá trị của căn thức ∛(x + 27) tại x = 0\n        ",
+      "question": "Giá trị của x để biểu thức ∛((-2)/(x-1)) có nghĩa là",
       "answers": [
-        "3",
-        "6",
-        "2",
-        "1"
+        "x ≠ 1",
+        "x>1",
+        "x",
+        "x ≠ 0"
       ],
-      "explain": "\n            Ta có: <br><br>\n            ∛(x + 27) tại x = 0: <br>\n            Thay x = 0 vào: ∛(0 + 27) = ∛27 = 3.\n        "
+      "explain": "Biểu thức ∛((-2)/(x-1)) có nghĩa khi x-1 ≠ 0 hay x ≠ 1."
+    },
+    {
+      "question": "Giá trị biểu thức ∛((343a³b⁶)/(-216)) là",
+      "answers": [
+        "-7/6ab²",
+        "7/6ab²",
+        "-6/7ab²",
+        "6/7ab²"
+      ],
+      "explain": "Ta có ∛((343a³b⁶)/(-216)) = ∛(((7ab²)³)/((-6)³)) = ∛((-7/6ab²)³) = -7/6ab²>. III. Vận dụng"
     }
   ],
   "10-3": [
     {
-      "question": "Tính giá trị của căn thức ∛(x + 8) tại x = 1 (làm tròn đến hàng đơn vị):",
+      "question": "Thể tích của một khối bê tông có dạng hình lập phương là khoảng 220348cm³. Độ dài cạnh của khối bê tông đó là bao nhiêu? (làm tròn kết quả đến hàng phần mười)",
+      "answers": [
+        "60,4 cm",
+        "60,1cm",
+        "60,2 cm",
+        "60,3 cm"
+      ],
+      "explain": "Gọi a(cm)là độ dài cạnh của khối bê tông dạng hình lập phương (a>0). Thể tích của khối bê tông đó là a³(cm³). Theo bài, ta có:a³ = 220348 Suy ra a = √(220348) ≈ 60,4 Vậy độ dài cạnh của khối bê tông đó là khoảng 60,4 cm."
+    },
+    {
+      "question": "Với a = 1; b = -1, giá trị biểu thức (a + b)/(a-b)·∛((a(a-b)⁶)/((a + b)³)) bằng bao nhiêu?",
+      "answers": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "explain": "Với a = 1; b = -1, ta có: (a + b)/(a-b)·∛((a(a-b)⁶)/((a + b)³)) = (1 + (-1))/(1-(-1))·∛((1[1-(-1)]⁶)/([1 + (-1)]³)) = 0/2·∛((1[1-(-1)]⁶)/([1 + (-1)]³)) = 0."
+    },
+    {
+      "question": "Thể tích của một khối bê tông có dạng hình lập phương là khoảng 220348cm³. Độ dài cạnh của khối bê tông đó là bao nhiêu? (Đơn vị: cm, làm tròn kết quả đến hàng phần mười)",
+      "answers": [
+        "60,4",
+        "60,5",
+        "60,3",
+        "60,6"
+      ],
+      "explain": "Gọi a(cm) là độ dài cạnh của khối bê tông dạng hình lập phương (a > 0). Thể tích của khối bê tông đó là a³(cm³). Theo bài, ta có: a³ = 220348 Suy ra a = √(220348) ≈ 60,4 Vậy độ dài cạnh của khối bê tông đó là khoảng 60,4 cm. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 9: Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai Trắc nghiệm tổng hợp Toán 9 Chương 3 Trắc nghiệm Toán 9 Bài 11: Tỉ số lượng giác của góc nhọn Trắc nghiệm Toán 9 Bài 12: Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng Trắc nghiệm tổng hợp Toán 9 Chương 4 Trắc nghiệm Toán 9 Bài 13: Mở đầu về đường tròn Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
+    },
+    {
+      "question": "Công suất P(W), hiệu điện thế U (V), điện trở R(Ω) trong đoạn mạch một chiều liên hệ với nhau theo công thức U = √PR. Nếu công suất tăng 8 lần, điện trở giảm 2 lần thì tỉ số hiệu điện thế lúc đó và hiệu điện thế ban đầu bằng bao nhiêu?",
       "answers": [
         "2",
         "3",
         "1",
         "4"
       ],
-      "explain": "Thay x = 1 vào biểu thức: ∛(1 + 8) = ∛(9) ≈ 2,08. Làm tròn đến hàng đơn vị được 2."
-    },
-    {
-      "question": "\n            Rút gọn biểu thức: ∛(64) + ∛(8)\n        ",
-      "answers": [
-        "6",
-        "5",
-        "4",
-        "7"
-      ],
-      "explain": "\n            Ta có: <br><br>\n            ∛(64) = 4 và ∛(8) = 2. <br>\n            Do đó: 4 + 2 = 6.\n        "
-    },
-    {
-      "question": "Tính giá trị của căn thức ∛(x + 27) tại x = 8 (làm tròn đến hàng đơn vị):",
-      "answers": [
-        "3",
-        "4",
-        "2",
-        "5"
-      ],
-      "explain": "Thay x = 8 vào biểu thức: ∛(8 + 27) = ∛(35) ≈ 3,27. Làm tròn đến hàng đơn vị được 3."
-    },
-    {
-      "question": "\n            Rút gọn biểu thức: ∛(125) - ∛(27)\n        ",
-      "answers": [
-        "2",
-        "3",
-        "4",
-        "5"
-      ],
-      "explain": "\n            Ta có: <br><br>\n            ∛(125) = 5 và ∛(27) = 3. <br>\n            Do đó: 5 - 3 = 2.\n        "
+      "explain": "Gọi công suất, hiệu điện thế, điện trở ban đầu lần lượt là P₁;U₁;R₁. Gọi công suất, hiệu điện thế, điện trở về sau lần lượt là P₂;U₂;R₂. Theo bài ra ta có: P₂ = 8P₁;R₂ = R₁/2. Mà U₂/U₁ = (√(P₂.R₂))/(√(P₁.R₁)) = (√(8P₁.R₁/2))/(√(P₁.R₁)) =(√(4P₁.R₁))/(√(P₁.R₁)) = √((4P₁.R₁)/(P₁.R₁))= √4 = 2."
     }
   ],
   "10-4": [
     {
-      "question": "\n            Tính giá trị của căn thức ∛(x + 27) tại x = 0 (có làm tròn)\n        ",
+      "question": "Cho A = (a + 2)/(4)√((8a²)/(a² + 4a + 4)) với a > 0 và B = (√18-√2)/(4). Có bao nhiêu giá trị nguyên a để A = B?",
       "answers": [
-        "3",
-        "2",
         "1",
-        "4"
-      ],
-      "explain": "\n            Ta có: <br><br>\n            ∛(x + 27) tại x = 0: <br>\n            Thay x = 0 vào: ∛(0 + 27) = ∛27 = 3.\n        "
-    },
-    {
-      "question": "\n            Tính giá trị của căn thức ∛(x + 15) tại x = 10 (có làm tròn)\n        ",
-      "answers": [
-        "2.41",
-        "2.23",
-        "2.58",
-        "2.12"
-      ],
-      "explain": "\n            Ta có: <br><br>\n            ∛(x + 15) tại x = 10: <br>\n            Thay x = 10 vào: ∛(10 + 15) = ∛25 ≈ 2.41 (làm tròn).\n        "
-    },
-    {
-      "question": "\n            Tính giá trị của căn thức ∛(x + 64) tại x = 0\n        ",
-      "answers": [
-        "4",
         "2",
-        "3",
-        "1"
-      ],
-      "explain": "\n            Ta có: <br><br>\n            ∛(x + 64) tại x = 0: <br>\n            Thay x = 0 vào: ∛(0 + 64) = ∛64 = 4.\n        "
-    },
-    {
-      "question": "\n            Tính giá trị của căn thức ∛(x + 16) tại x = 0 (có làm tròn)\n        ",
-      "answers": [
-        "2.52",
-        "2.16",
-        "2.58",
-        "2.41"
-      ],
-      "explain": "\n            Ta có: <br><br>\n            ∛(x + 16) tại x = 0: <br>\n            Thay x = 0 vào: ∛(0 + 16) = ∛16 ≈ 2.52 (làm tròn).\n        "
-    },
-    {
-      "question": "\n            Tính giá trị của căn thức ∛(x + 125) tại x = 0\n        ",
-      "answers": [
-        "5",
-        "6",
-        "4",
+        "0",
         "3"
       ],
-      "explain": "\n            Ta có: <br><br>\n            ∛(x + 125) tại x = 0: <br>\n            Thay x = 0 vào: ∛(0 + 125) = ∛125 = 5.\n        "
+      "explain": "Ta có: A = (a + 2)/(4)√((8a²)/((a + 2)²)) = (a + 2)/(4)·(2a√2)/(a + 2) = (a√2)/(2), B = (√(3²·2)-√2)/(4) = (3√2-√2)/(4) = (√2)/(2). Để A = B thì (a√2)/(2) = (√2)/(2), suy ra a = 1 (thỏa mãn). Vậy có một giá trị của a = 1 thỏa mãn yêu cầu bài toán. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 10: Căn bậc ba và căn thức bậc ba Trắc nghiệm Toán 9 Bài 11: Tỉ số lượng giác của góc nhọn Trắc nghiệm Toán 9 Bài 12: Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng Trắc nghiệm tổng hợp Toán 9 Chương 4 Trắc nghiệm Toán 9 Bài 13: Mở đầu về đường tròn Trắc nghiệm Toán 9 Bài 14: Cung và dây của một đường tròn Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
+    },
+    {
+      "question": "Căn bậc hai của một số a không âm là một số x sao cho",
+      "answers": [
+        "a = x²",
+        "a = x",
+        "x = -a²",
+        "x = 2a"
+      ],
+      "explain": "Căn bậc hai của một số a không âm là một số x sao cho a = x²."
+    },
+    {
+      "question": "Số nào sau đây là căn bậc hai của 9?",
+      "answers": [
+        "3",
+        "5",
+        "9",
+        "81"
+      ],
+      "explain": "Do 3² = 9 nên 3 là căn bậc hai của 9."
+    },
+    {
+      "question": "Giá trị của biểu thức ∛(27·28) bằng",
+      "answers": [
+        "3∛28",
+        "9∛28",
+        "27∛28",
+        "-3∛28"
+      ],
+      "explain": "∛(27·28) = ∛(3³·28) = ∛3³·∛28 = 3∛28."
     }
   ],
   "10-5": [
     {
-      "question": "Tính giá trị của căn thức bậc hai √(x + 36) tại x = 0:",
+      "question": "Trục căn thức ở mẫu của biểu thức (√16)/(√5) ta được",
       "answers": [
-        "6",
-        "5",
-        "4",
+        "(4√5)/(5)",
+        "(√16)/(5)",
+        "(16√5)/(5)",
+        "-(4√5)/(5)"
+      ],
+      "explain": "Ta có (√16)/(√5) = (4)/(√5) = (4.√5)/(√5.√5) = (4√5)/(5). II. Thông hiểu"
+    },
+    {
+      "question": "Giá trị của x để căn thức (3)/(√(-x²-2021)) có nghĩa là",
+      "answers": [
+        "Không có giá trị của x",
+        "x < 0",
+        "x > 0",
+        "x > 3"
+      ],
+      "explain": "Biểu thức (3)/(√(-x²-2021)) có nghĩa khi -x²-2021>0. Do x² ≥ 0 với mọi x nên -x² ≤ 0 với mọi x, do đó − x 2 − 2021 Vậy không có giá trị của x để biểu thức có nghĩa."
+    },
+    {
+      "question": "Với m = 2, giá trị của biểu thức √(m/75)·√((121)/(16m))·√(3/64) bằng",
+      "answers": [
+        "(11)/(160)",
+        "11/40",
+        "33/20",
+        "8/10"
+      ],
+      "explain": "Ta có √(m/75)·√((121)/(16m))·√(3/64) = √(m/75.(121)/(16m).3/64) = √((121)/(25.16.64)) = (√(121))/(√25.√(16.)√64) = (11)/(5.4.8) = (11)/(160)."
+    },
+    {
+      "question": "Một hình lập phương có thể tích bằng 729cm³. Độ dài cạnh của hình lập phương đó là",
+      "answers": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "explain": "Gọi độ dài cạnh hình lập phương là a cm. Thể tích hình lập phương là a³ = 729 Do đó a = ∛(729) = ∛9³ = 9(cm). Vậy độ dài cạnh hình lập phương đó là 9(cm)."
+    }
+  ],
+  "11-1": [
+    {
+      "question": "Cho tam giác MNP vuông tại M có góc nhọn P bằng α. Khi đó cosα bằng",
+      "answers": [
+        "cosα = MP/NP",
+        "cosα = MN/MP",
+        "cosα = MN/NP",
+        "cosα = MP/MN"
+      ],
+      "explain": "Theo định nghĩa tỉ số lượng giác trong tam giác vuông, ta có tam giác MNP vuông tại M nên cosα = MP/NP."
+    },
+    {
+      "question": "Cho β là góc nhọn bất kì. Khẳng định nào sau đây đúng?",
+      "answers": [
+        "cotβ = (1)/(tanβ)",
+        "sinβ = (1)/(tanβ)",
+        "cosβ = (1)/(tanβ)",
+        "cotβ = (1)/(sinβ)"
+      ],
+      "explain": "Theo định nghĩa tỉ số lượng giác trong tam giác vuông, ta có cotβ = (1)/(tanβ)."
+    },
+    {
+      "question": "Cho tam giác vuông có góc nhọn α. Khẳng định nào sau đây sai?",
+      "answers": [
+        "Tỉ số giữa cạnh huyền và cạnh kề được gọi là côsin của góc α kí hiệu cotα",
+        "Tỉ số giữa cạnh đối và cạnh kề được gọi là tang của góc α kí hiệu tanα",
+        "Tỉ số giữa cạnh đối và cạnh huyền được gọi là sin của góc α kí hiệu sinα",
+        "Tỉ số giữa cạnh kề và cạnh huyền được gọi là côsin của góc α kí hiệu cosα"
+      ],
+      "explain": "Sửa lại: Tỉ số giữa cạnh kề và cạnh đối được gọi là côtang của góc α kí hiệu cotα."
+    },
+    {
+      "question": "Cho α,β là hai góc phụ nhau. Kết luận nào sau đây đúng?",
+      "answers": [
+        "sinα = cosβ",
+        "sinα = cotβ",
+        "sinα = tanβ",
+        "cosα = cotβ"
+      ],
+      "explain": "Vì α,β là hai góc phụ nhau nên β = 90°-α. Theo định lí tỉ số lượng giác của hai góc phụ nhau, ta có: sinα = cos(90°-α) = cosβ; tanα = cot(90°-α) = cotβ. II. Thông hiểu"
+    }
+  ],
+  "11-2": [
+    {
+      "question": "Cho tam giác ABC vuông tại A. Trong các khẳng định sau, khẳng định nào đúng?",
+      "answers": [
+        "sinC = cosB",
+        "sinB = tanC",
+        "tanB = cosC",
+        "AB/AC = (cosC)/(cosB)"
+      ],
+      "explain": "Cách 1.Do tam giác ABC vuông tại A nên ⦁sinB = AC/BC và tanC = AB/AC. Suy ra sinB ≠ tanC. ⦁tanB = AC/AB và cosC = AC/BC. Suy ra tanB ≠ cosC. ⦁sinC = AB/BC và cosB = AB/BC. Suy ra sinC = cosB. ⦁cosB = AB/BC và cosC = AC/BC. Suy ra (cosC)/(cosB) = AC/BC:AB/BC = AC/BC·BC/AB = AC/AB ≠ AB/AC. Cách 2. Vì tam giác ABC vuông tại A nên B(^) + C(^) = 90°, do đó hai góc A và B là hai góc phụ nhau. Do đó sinB = cosC;cosB = sinC;tanB = cotC;cotB = tanC."
+    },
+    {
+      "question": "Cho tam giác ABC vuông tại C có AC = 1cm,BC = 2cm.Tỉ số lượng giác sinB,cosB là",
+      "answers": [
+        "sinB = (√5)/(5);cosB = (2√5)/(5)",
+        "sinB = (1)/(√3);cosB = (2√3)/(3)",
+        "sinB = (2√5)/(5);cosB = (√5)/(5)",
+        "sinB = 1/2;cosB = (2)/(√5)"
+      ],
+      "explain": "Áp dụng định lí Pythagore cho tam giác ABC vuông tại C, ta được: AB² = AC² + BC² = 1² + 2² = 5. Suy ra AB = √5(cm). Vì tam giác ABC vuông tại C nên sinB = AC/AB = (1)/(√5) = (√5)/(5);cosB = BC/AB = (2)/(√5) = (2√5)/(5)."
+    },
+    {
+      "question": "Cho tam giác ABC vuông tại C có AC = 1,2cm,AB = 1,5cm. Tỉ số lượng giác tanB là",
+      "answers": [
+        "tanB = 4/3",
+        "tanB = (4√41)/(41)",
+        "tanB = 3/4",
+        "tanB = 4/5"
+      ],
+      "explain": "Áp dụng định lí Pythagore cho tam giác ABC vuông tại C, ta được: BC² = AB²-AC² = 1,5²-1,2² = 0,81. Suy ra BC = 0,9(cm). Vì tam giác ABC vuông tại C nên tanB = AC/BC = (1,2)/(0,9) = 4/3."
+    },
+    {
+      "question": "Cho tam giác DEF vuông tại D có DE = √2cm,EF = √10cm.Tỉ số lượng giác cotE là",
+      "answers": [
+        "cotE = 1/2",
+        "cotE = 2",
+        "cotE = (√5)/(5)",
+        "cotE = √5"
+      ],
+      "explain": "Áp dụng định lí Pythagore cho tam giác DEF vuông tại D, ta được: DF² = EF²-DE² = (√10)²-(√2)² = 8. Suy ra DF = 2√2(cm). Vì tam giác DEF vuông tại D nên cotE = DE/DF = (√2)/(2√2) = 1/2. III. Vận dụng"
+    }
+  ],
+  "11-3": [
+    {
+      "question": "Một mảnh vườn hình chữ nhật có chiều dài 30 m, chiều rộng 10√3m. Khi đó góc giữa đường chéo và chiều dài của mảnh vườn bằng",
+      "answers": [
+        "30°",
+        "45°",
+        "60°",
+        "75°"
+      ],
+      "explain": "Gọi MNPQlà mảnh vườn hình chữ nhật và αlà góc giữa đường chéo NQvà chiều dài MNcủa mảnh vườn hình chữ nhật. Vì tam giác MNQvuông tại Mnên tanα = tanMNQ(^) = MQ/MN = (10√3)/(30) = (√3)/(3). Sử dụng máy tính cầm tay, chuyển máy tính về chế độ “độ”, sau đó ấn liên tiếp các phím Màn hình hiện lên kết quả: 30. Nghĩa là, α = 30°. Do đó góc giữa đường chéo và chiều dài của mảnh vườn bằng 30°."
+    },
+    {
+      "question": "Cho tam giác DEF vuông tại D có DE = √2cm,EF = √10cm. Tính tỉ số lượng giác cotE. (Kết quả ghi dưới dạng số thập phân)",
+      "answers": [
+        "0,5",
+        "0,6",
+        "0,4",
+        "0,7"
+      ],
+      "explain": "Áp dụng định lí Pythagore cho tam giác DEF vuông tại D, ta được: DF² = EF²-DE² = (√10)²-(√2)² = 8. Suy ra DF = 2√2(cm). Vì tam giác DEF vuông tại D nên cotE = DE/DF = (√2)/(2√2) = 1/2 = 0,5."
+    },
+    {
+      "question": "Một mảnh vườn hình chữ nhật có chiều dài 30m, chiều rộng 10√3m. Khi đó góc giữa đường chéo và chiều dài của mảnh vườn bằng bằng bao nhiêu độ?",
+      "answers": [
+        "30",
+        "31",
+        "29",
+        "32"
+      ],
+      "explain": "Gọi MNPQ là mảnh vườn hình chữ nhật và α là góc giữa đường chéo NQ và chiều dài MN của mảnh vườn hình chữ nhật. Vì tam giác MNQ vuông tại M nên tanα = tanMNQ(^) =MQ/MN = (10√3)/(30) = (√3)/(3). Sử dụng máy tính cầm tay, chuyển máy tính về chế độ “độ”, sau đó ấn liên tiếp các phím Màn hình hiện lên kết quả: 30 Nghĩa là, α = 30°. Do đó góc giữa đường chéo và chiều dài của mảnh vườn bằng 30°. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm tổng hợp Toán 9 Chương 3 Trắc nghiệm Toán 9 Bài 12: Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng Trắc nghiệm tổng hợp Toán 9 Chương 4 Trắc nghiệm Toán 9 Bài 13: Mở đầu về đường tròn Trắc nghiệm Toán 9 Bài 14: Cung và dây của một đường tròn Trắc nghiệm Toán 9 Bài 15: Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
+    },
+    {
+      "question": "Cho tam giác DEF vuông tại E có góc nhọn F bằng α. Khi đó sinα bằng",
+      "answers": [
+        "sinα = DE/DF",
+        "sinα = EF/DF",
+        "sinα = DE/EF",
+        "sinα = EF/DE"
+      ],
+      "explain": "Theo định nghĩa tỉ số lượng giác trong tam giác vuông, ta có tam giác DEF vuông tại E nên sinα = DE/DF."
+    }
+  ],
+  "12-1": [
+    {
+      "question": "Cho hình vẽ dưới đây. Hệ thức nào sau đây đúng?",
+      "answers": [
+        "c = a.cosB",
+        "c = a.cotB",
+        "c = a.sinB",
+        "c = a.tanB"
+      ],
+      "explain": "Vì tam giác ABC vuông tại A nên: ⦁c = a.cosB = a.sinC; ⦁c = b.cotB = b.tanC.",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Tam giác vuông ABC với các cạnh a, b, c",
+        "params": {
+          "tag": "Tam giác vuông ABC với các cạnh a, b, c",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><g stroke=\"#1e293b\" stroke-width=\"1.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M 50 170 L 50 40 L 310 170 Z\"/><path d=\"M 50 150 L 70 150 L 70 170\" stroke-width=\"1\"/></g><g fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-style=\"italic\"><text x=\"30\" y=\"45\">B</text><text x=\"30\" y=\"175\">A</text><text x=\"320\" y=\"175\">C</text><text x=\"35\" y=\"110\">c</text><text x=\"180\" y=\"192\">b</text><text x=\"170\" y=\"95\">a</text></g></svg>"
+        }
+      }
+    },
+    {
+      "question": "Cho hình vẽ dưới đây. Hệ thức nào sau đây sai?",
+      "answers": [
+        "DG = EG / cot G",
+        "DG = EG / sin D",
+        "DG = DE / sin G",
+        "DG = EG / cos G"
+      ],
+      "explain": "Vì tam giác DEG vuông tại E nên: ⦁EG = DG.sinD = DG.cosG. Suy ra DG = (EG)/(sinD) = (EG)/(cosG). ⦁DE = DG.sinG. Suy ra DG = (DE)/(sinG). ⦁EG = DE.cotG. Suy ra DE = (EG)/(cotG).",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Tam giác vuông DEG",
+        "params": {
+          "tag": "Tam giác vuông DEG",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><polygon points=\"80,40 80,160 320,160\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><polyline points=\"80,145 95,145 95,160\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"80\" cy=\"40\" r=\"2.5\" fill=\"#1e293b\"/><circle cx=\"80\" cy=\"160\" r=\"2.5\" fill=\"#1e293b\"/><circle cx=\"320\" cy=\"160\" r=\"2.5\" fill=\"#1e293b\"/><text x=\"65\" y=\"45\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-style=\"italic\">D</text><text x=\"65\" y=\"175\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-style=\"italic\">E</text><text x=\"328\" y=\"175\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-style=\"italic\">G</text></svg>"
+        }
+      }
+    },
+    {
+      "question": "Tại một thời điểm trong ngày, các tia nắng mặt trời tạo với phương ngang một góc bằng 35°, khi đó cột AH có bóng trên mặt đất là đoạn BH dài 10,4 m. Trong các hệ thức sau, hệ thức nào là đúng?",
+      "answers": [
+        "AH = 10,4.tan35°",
+        "AH = 10,4.sin35°",
+        "AH = 10,4.cos35°",
+        "AH = 10,4.cot35°"
+      ],
+      "explain": "Vì tam giác ABH vuông tại H nên AH = BH.tanB = 10,4.tan35°."
+    },
+    {
+      "question": "Một khúc sông rộng khoảng 250 m. Một con đò chèo qua sông bị dòng nước đẩy xiên nên phải chèo khoảng 320 m mới sang được bờ bên kia. Giả sử dòng nước đã đẩy con đò đi lệch một góc alpha (hình vẽ). Khi đó để tính giá trị của alpha, cách đơn giản nhất là sử dụng tỉ số lượng giác nào của góc nhọn alpha?",
+      "answers": [
+        "côsin",
+        "sin",
+        "tang",
+        "côtang"
+      ],
+      "explain": "Theo đề bài, ta có độ dài cạnh góc vuông AB = 250 (m) và độ dài cạnh huyền BC = 320 (m). Mà cạnh góc vuông AB là cạnh kề của góc nhọn α. Do đó để tính giá trị của α, cách đơn giản nhất là ta nên sử dụng tỉ số giữa cạnh kề AB và cạnh huyền BC của góc nhọn α. Tức là sử dụng côsin của góc nhọn α. II. Thông hiểu",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Tính góc lệch của đò qua sông",
+        "params": {
+          "tag": "Tính góc lệch của đò qua sông",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 380\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><rect x=\"40\" y=\"20\" width=\"280\" height=\"35\" fill=\"#86efac\"/><rect x=\"40\" y=\"305\" width=\"280\" height=\"55\" fill=\"#86efac\"/><path d=\"M 40 55 Q 180 40 320 55 Q 180 70 40 55 M 40 180 Q 180 165 320 180 Q 180 195 40 180\" fill=\"#bae6fd\"/><rect x=\"40\" y=\"55\" width=\"280\" height=\"250\" fill=\"#e0f2fe\"/><path d=\"M 70 55 L 70 305\" stroke=\"#1e293b\" stroke-dasharray=\"4,4\" stroke-width=\"1.5\"/><path d=\"M 70 305 L 290 55\" stroke=\"#1e293b\" stroke-dasharray=\"4,4\" stroke-width=\"1.5\"/><path d=\"M 70 55 L 320 55\" stroke=\"#1e293b\" stroke-dasharray=\"4,4\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"55\" width=\"15\" height=\"15\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/><text x=\"50\" y=\"70\" fill=\"#dc2626\" font-family=\"Arial, sans-serif\" font-size=\"15\" font-weight=\"bold\">A</text><text x=\"60\" y=\"325\" fill=\"#dc2626\" font-family=\"Arial, sans-serif\" font-size=\"15\" font-weight=\"bold\">B</text><text x=\"300\" y=\"70\" fill=\"#dc2626\" font-family=\"Arial, sans-serif\" font-size=\"15\" font-weight=\"bold\">C</text><text x=\"100\" y=\"190\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"14\" transform=\"rotate(-50 100 190)\">250 m</text><text x=\"180\" y=\"195\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"14\" transform=\"rotate(-40 180 195)\">320 m</text><path d=\"M 70 260 A 45 45 0 0 1 105 282\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"110\" y=\"270\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"15\">α</text></svg>"
+        }
+      }
+    }
+  ],
+  "12-2": [
+    {
+      "question": "Cho tam giác ABC vuông tại A có AC = 10cm,C(^) = 30°. Độ dài cạnh AB bằng",
+      "answers": [
+        "(10√3)/(3) (cm)",
+        "(5√3)/(3) (cm)",
+        "5√3 (cm)",
+        "10√3 (cm)"
+      ],
+      "explain": "Vì tam giác ABC vuông tại A nên AB = AC.tanC = 10.tan30° = (10√3)/(3) (cm)."
+    },
+    {
+      "question": "Cho tam giác ABC vuông tại A có AC = 20cm,C(^) = 60°. Độ dài cạnh BCbằng",
+      "answers": [
+        "40 (cm)",
+        "40√3 (cm)",
+        "20√3 (cm)",
+        "20 (cm)"
+      ],
+      "explain": "Vì tam giác ABC vuông tại A nên AC = BC.cosC. Suy ra BC = (AC)/(cosC) = (20)/(cos60°) = 40 (cm)."
+    },
+    {
+      "question": "Cho tam giác ABC vuông tại A có BC = 12cm,B(^) = 40°. Kết quả nào sau đây là đúng?",
+      "answers": [
+        "AC ≈ 7,71cm;C(^) = 50°",
+        "AC ≈ 9,19cm;C(^) = 50°",
+        "AC ≈ 9,1cm;C(^) = 50°",
+        "AC ≈ 7,8cm;C(^) = 50°"
+      ],
+      "explain": "Vì tam giác ABC vuông tại A nên AC = BC.sinB = 12.sin40° ≈ 7,71 (cm). Tam giác ABC vuông tại A nên B(^) + C(^) = 90° (tổng hai góc nhọn của tam giác vuông). Suy ra C(^) = 90°-B(^) = 90°-40° = 50°."
+    },
+    {
+      "question": "Cho tam giác ABC vuông tại A có AC = 16cm,sinB = 3/5. Kết quả nào sau đây là sai?",
+      "answers": [
+        "BC = 26,6 cm",
+        "cosC = 3/5",
+        "cosB = 4/5",
+        "AB = 21,3 cm"
+      ],
+      "explain": "Xét tam giác ABC vuông tại A, có: ⦁B(^) + C(^) = 90° nên cosC = sinB = 3/5. ⦁sinB = AC/BC. Suy ra BC = (AC)/(sinB) = (16)/(3/5) = 80/3 ≈ 26,7 (cm). ⦁BC² = AB² + AC² (theo định lí Pythagore) Suy ra AB² = BC²-AC² = (80/3)²-16² = (4096)/(9). Do đó AB = 64/3 ≈ 21,3 (cm). Như ⦁cosB = AB/BC = (64/3)/(80/3) = 4/5. III. Vận dụng"
+    }
+  ],
+  "12-3": [
+    {
+      "question": "Cho tam giác ABC có BC = 9cm,ABC(^) = 50° và ACB(^) = 35°. Gọi N là chân đường vuông góc hạ từ A xuống cạnh BC. Độ dài AN gần nhất với giá trị nào dưới đây?",
+      "answers": [
+        "4 cm",
+        "2 cm",
+        "3 cm",
+        "5 cm"
+      ],
+      "explain": "Tam giác ABC có AN là đường cao. Suy ra AN⊥BC tại N Vì tam giác ABN vuông tại N nên tanB = AN/BN. Suy ra BN = (AN)/(tanB). Tương tự, vì tam giác ACN vuông tại N nên tanC = AN/CN.Suy ra CN = (AN)/(tanC). Ta có BN + CN = BC = 9 hay (AN)/(tanB) + (AN)/(tanC) = 9 Tức là, AN((1)/(tan50°) + (1)/(tan35°)) = 9 Khi đó AN = 9:((1)/(tan50°) + (1)/(tan35°)) ≈ 3,97 ≈ 4 (cm). Vậy độ dài AN gần nhất với giá trị là 4 cm."
+    },
+    {
+      "question": "Một máy bay cất cánh theo phương hợp với mặt đất một góc 23°. Hỏi muốn đạt độ cao 2500 m thì máy bay phải bay một đoạn đường x dài khoảng bao nhiêu mét? (Kết quả làm tròn đến hàng đơn vị)",
+      "answers": [
+        "6 398",
+        "0",
+        "1",
+        "2"
+      ],
+      "explain": "Theo đề, ta có BAC(^) = 23° và BC = 2500 (m). Vì tam giác ABC vuông tại B nên sinBAC(^) = BC/AC. Suy ra AC = (BC)/(sinBAC(^)) hay x = (2500)/(sin23°) ≈ 6398 (m). Do đó muốn đạt độ cao 2500 m thì máy bay phải bay một đoạn đường x dài 6398 mét.",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Sơ đồ máy bay cất cánh",
+        "params": {
+          "tag": "Sơ đồ máy bay cất cánh",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><path d=\"M 70 180 L 290 180 L 290 80 Z\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><rect x=\"284\" y=\"174\" width=\"6\" height=\"6\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><path d=\"M 105 180 A 35 35 0 0 1 113.7 167\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"122\" y=\"178\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"14\">23°</text><text x=\"175\" y=\"125\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"295\" y=\"135\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"14\">2500 m</text><rect x=\"200\" y=\"40\" width=\"100\" height=\"55\" rx=\"4\" fill=\"#bfdbfe\" stroke=\"#1d4ed8\" stroke-width=\"1\"/><text x=\"215\" y=\"73\" fill=\"#1e3a8a\" font-family=\"Arial, sans-serif\" font-size=\"12\" font-weight=\"bold\">Máy bay</text></svg>"
+        }
+      }
+    },
+    {
+      "question": "Cho tam giác ABC có BC = 9cm, ABC(^) = 50° và ACB(^) = 35°. Gọi N là chân đường vuông góc hạ từ A xuống cạnh BC. Độ dài AN bằng bao nhiêu cm? (Kết quả làm tròn đến hàng phần trăm)",
+      "answers": [
+        "3,97",
+        "4,07",
+        "3,87",
+        "4,17"
+      ],
+      "explain": "Tam giác ABC có AN là đường cao. Suy ra AN⊥BC tại N Vì tam giác ABN vuông tại N nên tanB = AN/BN. Suy ra BN = (AN)/(tanB). Tương tự, vì tam giác ACN vuông tại N nên tanC = AN/CN. Suy ra CN = (AN)/(tanC). Ta có BN + CN = BC = 9 hay (AN)/(tanB) + (AN)/(tanC) = 9 Tức là, AN((1)/(tan50°) + (1)/(tan35°)) = 9 Khi đó AN = 9:((1)/(tan50°) + (1)/(tan35°)) ≈ 3,97 (cm). Vậy độ dài AN khoảng 3,97 cm. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 11: Tỉ số lượng giác của góc nhọn Trắc nghiệm tổng hợp Toán 9 Chương 4 Trắc nghiệm Toán 9 Bài 13: Mở đầu về đường tròn Trắc nghiệm Toán 9 Bài 14: Cung và dây của một đường tròn Trắc nghiệm Toán 9 Bài 15: Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên Trắc nghiệm Toán 9 Bài 16: Vị trí tương đối của đường thẳng và đường tròn Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
+    },
+    {
+      "question": "Cho α là góc nhọn thỏa mãn tanα = 1/6. Khi đó cotα bằng",
+      "answers": [
+        "cotα = 6",
+        "cotα = 1/6",
+        "cotα = -1/6",
+        "cotα = -6"
+      ],
+      "explain": "Theo định nghĩa tỉ số lượng giác trong tam giác vuông, ta có cotα = (1)/(tanα) = 1:1/6 = 1·6 = 6."
+    }
+  ],
+  "12-4": [
+    {
+      "question": "Cho hình vẽ dưới đây. Hệ thức nào sau đây là đúng?",
+      "answers": [
+        "b = ctanB",
+        "c = asinB",
+        "b = atanC",
+        "c = atanB"
+      ],
+      "explain": "Vì tam giác ABC vuông tại A nên: ⦁b = asinB = acosC = ctanB = ccotC; ⦁c = asinC = acosB = ctanB = ccotC.",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Tam giác vuông ABC với các cạnh a b c",
+        "params": {
+          "tag": "Tam giác vuông ABC với các cạnh a b c",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><polygon points=\"50,40 50,170 320,170\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><polyline points=\"50,154 66,154 66,170\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"34\" y=\"50\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-style=\"italic\" font-weight=\"bold\">B</text><text x=\"32\" y=\"182\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-style=\"italic\" font-weight=\"bold\">A</text><text x=\"332\" y=\"180\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-style=\"italic\" font-weight=\"bold\">C</text><text x=\"38\" y=\"112\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-style=\"italic\">c</text><text x=\"182\" y=\"194\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-style=\"italic\">b</text><text x=\"175\" y=\"102\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-style=\"italic\">a</text></svg>"
+        }
+      }
+    },
+    {
+      "question": "Nếu tam giác MNP vuông tại M có NP = 7,sinP = 2/9 thì MN bằng",
+      "answers": [
+        "14/9",
+        "9/14",
+        "18/7",
+        "63/2"
+      ],
+      "explain": "Vì tam giác MNP vuông tại M nên MN = NP.sinP = 7.2/9 = 14/9."
+    },
+    {
+      "question": "Cho α,βlà số đo các góc nhọn của một tam giác vuông. Khẳng định nào sau đây là đúng?",
+      "answers": [
+        "tanα-cotβ = 0",
+        "sinα-cosα = 0",
+        "cosα-cosβ = 0",
+        "tanα·cotβ = 1"
+      ],
+      "explain": "Do α,βlà số đo các góc nhọn của một tam giác vuông nên α + β = 90°. Khi đó sinα = cosβ,cosα = sinβ,tanα = cotβ,cotα = tanβvà tanα·cotα = 1. Do đó tanα-cotβ = tanα-tanα = 0. II. Thông hiểu"
+    },
+    {
+      "question": "Cho tam giác ABC vuông tại A có AB = 6cm,AC = 8cm. Khẳng định nào sau đây sai?",
+      "answers": [
+        "cotB = AB/BC = 3/5",
+        "sinC = AB/BC = 3/5",
+        "cosC = AC/BC = 4/5",
+        "tanB = AC/AB = 4/3"
+      ],
+      "explain": "Áp dụng định lí Pythagore cho tam giác ABC vuông tại A, ta được: BC² = AB² + AC² = 6² + 8² = 100. Suy ra AB = 10cm. Vì tam giác ABC vuông tại A nên: ⦁sinC = AB/BC = 6/10 = 3/5. ⦁cosC = AC/BC = 8/10 = 4/5. ⦁tanB = AC/AB = 8/6 = 4/3. ⦁cotB = AB/AC = 6/8 = 3/4."
+    }
+  ],
+  "12-5": [
+    {
+      "question": "Cho góc nhọn αthỏa mãn 0 ° và biểu thức: A = tanα·tan(α + 10°)·tan(α + 20°)·tan(70°-α)·tan(80°-α)·tan(90°-α) Giá trị của biểu thức Alà",
+      "answers": [
+        "1",
+        "0",
+        "2",
         "3"
       ],
-      "explain": "Thay x = 0 vào biểu thức: √(0 + 36) = √(36) = 6."
+      "explain": "Với 0 °, ta có: 90°-(70°-α) = α + 20°;90°-(80°-α) = α + 10°. Do đó: A = tanα·tan(α + 10°)·tan(α + 20°)·tan(70°-α)·tan(80°-α)·tan(90°-α) = tanα·tan(α + 10°)·tan(α + 20°)·cot(α + 20°)·cot(α + 10°)·cotα = 1·1·1 = 1."
     },
     {
-      "question": "\n            Rút gọn biểu thức √(49) + √(16)\n        ",
+      "question": "Cho tam giác ABC vuông tại A có BC = 8cm,AC = 6cm.Kết quả nào sau đây là đúng?",
       "answers": [
-        "11",
+        "tanC = 7/6",
+        "tanC = (√7)/(6)",
+        "tanC = (√7)/(3)",
+        "tanC = (3√7)/(7)"
+      ],
+      "explain": "Xét tam giác ABC vuông tại A có: AB² + AC² = BC² (Định lí Pythagore) Suy ra AB² = BC²-AC² = 8²-6² = 28. Do đó AB = 2√7 (cm). Vì tam giác ABC vuông tại A nên tanC = AB/AC = (2√7)/(6) = (√7)/(3)."
+    },
+    {
+      "question": "Cho tam giác ABC vuông tại A có AB = 5cm,cosB = 5/8.Kết quả nào sau đây là đúng?",
+      "answers": [
+        "BC = 4 cm; AC = (√39)/(2) cm",
+        "BC = √39 cm; AC = 8 cm",
+        "BC = 8 cm; AC = √39 cm",
+        "BC = 16 cm; AC = √39 cm"
+      ],
+      "explain": "Xét tam giác ABC vuông tại A, có: ⦁cosB = AB/BC. Suy ra BC = (AB)/(cosB) = (5)/(5/8) = 8 (cm); ⦁BC² = AB² + AC² (theo định lí Pythagore) Suy ra AC² = BC²-AB² = 8²-5² = 39. Do đó AC = √39 (cm). III. Vận dụng"
+    },
+    {
+      "question": "Cho tam giác ABC vuông tại A có AH là đường cao. Biết AB = 10 cm, BH = 5 cm. Tỉ số lượng giác cosC bằng",
+      "answers": [
+        "(√3)/(2)",
+        "(√2)/(2)",
+        "1/2",
+        "√3"
+      ],
+      "explain": "Tam giác ABC vuông tại A có: B(^) + C(^) = 90°. Do đó hai góc B và C phụ nhau nên cosC = sinB. Tam giác ABC vuông tại A có AH là đường cao nên AH⊥BC tại H Xét tam giác ABH vuông tại Htheo định lí Pythagore, ta có: AB² = AH² + BH² Suy ra AH² = AB²-BH² = 10²-5² = 75.Do đó AH = √75 = 5√3(cm). Ta cócosC = sinB = AH/AB = (5√3)/(10) = (√3)/(2)."
+    }
+  ],
+  "13-1": [
+    {
+      "question": "Tâm đối xứng của đường tròn là",
+      "answers": [
+        "Tâm của đường tròn",
+        "Điểm bất kì bên trong đường tròn",
+        "Điểm bất kì bên ngoài đường tròn",
+        "Điểm bất kì trên đường tròn"
+      ],
+      "explain": "Tâm đối xứng của đường tròn là tâm của đường tròn đó."
+    },
+    {
+      "question": "Khẳng định nào sau đây là đúng khi nói về trục đối xứng của đường tròn?",
+      "answers": [
+        "Đường tròn có vô số trục đối xứng",
+        "Đường tròn không có trục đối xứng",
+        "Đường tròn có duy nhất một trục đối xứng",
+        "Đường tròn có hai trục đối xứng là hai đường thẳng đi qua tâm và vuông góc với nhau"
+      ],
+      "explain": "Đường tròn là hình có trục đối xứng. Mỗi đường thẳng đi qua tâm của đường tròn là một trục đối xứng của đường tròn. Do đó đường tròn có vô số trục đối xứng."
+    },
+    {
+      "question": "Cho đường tròn (O;5cm) và một điểm K bất kì. Biết rằng Khẳng định nào sau đây đúng?",
+      "answers": [
+        "Điểm K nằm ngoài đường tròn (O;5cm)",
+        "Điểm K nằm trong đường tròn (O;5cm)",
+        "Điểm K nằm trên đường tròn (O;5cm)",
+        "Điểm K thuộc đường tròn (O;5cm)"
+      ],
+      "explain": "Ta thấy đường tròn (O;5cm) có bán kính R = 5(cm). Vì 7(cm)>5(cm) nên OK>R. Do đó điểm K nằm ngoài đường tròn (O;5cm)"
+    },
+    {
+      "question": "Hình tròn tâm O bán kính R là hình gồm các điểm",
+      "answers": [
+        "nằm trên và nằm trong đường tròn (O;R)",
+        "nằm trên đường tròn (O;R)",
+        "nằm trong đường tròn (O;R)",
+        "nằm ngoài đường tròn (O;R)"
+      ],
+      "explain": "Hình tròn tâm O bán kính R là hình gồm các điểm nằm trên và nằm trong đường tròn (O;R)."
+    },
+    {
+      "question": "Cho đường tròn (O;R)và một điểm G bất kì. Ta nói điểm G nằm trên đường tròn (O;R)nếu",
+      "answers": [
+        "OG = R",
+        "OG>R",
+        "O G",
+        "OG ≠ R"
+      ],
+      "explain": "Cho đường tròn (O;R). Ta có điểm G nằm trên đường tròn (O;R) nếu OG = R. II. Thông hiểu"
+    },
+    {
+      "question": "Cho tam giác ABC vuông tại A có BC = 12cm. Bán kính đường tròn đi qua ba đỉnh của tam giác đó bằng",
+      "answers": [
+        "5 cm",
+        "4 cm",
+        "6 cm",
+        "8 cm"
+      ],
+      "explain": "Xét ΔABCvuông tại A, gọi O là trung điểm của cạnh huyền BC, khi đó ta có AO là đường trung tuyến ứng với cạnh huyền nên AO = BC/2 = BO = CO Do đó đường tròn (O) đường kính BC đi qua ba đỉnh của tam giác ABC vuông tại A. Vậy bán kính của đường tròn đó là BC/2 = 12/2 = 6(cm)."
+    },
+    {
+      "question": "Cho hình chữ nhật ABCD có AC = 16cm.Biết rằng bốn điểm cùng thuộc một đường tròn. Gọi O là giao điểm của hai đường chéo AC và BD . Tâm và bán kính của đường tròn đó là",
+      "answers": [
+        "Tâm O bán kính R = 8cm",
+        "Tâm D bán kính R = 16cm",
+        "Tâm O bán kính R = 16cm",
+        "Tâm O bán kính R = 4cm"
+      ],
+      "explain": "Ta có O là giao điểm của hai đường chéo AC và BD Suy ra O là trung điểm của AC và BD Do đó OA = OC và OB = OD. Mà AC = BD (do AC và BD là hai đường chéo của hình chữ nhật ). Suy ra OA = OC = OB = OD. Như vậy bốn điểm A,B,C,Dcùng thuộc đường tròn tâm O bán kính OA Vì O là trung điểm của AC nên OA = AC/2 = 16/2 = 8(cm). Vậy đường tròn cần tìm có tâm O bán kính R = OA = 8(cm)."
+    },
+    {
+      "question": "Cho đường tròn (O;R).Đường thẳng d đi qua tâm Ocắt đường tròn (O) tại hai điểm A, C. Đường thẳng d^'(khác d) đi qua tâm O cắt đường tròn (O) tại hai điểm B,D. Khi đó tứ giác ABCDlà hình gì?",
+      "answers": [
+        "Hình chữ nhật",
+        "Hình vuông",
+        "Hình bình hành",
+        "Hình thoi"
+      ],
+      "explain": "Vì đường thẳng d đi qua tâm O cắt đường tròn (O;R)tại hai điểm A,C nên OA = OC = R. Chứng minh tương tự, ta được OB = OD = R. Do đó tứ giác ABCDcó hai đường chéo AC và BD cắt nhau tại trung điểm O của mỗi đường nên là hình bình hành. Mà AC = BD = 2R nên tứ giác ABCDlà hình chữ nhật."
+    },
+    {
+      "question": "Cho hình vuông ABCD cạnh a. Khẳng định nào sau đây đúng?",
+      "answers": [
+        "Đường tròn đi qua cả bốn đỉnh của hình vuông ABCD cạnh a có tâm là giao điểm của hai đường chéo AC, BD và bán kính R = (a√2)/(2)",
+        "Đường tròn đi qua cả bốn đỉnh của hình vuông ABCD cạnh a có tâm là điểm A và bán kính R = a√2",
+        "Đường tròn đi qua cả bốn đỉnh của hình vuông ABCD cạnh a có tâm là giao điểm của hai đường chéo AC, BD và bán kính R = a√2",
+        "Đường tròn đi qua cả bốn đỉnh của hình vuông ABCD cạnh a có tâm là điểm AvAC = BDà bán kính R = (a√2)/(2)"
+      ],
+      "explain": "Gọi O là giao điểm của hai đường chéo AC và BD của hình vuông ABCD Suy ra O là trung điểm của AC và BD Do đó OA = OC và OB = OD. Mà AC = BD(do AC và BD là hai đường chéo của hình vuông ). Vì vậy OA = OC = OB = OD. Vậy bốn điểm A,B,C,D của hình vuông ABCD cùng thuộc đường tròn tâm O bán kính OA Ta có AB = BC = a (do ABCD là hình vuông cạnh a). Áp dụng định lí Pythagore cho tam giác ABC vuông tại B ta được: AC² = AB² + BC² = a² + a² = 2a². Suy ra AC = a√2. Do đó OA = AC/2 = (a√2)/(2). Vậy đường tròn đi qua cả bốn đỉnh của hình vuông ABCD cạnh a có tâm là giao điểm của hai đường chéo AC, BD và bán kính R = (a√2)/(2). III. Vận dụng"
+    },
+    {
+      "question": "Cho tam giác ABC cân tại A có A(^) = 120°. Biết rằng các đỉnh của tam giác nằm trên đường tròn tâm O bán kính 4 cm.Khi đó diện tích tam giác ABC bằng",
+      "answers": [
+        "4√3cm²",
+        "2√3cm²",
+        "(√3)/(2)cm²",
+        "(√3)/(4)cm²"
+      ],
+      "explain": "Kẻ AH⊥BC tại H Tam giác ABC cân tại A có AH là đường cao nên AHcũng là đường trung trực của đoạn BC Do đó B, C đối xứng với nhau qua AH Mà B,C ∈ (O), suy ra đường thẳng AH đi qua O Tam giác ABC cân tại A có AH là đường cao nên AHcũng là đường phân giác của tam giác ABC. Do đó OAC(^) = (BAC(^))/(2) = (120°)/(2) = 60°. Xét tam giác OAC cân tại O(do OC = OA = R = 4cm)có OAC(^) = 60°nên tam giác OAC đều. Do đó AC = OC = OA = R = 4cm. Xét ΔACH vuông tại H ta có: ⦁ AH = AC·cosOAC(^) = 4·cos60° = 2(cm); ⦁ CH = AC·sinOAC(^) = 4·sin60° = 2√3(cm). Vì H là trung điểm BC(do B, C đối xứng với nhau qua AH) nên BC = 2·HC = 2·2√3 = 4√3(cm). Vậy S_ΔABC = 1/2·AH·BC = 1/2·2·4√3 = 4√3(cm²)."
+    },
+    {
+      "question": "Cho tam giác ABC cân tại A có BC = 12 cm, đường cao AH = 4 cm. Bán kính của đường tròn đi qua ba đỉnh của tam giác ABC bằng bao nhiêu?",
+      "answers": [
+        "6,5",
+        "6,6",
+        "6,4",
+        "6,7"
+      ],
+      "explain": "Vì tam giác ABC cân tại A nên đường cao AH là đường trung trực của đoạn BC. Qua trung điểm M của AB kẻ đường trung trực của AB cắt AH tại O. Khi đó tâm đường tròn đi qua ba đỉnh của tam giác ABC. Bán kính đường tròn (O) là R = OA = OB. Tam giác OBH vuông tại H, ta có: BO² = BH² + OH² BO² = ((BC²)/(2)) + (OA-AH)² R² = 36 + (R - 4)² R² = 36 + R² - 8R + 16 8R = 52 R = 6,5 (cm)."
+    },
+    {
+      "question": "Cho hình chứ nhật ABCD có AD = 18 cm và CD = 12 cm. Biết rằng bốn điểm A, B, C, D cùng thuộc một đường tròn. Tính bán kính của đường tròn đó. (Kết quả làm tròn đến hàng phần mười)",
+      "answers": [
+        "10,8",
+        "10,9",
+        "10,7",
+        "11,0"
+      ],
+      "explain": "Gọi O là giao điểm của hai đường chéo AC và BD. Ta có: OA = OB = OC = OD (Tính chất đường chéo của hình chữ nhật) Do đó, bốn điểm A, B, C, D cùng thuộc một đường tròn tâm O bán kính OA. Xét tam giác ADC vuông tại D, áp dụng định lí Pythagore, ta có: AC² = AD² + CD² = 18² + 12² Suy ra AC = √(18² + 12²) = 6√13 (cm) Vậy bán kính đường tròn (O) đi qua bốn điểm A, B, C, D là (6√13)/(2) = 3√13 ≈ 10,8 (cm). TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm tổng hợp Toán 9 Chương 4 Trắc nghiệm Toán 9 Bài 14: Cung và dây của một đường tròn Trắc nghiệm Toán 9 Bài 15: Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên Trắc nghiệm Toán 9 Bài 16: Vị trí tương đối của đường thẳng và đường tròn Trắc nghiệm Toán 9 Bài 17: Vị trí tương đối của hai đường tròn Trắc nghiệm tổng hợp Toán 9 Chương 5 Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
+    }
+  ],
+  "14-1": [
+    {
+      "question": "Cho đường tròn (O) đường kính AB và dây CD không đi qua tâm. Khẳng định nào sau đây là đúng?",
+      "answers": [
+        "AB>CD",
+        "A B",
+        "AB = CD",
+        "AB ≥ CD"
+      ],
+      "explain": "Ta có trong một đường tròn, đường kính là dây cung lớn nhất. Trong đường tròn (O) đường kính AB và dây CD không đi qua tâm nên AB>CD."
+    },
+    {
+      "question": "Khẳng định nào sau đây là sai?",
+      "answers": [
+        "Khi dây AB không là đường kính của đường tròn (O;R) thì AB ≤ 2R",
+        "Đoạn thẳng nối hai điểm tuỳ ý của một đường tròn gọi là một dây cung của đường tròn",
+        "Khi dây AB là đường kính của đường tròn tâm O bán kính R ta có AB = AO + OB = 2R",
+        "Mỗi dây đi qua tâm là một đường kính của đường tròn"
+      ],
+      "explain": "⦁ Các ⦁ Ta thấy đường kính của đường tròn bán kính R có độ dài bằng 2R Vì dây AB không là đường kính của đường tròn (O;R) nên độ dài dây AB luôn nhỏ hơn đường kính của đường tròn (O;R) Tức là, AB ≤ 2R."
+    },
+    {
+      "question": "Góc ở tâm là góc",
+      "answers": [
+        "có đỉnh trùng với tâm đường tròn",
+        "có hai cạnh là hai đường kính của đường tròn",
+        "có đỉnh nằm trên đường tròn",
+        "có đỉnh nằm trên bán kính của đường tròn"
+      ],
+      "explain": "Góc ở tâm là góc có đỉnh trùng với tâm của đường tròn."
+    },
+    {
+      "question": "Trong một đường tròn, số đo cung nhỏ bằng",
+      "answers": [
+        "số đo của góc ở tâm chắn cung đó",
+        "số đo của nửa đường tròn",
+        "nửa số đo của góc ở tâm chắn cung lớn",
+        "hai lần số đo của góc ở tâm chắn cung lớn"
+      ],
+      "explain": "Trong một đường tròn, số đo cung nhỏ bằng số đo của góc ở tâm chắn cung đó."
+    }
+  ],
+  "14-2": [
+    {
+      "question": "Trong một đường tròn, số đo cung lớn bằng",
+      "answers": [
+        "hiệu giữa 360° và số đo của cung nhỏ (có chung hai mút với cung lớn)",
+        "số đo cung nhỏ",
+        "số đo của nửa đường tròn",
+        "tổng giữa 360° và số đo của cung nhỏ (có chung hai mút với cung lớn)"
+      ],
+      "explain": "Trong một đường tròn, số đo cung lớn bằng hiệu giữa 360° và số đo của cung nhỏ có chung hai mút. II. Thông hiểu"
+    },
+    {
+      "question": "Cho đường tròn (O) đi qua hai điểm A, B . Biết AOB(^) = 100° thì số đo của cung lớn là",
+      "answers": [
+        "260°",
+        "50°",
+        "80°",
+        "100°"
+      ],
+      "explain": "Ta có số đo cung lớn AB là 360°-AOB(^) = 360°-100° = 260°."
+    },
+    {
+      "question": "Cho đường tròn (O) có bán kính R = 5cm. Khoảng cách từ tâm đến dây AB là 3cm. Độ dài dây AB bằng",
+      "answers": [
+        "8 cm",
+        "4 cm",
+        "6 cm",
+        "12 cm"
+      ],
+      "explain": "Kẻ OH⊥AB tại H Vì khoảng cách từ tâm đến dây AB là 3 cm nên ta có Áp dụng định lí Pythagore cho tam giác OHB vuông tại H ta được: OH² + HB² = OB². Suy ra HB² = OB²-OH² = R²-OH² = 5²-3² = 16. Do đó HB = 4(cm). Tam giác OAB cân tại O (do OA = OB = R ) có OH là đường cao nên cũng là đường trung tuyến của tam giác. Do đó H là trung điểm AB Suy ra AB = 2·HB = 2·4 = 8(cm)."
+    },
+    {
+      "question": "Cho đường tròn (O;R)và dây cung MN = R√3. Kẻ OI⊥MN tại I. Số đo cung nhỏ MNbằng",
+      "answers": [
+        "120°",
+        "90°",
+        "145°",
+        "150°"
+      ],
+      "explain": "Tam giác OMN cân tại O (do OM = ON = R ) có OI là đường cao nên OI cũng là đường trung tuyến.Do đó I là trung điểm MN. Vì vậy IN = MN/2 = (R√3)/(2). Vì tam giác OIN vuông tại I nên sinION(^) = IN/ON = ((R√3)/(2))/(R) = (√3)/(2). Suy ra ION(^) = 60°. Tam giác OMN cân tại O (do OM = ON = R ) có OI là đường cao nên OI cũng là đường phân giác của tam giác. Do đó MON(^) = 2·ION(^) = 2·60° = 120°. Vì vậy sđMN(⏜) = MON(^) = 120°."
+    }
+  ],
+  "14-3": [
+    {
+      "question": "Cho tam giác ABC cân tại A. Vẽ đường tròn tâm O đường kính BC Đường tròn (O) cắt AB,AC lần lượt tại I,K. Biết BAC(^) = 40°.Số đo của cung nhỏ IK bằng",
+      "answers": [
+        "100°",
+        "30°",
+        "40°",
+        "60°"
+      ],
+      "explain": "Vì tam giác ABC cân tại A nên ABC(^) = ACB(^). Tam giác ABC có: BAC(^) + ABC(^) + ACB(^) = 180°(định lí tổng ba góc của một tam giác) Suy ra 2ACB(^) = 180°-BAC(^) = 180°-40° = 140°. Do đó ACB(^) = 70°.Vì vậy ABC(^) = ACB(^) = 70°. Vì tam giác OBI cân tại O (do OI = OB ) nên IBO(^) = BIO(^) = 70°. Tam giác OBI có: BOI(^) + IBO(^) + BIO(^) = 180°(định lí tổng ba góc của một tam giác) Suy ra BOI(^) = 180°-(IBO(^) + BIO(^)) = 180°-(70° + 70°) = 40°. Thực hiện tương tự, ta thu được COK(^) = 40°. Đường tròn (O) có BC là đường kính hay ba điểm B, O, C thằng hàng, đo đó BOC(^) = 180°nên BOI(^) + IOK(^) + COK(^) = 180° Suy ra IOK(^) = 180°-(BOI(^) + COK(^)) = 180°-(40° + 40°) = 100°. Vậy sđIK(⏜) = IOK(^) = 100°. III. Vận dụng"
+    },
+    {
+      "question": "Cho đường tròn (O;R) có hai dây AB,CD vuông góc với nhau tại M. Giả sử AB = 16cm,CD = 12cm,MC = 2cm.Kẻ OH⊥AB tại H, OK⊥CD tại K. Khi đó diện tích tứ giác OHMK bằng",
+      "answers": [
+        "8√11cm²",
+        "2 + √11cm²",
+        "4 + 2√11cm²",
+        "4√11cm²"
+      ],
+      "explain": "Tam giác OAB cân tại O (do OA = OB = R) có OH là đường cao nên OH cũng là đường trung tuyến của tam giác. Do đó H là trung điểm AB. Vì vậy HA = HB = AB/2 = 16/2 = 8(cm). Chứng minh tương tự, ta được KC = KD = CD/2 = 12/2 = 6(cm). Ta có KC = KM + MC. Suy ra KM = KC-MC = 6-2 = 4(cm). Tứ giác OHMK có: OKM(^) = KMH(^) = OHM(^) = 90° nên tứ giác OHMK là hình chữ nhật. Do đó OH = KM = 4(cm). Áp dụng định lí Pythagore cho tam giác OHB vuông tại H ta được: OB² = OH² + HB² = 4² + 8² = 80. Suy ra R = OB = 4√5(cm). Áp dụng định lí Pythagore cho tam giác OKD vuông tại K ta được: OD² = OK² + KD². Suy ra OK² = OD²-KD² = R²-KD² = (4√5)²-6² = 44 Do đó OK = 2√11(cm). Vậy diện tích hình chữ nhật OHMK là: S = KM·OK = 4·2√11 = 8√11(cm²)."
+    },
+    {
+      "question": "Cho tam giác ABC cân tại A. Vẽ đường tròn tâm O đường kính BC. Đường tròn (O) cắt AB, AC lần lượt tại I, K. Biết BAC(^) = 40°.Số đo của cung nhỏ IK bằng bao nhiêu độ?",
+      "answers": [
+        "100",
+        "101",
+        "99",
+        "102"
+      ],
+      "explain": "Vì tam giác ABC cân tại A nên ABC(^) = ACB(^). Tam giác ABC, có: BAC(^) + ABC(^) + ACB(^) = 180°(định lí tổng ba góc của một tam giác) Suy ra 2ACB(^) = 180°-BAC(^) = 180°-40° = 140°. Do đó ACB(^) = 70°.Vì vậy ABC(^) = ACB(^) = 70°. Vì tam giác OBI cân tại O (do OI = OB) nên IBO(^) = BIO(^) = 70°. Tam giác OBI, có: BOI(^) + IBO(^) + BIO(^) = 180°(định lí tổng ba góc của một tam giác) Suy ra BOI(^) = 180°-(IBO(^) + BIO(^)) = 180°-(70° + 70°) = 40°. Thực hiện tương tự, ta thu được COK(^) = 40°. Đường tròn (O) có BC là đường kính hay ba điểm B, O, C thằng hàng, đo dó BOC(^) = 180°nênBOI(^) + IOK(^) + COK(^) = 180° Suy ra IOK(^) = 180°-(BOI(^) + COK(^)) = 180°-(40° + 40°) = 100° Vậy sđIK(⏜) = IOK(^) = 100°."
+    },
+    {
+      "question": "Cho đường tròn (O;R) có hai dây AB, CD vuông góc với nhau tại M. Giả sử AB = 16 cm, CD = 12 cm, MC = 2 cm. Kẻ OH⊥ABtại H, OK⊥CD tại K. Khi đó diện tích tứ giác OHMK bằng bao nhiêu? (Đơn vị: cm², kết quả làm tròn đến hàng phần mưới)",
+      "answers": [
+        "26,5",
+        "26,6",
+        "26,4",
+        "26,7"
+      ],
+      "explain": "Tam giác OAB cân tại O (do OA = OB = R) có OH là đường cao nên OH cũng là đường trung tuyến của tam giác. Do đó H là trung điểm AB. Vì vậy HA = HB = AB/2 = 16/2 =8 (cm). Chứng minh tương tự, ta được KC = KD = CD/2 = 12/2 = 6(cm). Ta có KC = KM + MC. Suy ra KM = KC - MC = 6 - 2 = 4 (cm). Tứ giác OHMK có: OKM(^) = KMH(^) = OHM(^) = 90° nên tứ giác OHMK là hình chữ nhật. Do đó OH = KM = 4 (cm). Áp dụng định lí Pythagore cho tam giác OHB vuông tại H, ta được: OB² = OH² + HB² = 4² + 8² = 80. Suy ra R = OB = 4√5 (cm). Áp dụng định lí Pythagore cho tam giác OKD vuông tại K, ta được: OD² = OK² + KD². Suy ra OK² = OD² - KD² = R²- KD² = (4√5)²-6² = 44 Do đó OK = 2√11 (cm). Vậy diện tích hình chữ nhật OHMK là: S = KM.OK = 4.2√11 = 8√11 ≈ 26,5 (cm²). TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 13: Mở đầu về đường tròn Trắc nghiệm Toán 9 Bài 15: Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên Trắc nghiệm Toán 9 Bài 16: Vị trí tương đối của đường thẳng và đường tròn Trắc nghiệm Toán 9 Bài 17: Vị trí tương đối của hai đường tròn Trắc nghiệm tổng hợp Toán 9 Chương 5 Trắc nghiệm Toán 9 Bài 18: Hàm số y = ax² (a ≠ 0) Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
+    }
+  ],
+  "15-1": [
+    {
+      "question": "Chu vi đường tròn có bán kính R = 9 là",
+      "answers": [
+        "18π",
+        "9π",
+        "27π",
+        "12π"
+      ],
+      "explain": "Chu vi đường tròn có bán kính R = 9 là: C = 2πR = 2π·9 = 18π. Vậy chu vi đường tròn có bán kính R = 9 là 18π."
+    },
+    {
+      "question": "Công thức tính diện tích hình vành khuyên tạo bởi hai đường tròn đồng tâm có bán kính R và r (với R>r) là",
+      "answers": [
+        "S_v = π(R²-r²)",
+        "S_v = πR²-r²",
+        "S_v = π(R-r)²",
+        "S_v = π(r²-R²)"
+      ],
+      "explain": "Công thức tính diện tích hình vành khuyên tạo bởi hai đường tròn đồng tâm có bán kính R và r (với R>r) là: S_v = π(R²-r²)."
+    },
+    {
+      "question": "Tỉ số giữa độ dài cung n° và chu vi đường tròn (cùng bán kính) luôn bằng",
+      "answers": [
+        "(n)/(360)",
+        "1/n",
+        "1/2",
+        "(n)/(180)"
+      ],
+      "explain": "Tỉ số giữa độ dài cung n° và chu vi đường tròn (cùng bán kính) luôn bằng (n)/(360). Nghĩa là, l/C = (n)/(360)."
+    },
+    {
+      "question": "Phần hình tròn giới hạn bởi một cung tròn và hai bán kính đi qua hai đầu mút của cung tròn đó được gọi là",
+      "answers": [
+        "Hình quạt tròn",
+        "Hình vành khuyên",
+        "Hình vành khăn",
+        "Hình viên phân"
+      ],
+      "explain": "Hình quạt tròn là phần hình tròn giới hạn bởi một cung tròn và hai bán kính đi qua hai đầu mút của cung tròn đó."
+    }
+  ],
+  "15-2": [
+    {
+      "question": "Độ dài cung 30° của một đường tròn có bán kính 4 dm là",
+      "answers": [
+        "2π/3dm",
+        "4π/3dm",
+        "π/3dm",
+        "π/6dm"
+      ],
+      "explain": "Độ dài cung tròn cần tìm là: l = (n)/(180)πR = (30)/(180)π·4 = 2π/3(dm). Vậy độ dài cung tròn cần tìm bằng 2π/3dm. II. Thông hiểu"
+    },
+    {
+      "question": "Số đo n° của cung tròn có độ dài 30,8 cm trên đường tròn có bán kính 22 cm (lấy π ≈ 3,14 và làm tròn đến độ)là",
+      "answers": [
+        "80°",
+        "85°",
+        "65°",
+        "70°"
+      ],
+      "explain": "Ta có l = (n)/(180)πR. Suy ra n = l/πR·180 ≈ (30,8)/(3,14·22)·180 ≈ 80°."
+    },
+    {
+      "question": "Cho tam giác ABC vuông tại A cạnh AB = 5cm,B(^) = 60°. Đường tròn tâm I đường kính AB cắt BC ở D. Khẳng định nào sau đây là sai?",
+      "answers": [
+        "Độ dài cung nhỏ BD của đường tròn (I) là π/6cm",
+        "AD⊥BC",
+        "D thuộc đường tròn đường kính AC",
+        "Số đo của cung nhỏ BD là 60°"
+      ],
+      "explain": "Vì IB = ID(cùng bằng bán kính của đường tròn (I) đường kính AB ) nên tam giác IBD cân tại I. Mà IBD(^) = 60°,do đó tam giác IBD đều. Suy ra BID(^) = 60°,nên sđBD(⏜) = BID(^) = 60°. Bán kính đường tròn (I) là: R = AB/2 = 5/2(cm). Độ dài cung nhỏ BD của đường tròn (I) là: l = (n)/(180)πR = (60)/(180)π·5/2 = 5π/6(cm). Vì,"
+    },
+    {
+      "question": "Cho đường tròn (O;10cm) đường kính AB. Điểm M ∈ (O) sao cho BAM(^) = 45°. Diện tích hình quạt AOM bằng",
+      "answers": [
+        "25πcm²",
+        "25/2πcm²",
+        "5πcm²",
+        "50πcm²"
+      ],
+      "explain": "Vì OA = OM = 10(cm) nên tam giác OAM cân tại O. Mà BAM(^) = 45°, suy ra tam giác OAM vuông cân tại O. Do đó số đo cung nhỏ AM là: sđAM(⏜) = AOM(^) = 90°. Diện tích hình quạt AOM là: S = (n)/(360)πR² = (90)/(360)π·10² = 25π(cm²). Vậy diện tích hình quạt AOM bằng 25πcm²."
+    }
+  ],
+  "15-3": [
+    {
+      "question": "Cho đường tròn (O) đường kính AB = 2√2cm. Điểm C ∈ (O)sao cho ABC(^) = 30°. Diện tích hình quạt BAC bằng",
+      "answers": [
+        "4/3πcm²",
+        "(4√2)/(3)πcm²",
+        "(2√2)/(3)πcm²",
+        "8/3πcm²"
+      ],
+      "explain": "Ta có OB = OC nên tam giác OBC cân tại O. Suy ra OCB(^) = OBC(^) = 30°. Tam giác OBC có: BOC(^) + OCB(^) + OBC(^) = 180° (định lí tổng ba góc của một tam giác) Suy ra BOC(^) = 180°-(OCB(^) + OBC(^)) = 180°-(30° + 30°) = 120°. Do đó sđBAC(⏜) = 360°-sđBC(⏜) = 360°-BOC(^) = 360°-120° = 240°. Bán kính đường tròn (O) là: R = AB/2 = (2√2)/(2) = √2(cm). Diện tích hình quạt BAC là: S_q = (n)/(360)·πR² = (240)/(360)·π·(√2)² = 4π/3(cm²). Vậy diện tích hình quạt BAC bằng 4/3πcm². III. Vận dụng"
+    },
+    {
+      "question": "Cho sân cỏ như hình vẽ, biết rằng OB = 10m, góc AOB = 80°. Độ dài đoạn hàng rào quanh sân từ A đến B của sân cỏ (làm tròn kết quả đến hàng phần trăm) là",
+      "answers": [
+        "13,96 m",
+        "488,69 m",
+        "69,81 m",
+        "6,98 m"
+      ],
+      "explain": "Độ dài đoạn hàng rào từ A đến B của sân cỏ là: l = (n)/(180)πR = (80)/(180)π·10 = (40π)/(9) ≈ 13,96(m). Do đó độ dài đoạn hàng rào từ đến của sân cỏ bằng khoảng",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Hình tròn có góc ở tâm 80 độ",
+        "params": {
+          "tag": "Hình tròn có góc ở tâm 80 độ",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><g transform=\"translate(180, 110)\"><path d=\"M 0 0 L 80.38 67.29 A 105 105 0 1 1 80.38 -67.29 Z\" fill=\"#c8f7c5\" stroke=\"#2d3748\" stroke-width=\"2\"/><path d=\"M 0 0 L 80.38 -67.29\" stroke=\"#2d3748\" stroke-width=\"2\"/><path d=\"M 0 0 L 80.38 67.29\" stroke=\"#2d3748\" stroke-width=\"2\"/><path d=\"M 26 0 A 26 26 0 0 1 21.73 14.28\" fill=\"none\" stroke=\"#2d3748\" stroke-width=\"1.5\"/><circle cx=\"0\" cy=\"0\" r=\"3\" fill=\"#2d3748\"/><text x=\"-20\" y=\"5\" fill=\"#2d3748\" font-family=\"Arial, sans-serif\" font-size=\"15\" font-weight=\"bold\">O</text><text x=\"100\" y=\"75\" fill=\"#2d3748\" font-family=\"Arial, sans-serif\" font-size=\"15\" font-weight=\"bold\">A</text><text x=\"100\" y=\"-60\" fill=\"#2d3748\" font-family=\"Arial, sans-serif\" font-size=\"15\" font-weight=\"bold\">B</text><text x=\"32\" y=\"15\" fill=\"#2d3748\" font-family=\"Arial, sans-serif\" font-size=\"13\">80°</text><text x=\"20\" y=\"-30\" fill=\"#2d3748\" font-family=\"Arial, sans-serif\" font-size=\"13\">10 m</text></g></svg>"
+        }
+      }
+    },
+    {
+      "question": "Cho hình vành khuyên giới hạn bởi hai đường tròn (O;R) và (O;r) biết rằng r = 7 cm và R gấp 3 lần r. Diện tích của hình vành khuyên đó bằng bao nhiêu? (Lấy π = 3,14, kết quả làm tròn đến hàng đơn vị)",
+      "answers": [
+        "1231",
+        "1232",
+        "1230",
+        "1233"
+      ],
+      "explain": "Bán kính R = 3r = 3.7 = 21 (cm). Diện tích của hình vành khuyên đó là:S_v = π(R²-r²) = π(21²-7²) = 392π ≈ 1231 (cm²)."
+    },
+    {
+      "question": "Cho đường tròn (O;2cm) và một điểm H bất kì. Nếu O H",
+      "answers": [
+        "điểm H nằm trong đường tròn (O;2cm)",
+        "điểm H nằm ngoài đường tròn (O;2cm)",
+        "điểm H nằm trên đường tròn (O;2cm)",
+        "điểm H trùng tâm của đường tròn (O;2cm)"
+      ],
+      "explain": "Do O H nên điểm H nằm trong đường tròn (O;2cm)"
+    }
+  ],
+  "15-4": [
+    {
+      "question": "“Trong các dây của một đường tròn, đường kính là dây có độ dài …”. Cụm từ thích hợp điền vào chỗ trống là",
+      "answers": [
+        "lớn nhất",
+        "nhỏ nhất",
+        "bằng 100 cm",
+        "bằng tổng hai dây bất kì"
+      ],
+      "explain": "Ta có trong một đường tròn, đường kính là dây cung lớn nhất. Vì vậy ta điền như sau: “Trong các dây của một đường tròn, đường kính là dây có độ dài lớn nhất”."
+    },
+    {
+      "question": "Cho hai đường tròn đồng tâm (O;2cm) và (O;3cm). Diện tích hình vành khuyên được giới hạn bởi hai đường tròn đó là",
+      "answers": [
+        "5πcm²",
+        "3πcm²",
+        "1,5πcm²",
+        "2πcm²"
+      ],
+      "explain": "Diện tích hình vành khuyên giới hạn bởi hai đường tròn đồng tâm (O;2cm) và (O;3cm)là: S_v = π(R²-r²) = π(3²-2²) = 5π(cm²).",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Hình vành khuyên đồng tâm O",
+        "params": {
+          "tag": "Hình vành khuyên đồng tâm O",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><circle cx=\"180\" cy=\"110\" r=\"90\" fill=\"#ffe600\" stroke=\"#000000\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"110\" r=\"60\" fill=\"#ffffff\" stroke=\"#000000\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"110\" r=\"2.5\" fill=\"#000000\"/><text x=\"177\" y=\"130\" fill=\"#000000\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-style=\"italic\">O</text></svg>"
+        }
+      }
+    },
+    {
+      "question": "Nếu đường thẳng dlà tiếp tuyến của đường tròn (O) tại A thì",
+      "answers": [
+        "d⊥OA tại A",
+        "d≡OA",
+        "d⊥OA tại O",
+        "d//OA"
+      ],
+      "explain": "Ta có đường thẳng dlà tiếp tuyến của đường tròn (O) tại Anên d⊥OA tại A với A là tiếp điểm."
+    },
+    {
+      "question": "Cho đường tròn (O;OA) và đường tròn (O^') đường kính OA. Vị trí tương đối của hai đường tròn (O) và (O^') là",
+      "answers": [
+        "Tiếp xúc trong",
+        "Tiếp xúc ngoài",
+        "Nằm ngoài nhau",
+        "Cắt nhau"
+      ],
+      "explain": "Vì đường tròn (O^') có đường kính OA nên O^' là trung điểm OA. Do đó OO^' = O^'A = OA/2. Đặt R = OA và R^' = O^'A = OA/2.Suy ra R>R^'. Ta có OA-OA/2 = OA/2. Suy ra R-R^' = OO^',với R>R^'. Khi đó hai đường tròn (O;OA) và (O^';OA/2) tiếp xúc trong. II. Thông hiểu"
+    }
+  ],
+  "16-1": [
+    {
+      "question": "Đường thẳng và đường tròn có nhiều nhất bao nhiêu điểm chung?",
+      "answers": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "explain": "Đường thẳng và đường tròn có nhiều nhất 2 điểm chung."
+    },
+    {
+      "question": "Nếu đường thẳng và đường tròn có duy nhất một điểm chung thì",
+      "answers": [
+        "Đường thẳng tiếp xúc với đường tròn",
+        "Đường thẳng cắt đường tròn",
+        "Đường thẳng và đường tròn không giao nhau",
+        "Đáp án khác"
+      ],
+      "explain": "Đường thẳng và đường tròn gọi là tiếp xúc với nhau nếu chúng có duy nhất một điểm chung."
+    },
+    {
+      "question": "Cho đường tròn (O) và đường thẳng a. Kẻ OH⊥a tại điểm H biết OH>R. Khi đó, đường thẳng a và đường tròn (O) có vị trí tương đối là",
+      "answers": [
+        "Không cắt nhau",
+        "Tiếp xúc với nhau",
+        "Cắt nhau",
+        "Đáp án khác"
+      ],
+      "explain": "Vì OH>R nên đường thẳng a và đường tròn (O) không cắt nhau."
+    },
+    {
+      "question": "Cho đường tròn a và đường tròn (O). Kẻ OH⊥a tại điểm H , biết O H a và đường tròn (O)",
+      "answers": [
+        "Cắt nhau",
+        "Tiếp xúc với nhau",
+        "Không cắt nhau",
+        "Đáp án khác"
+      ],
+      "explain": "Vì O H a và đường tròn (O) cắt nhau."
+    }
+  ],
+  "16-2": [
+    {
+      "question": "Cho hai tiếp tuyến của một đường tròn cắt nhau tại một điểm. Khẳng định nào sau đây là đúng?",
+      "answers": [
+        "Khoảng cách từ điểm đó đến hai tiếp điểm bằng nhau",
+        "Tia nối từ điểm đó tới tâm là tia phân giác của góc tạo bởi hai bán kính",
+        "Tia nối từ tâm tới điểm đó là tia phân giác của góc tạo bởi hai tiếp tuyến",
+        "Cả A, B, C đều đúng"
+      ],
+      "explain": "Nếu hai tiếp tuyến của đường tròn cắt nhau tại một điểm thì: – Điểm đó cách đều hai tiếp điểm. – Tia kẻ từ điểm đó đi qua tâm là tia phân giác của góc tạo bởi hai tiếp tuyến. – Tia kẻ từ tâm đi qua điểm đó là tia phân giác của góc tạo bởi hai bán kính đi qua tiếp điểm. II. Thông hiểu"
+    },
+    {
+      "question": "Cho a và b là hai đường thẳng song song và cách nhau một khoảng bằng 3 cm. Lấy điểm I trên a và vẽ đường tròn (I;3,5cm). Khi đó đường tròn (I) với đường thẳng b",
+      "answers": [
+        "cắt nhau",
+        "tiếp xúc nhau",
+        "không giao nhau",
+        "không xác định được vị trí tương đối"
+      ],
+      "explain": "Kẻ IH⊥b tại H Vì a và b là hai đường thẳng song song và cách nhau một khoảng bằng 3 cm và I ∈ a nên khoảng cách từ tâm I đến đường thẳng b là IH = 3(cm). Do I H = 3 cm b cắt nhau."
+    },
+    {
+      "question": "Cho a và b là hai đường thẳng song song và cách nhau một khoảng bằng 2,5 cm. Lấy điểm I trên a và vẽ đường tròn (I;2,5cm). Khi đó đường tròn (I) với đường thẳng b",
+      "answers": [
+        "tiếp xúc nhau",
+        "cắt nhau",
+        "không giao nhau",
+        "không xác định được vị trí tương đối"
+      ],
+      "explain": "Kẻ IH⊥b tại H Vì a và b là hai đường thẳng song song và cách nhau một khoảng bằng 2,5 cm và I ∈ a nên khoảng cách từ tâm I đến đường thẳng b là IH = 2,5(cm). Do IH = R = 2,5(cm) nên đường tròn (I) với đường thẳng b tiếp xúc nhau tại tiếp điểm H."
+    },
+    {
+      "question": "Cho đường tròn tâm O bán kính 4 cm và một điểm A cách O là 7 cm. Kẻ tiếp tuyến AB với đường tròn (điểm B là tiếp điểm). Khi đó độ dài AB là",
+      "answers": [
+        "AB = √33cm",
+        "AB = 3cm",
+        "AB = √65cm",
+        "AB = 33cm"
+      ],
+      "explain": "Vì là tiếp tuyến của đường tròn (O),với B là tiếp điểm nên AB⊥OB tại B. Áp dụng định lí Pythagore cho tam giác OAB vuông tại B, ta được: OA² = OB² + AB². Suy ra AB² = OA²-OB² = 7²-4² = 33. Do đó AB = √33(cm)."
+    }
+  ],
+  "16-3": [
+    {
+      "question": "Hai tiếp tuyến tại B và C của đường tròn (O) cắt nhau tại A. Biết OB = 3cm,OA = 5cm. Khẳng định nào sau đây là sai?",
+      "answers": [
+        "tanCOA(^) = 3/4",
+        "AC = AB = 4cm",
+        "BAO(^) = CAO(^)",
+        "sinOAB(^) = 3/5"
+      ],
+      "explain": "Vì AB,AC là tiếp tuyến của đường tròn (O) lần lượt tại B nên AB⊥OB. Xét ΔOAB vuông tại B ta có: OA² = AB² + OB²(định lí Pythagore) Suy ra AB² = OA²-OB² = 5²-3² = 16. Do đó AB = 4cm. Trong ΔOAB vuông tại B ta cũng có: sinOAB(^) = OB/OA = 3/5. Xét ΔOAC vuông tại C ta cũng có: tanCOA(^) = AC/OC = 4/3. Hai tiếp tuyến B và C của đường tròn (O) cắt nhau tại A nên: ⦁ AC = AB = 4cm; ⦁ AO là tia phân giác của BAC(^) nên BAO(^) = CAO(^). Như vậy, III. Vận dụng"
+    },
+    {
+      "question": "Cho đường tròn (O;R) và điểm A nằm ngoài (O). Từ A kẻ hai tiếp tuyến AB, AC với đường tròn (O) (hai điểm B, C là các tiếp điểm). Gọi H là giao điểm của OA và BC. Lấy D đối xứng với B qua O. Gọi E là giao điểm của đoạn thẳng AD với đường tròn (O) (điểm Ekhác điểm D) . Tỉ số DE/BEbằng",
+      "answers": [
+        "BD/BA",
+        "HE/AD",
+        "AH/BA",
+        "BA/BC"
+      ],
+      "explain": "Ta có D đối xứng với B qua O. Suy ra O là trung điểm BD. Do đó BD là đường kính của đường tròn (O) Tam giác BED có EO là đường trung tuyến và EO = BD/2nên tam giác BEDvuông tại E Ta có AB là tiếp tuyến của đường tròn (O) tại B nên AB⊥BD. Xét ΔBED và ΔABD, có: BED(^) = ABD(^) = 90° và BDE(^) là góc chung. Do đó ΔBED∽ΔABD (g.g) Suy ra DE/DB = BE/AB hay DE/BE = DB/AB."
+    },
+    {
+      "question": "Cho đường tròn (O; 5 cm) và một điểm A nằm ngoài (O). Qua A, kẻ đường thẳng cắt đường tròn (O) tại hai điểm B và C (điểm B nằm giữa hai điểm A và C) sao cho AB = BC. Vẽ đường kính CD của đường tròn (O). Khi đó độ dài đoạn AD bằng bao nhiêu cm?",
+      "answers": [
         "10",
-        "12",
+        "11",
+        "9",
+        "12"
+      ],
+      "explain": "Đường tròn (O) có CD là đường kính nên tâm O là trung điểm CD hay OC = OD = CD/2 = BO. Xét tam giác BCD có BO là đường trung tuyến ứng với cạnh CD và BO = CD/2 nên tam giác BCD vuông tại B. Do đó BD⊥ACtại B. Vì AB = BC nên B là trung điểm AC. Tam giác ACD có DB vừa là đường cao, vừa là đường trung tuyến, suy ra tam giác ACD cân tại D. Do đó AD = CD = 2OD = 2.5 = 10 (cm)."
+    },
+    {
+      "question": "Cho đường tròn (O) có dây AB khác đường kính. Qua O kẻ đường vuông góc với AB, cắt tiếp tuyến tại A của (O) ở C. Biết rằng bán kính của (O) bằng 15 cm và dây AB = 24 cm. Tính độ dài đoạn thẳng OC. (Đơn vị: cm)",
+      "answers": [
+        "25",
+        "26",
+        "24",
+        "27"
+      ],
+      "explain": "Gọi I là giao điểm của AB và OC. Suy ra AB⊥OI. Có OA = OB nên tam giác OAB cân tại O. Từ đây, suy ra I là trung điểm của AB. Do đó, AI = IB = AB/2= 12 cm. Áp dụng định lí Pythagore vào tam giác vuông AOI, được: OI = √(OA²-AI²) = √(15²-12²) = 9 (cm). Xét ΔAOC và ΔIOA có: AOC(^) = IOA(^); OAC(^) = OIA(^) = 90° Suy ra ΔAOC ᔕ ΔIOA (g.g) Suy ra OA/OI = OC/OA, do đó OC = (OA²)/(OI) = (15²)/(9) = 25 (cm). TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 15: Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên Trắc nghiệm Toán 9 Bài 17: Vị trí tương đối của hai đường tròn Trắc nghiệm tổng hợp Toán 9 Chương 5 Trắc nghiệm Toán 9 Bài 18: Hàm số y = ax² (a ≠ 0) Trắc nghiệm Toán 9 Bài 19: Phương trình bậc hai một ẩn Trắc nghiệm Toán 9 Bài 20: Định lí Viète và ứng dụng Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
+    }
+  ],
+  "17-1": [
+    {
+      "question": "Nếu hai đường tròn phân biệt tiếp xúc nhau thì số điểm chung của hai đường tròn là",
+      "answers": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "explain": "Nếu hai đường tròn có duy nhất một điểm chung thì ta nói đó là hai đường tròn tiếp xúc nhau."
+    },
+    {
+      "question": "Cho hai đường tròn (O;R) và (O^';r) với R>r cắt nhau tại hai điểm phân biệt và OO^' = d.Chọn khẳng định đúng?",
+      "answers": [
+        "R − r",
+        "d>R + r",
+        "d = R-r",
+        "d"
+      ],
+      "explain": "Ta thấy hai đường tròn (O;R) và (O^';r) với R>r khi R − r r"
+    },
+    {
+      "question": "Nếu hai đường tròn không cắt nhau thì số điểm chung của hai đường tròn là",
+      "answers": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "explain": "Nếu hai đường tròn không có điểm chung nào thì ta nói đó là hai đường tròn không cắt nhau."
+    },
+    {
+      "question": "Cho hai đường tròn tròn (O;R) và (O^';r) sao cho O O ' r. Khi đó ta nói",
+      "answers": [
+        "đường tròn (O;R) đựng (O^';r)",
+        "hai đường tròn (O;R) và (O^';r) ở ngoài nhau",
+        "đường tròn (O^';r) và (O;R)",
+        "hai đường tròn (O;R) và (O^';r) cắt nhau"
+      ],
+      "explain": "Vì hai đường tròn tròn (O;R) và (O^';r) có O O ' r nên ta nói đường tròn (O;R) đựng (O^';r)"
+    },
+    {
+      "question": "Cho hai đường tròn (O;5cm) và (I;R)với R R để hai đường tròn tiếp xúc trong là",
+      "answers": [
+        "2 cm",
+        "1 cm",
+        "4 cm",
+        "8 cm"
+      ],
+      "explain": "Để hai đường tròn (O;5cm) và (I;R)tiếp xúc trong thì OI = 5-R>0 Suy ra R = 5-OI = 5-3 = 2(cm)."
+    }
+  ],
+  "17-2": [
+    {
+      "question": "Cho hai đường tròn (O;5cm) và (I;R). Biết OI = 7cm, giá trị của R để hai đường tròn ở ngoài nhau là",
+      "answers": [
+        "1 cm",
+        "2 cm",
+        "6 cm",
+        "12 cm"
+      ],
+      "explain": "Để hai đường tròn (O;5cm) và (I;R) ở ngoài nhau thì OI>5 + R Hay 7>5 + R suy ra R Trong các phương án trên, ta thấy chỉ có giá trị R = 1cmthỏa mãn điều kiện trên."
+    },
+    {
+      "question": "Cho đường tròn (I;R) có đường kính 12 dm và đường tròn (J;R^') có đường kính 18dm. Nếu IJ = 15dmthì hai đường tròn (I),(J) có vị trí tương đối là",
+      "answers": [
+        "tiếp xúcngoài",
+        "tiếp xúc trong",
+        "ở ngoài nhau",
+        "đựng nhau"
+      ],
+      "explain": "Đường tròn (I) có bán kính R = 12/2 = 6(dm). Đường tròn (J) có bán kính R^' = 18/2 = 9(dm). Ta có R + R^' = 6 + 9 = 15(dm). Do đó R + R^' = IJ. Vậy hai đường tròn (I),(J) tiếp xúc ngoài với nhau."
+    },
+    {
+      "question": "Cho đường tròn (O₁) và (O₂) tiếp xúc ngoài tại A và một đường thẳng (d) tiếp xúc với (O₁), (O₂) lần lượt tại B, C. Tam giác ABC là",
+      "answers": [
+        "tam giác vuông",
+        "tam giác tù",
+        "tam giác cân",
+        "tam giác vuông cân"
+      ],
+      "explain": "Vì O₁A = O₁B nên tam giác O₁AB cân tại (O₁). Do đó O₁AB(^) = O₁BA(^). Chứng minh tương tự, ta được O₂AC(^) = O₂CA(^). Ta có đường thẳng (d) tiếp xúc với (O₁),(O₂) lần lượt tại B, C nên O₁B⊥BC tại B và O₂C⊥BC tại C Xét tứ giác O₁BCO₂ ta có: O₁(^) + O₂(^) = 360°-B(^)-C(^) = 360°-90°-90° = 180° Suy ra (180°-O₁AB(^)-O₁BA(^)) + (180°-O₂AC(^)-O₂CA(^)) = 180° Khi đó 2·O₁AB(^) + 2·O₂AC(^) = 180° Vì vậy 2·(O₁AB(^) + O₂AC(^)) = 180° Suy ra O₁AB(^) + O₂AC(^) = 90° Ta có O₁AB(^) + BAC(^) + O₂AC(^) = 180° Suy ra BAC(^) = 180°-(O₁AB(^) + O₂AC(^)) = 180°-90° = 90°. Vậy tam giác ABC vuông tại A. III. Vận dụng"
+    },
+    {
+      "question": "Cho đường tròn (A;10cm),(B;15cm),(C;15cm) tiếp xúc ngoài với nhau đôi một. Hai đường tròn (B) và (C) tiếp xúc nhau tại A^'. Đường tròn (A) tiếp xúc với đường tròn (B) và (C) lần lượt tại C^',B^'. Cho các nhận định sau: (i) AA^' là tiếp tuyến chung của hai đường tròn (B) và (C) (ii) AA^' = 15cm. Khẳng định nào sau đây là đúng nhất?",
+      "answers": [
+        "Chỉ có (i) đúng",
+        "Chỉ có (ii) đúng",
+        "Cả (i) và (ii) đều đúng",
+        "Cả (i) và (ii) đều sai"
+      ],
+      "explain": "Ta có: ⦁ AB = AC^' + C^'B = 10 + 15 = 25(cm); ⦁ AC = AB^' + B^'C = 10 + 15 = 25(cm); ⦁ BC = BA^' + A^'C = 15 + 15 = 30(cm). Suy ra tam giác ABC cân tại A Vì BA^' = A^'C = 15(cm)nên A^' là trung điểm Tam giác ABC cân tại A có AA^' là đường trung tuyến nên AA^' cũng là đường cao của tam giác ABC hay AA^'⊥BCtại A^'thuộc cả hai đường tròn (B;15cm),(C;15cm). Vì vậy AA^' là tiếp tuyến chung của hai đường tròn (B;15cm),(C;15cm). Áp dụng định lí Pythagore cho tam giác AA^'B vuông tại A^' ta được: AB² = AA^'² + BA^'². Suy ra AA^'² = AB²-BA^'² = 25²-15² = 400. Do đó AA^' = 20(cm). Do đó chỉ có nhận định (i) là đúng."
+    },
+    {
+      "question": "Cho hai đường tròn (O; 4 cm) và (O^'; 3 cm)biết OO^' = 5 cm. Hai đường tròn trên cắt nhau tại A và B. Độ dài AB bằng bao nhiêu cm?",
+      "answers": [
+        "4,8",
+        "4,9",
+        "4,7",
+        "5,0"
+      ],
+      "explain": "Gọi H là giao điểm của OO^'và AB. Vì 4² + 3² = 5²hay OA² + O^'A² = OO^'2 nên theo định lí Pythagore đảo, ta được tam giác OO'A vuông tại A. Vì OA = OB = 4 (cm) nên O nằm trên đường trung trực của đoạn AB. Chứng minh tương tự, ta được O^' nằm trên đường trung trực của đoạn AB. Khi đó OO^' là đường trung trực của đoạn AB. Vì vậy OO^' ⊥AB tại H và H là trung điểm AB. Xét ΔOAH và ΔOO'Acó: OHA(^) = OAO^'(^) = 90° và AOH(^) là góc chung. Do đó ΔOAH ᔕ ΔOO'A (g.g) Suy ra (AH)/(O^'A) = (OA)/(OO^') nên AH = (OA)/(OO^').O^'A = 4/5.3 = 12/5 (cm). Vì H là trung điểm AB nên AB = 2AH = 2.12/5 = 24/5 = 4,8 (cm)."
+    },
+    {
+      "question": "Cho đường tròn (O) và (O^') tiếp xúc ngoài tại A. Kẻ đường kính AB của đường tròn (O) và đường kính AC của đường tròn (O^'). Gọi DE là tiếp tuyến của cả hai đường tròn (O) và (O^') với hai tiếp điểm D ∈(O) và E ∈(O^') (DE không cắt đoạn OO^'). Gọi M là giao điểm của BD và CE. Biết rằng DOA(^) = 60°và OA = 6 cm. Diện tích tứ giác ADME bằng bao nhiêu cm²? (Kết quả làm tròn đến hàng phần mười)",
+      "answers": [
+        "20,8",
+        "20,9",
+        "20,7",
+        "21,0"
+      ],
+      "explain": "Vì OA = OD nên tam giác OAD cân tại O. Do đó A₂(^) = ODA(^). Chứng minh tương tự, ta được A₁(^) = O^'EA(^). Ta có DE là tiếp tuyến của cả hai đường tròn (O) và (O^') với hai tiếp điểm D ∈(O) và E ∈(O^') nên O^'E⊥DE và OD⊥DE. Xét tứ giác O'EDO ta có: O_1^'(^) + O₁(^) = 360°-O^'ED(^)-ODE(^) = 360°-90°-90° = 180° Suy ra (180°-A₁(^)-O^'EA(^)) + (180°-A₂(^)-ODA(^)) = 180° Khi đó 2.A₁(^) + 2.A₂(^) = 180° Vì vậy 2.(A₁(^) + A₂(^)) = 180° Suy ra A₁(^) + A₂(^) = 90° Ta có A₁(^) + A₂(^) + EAD(^) = 180° Suy ra EAD(^) = 180°-(A₁(^) + A₂(^)) = 180°-90° = 90° Tam giác CEA có EO^' là đường trung tuyến và EO' = AC/2nên tam giác CEA vuông tại E. Chứng minh tương tự, ta được tam giác ABD vuông tại D. Tứ giác ADME có: DAE(^) = AEM(^) = ADM(^) = 90° nên tứ giác ADME là hình chữ nhật. Tam giác OAD cân tại O có DOA(^) = 60°nên tam giác OAD là tam giác đều. Khi đó AD = OD = OA = 6 cm và ADO(^) = 60° Vì ODE(^) = 90° nên ODA(^) + ADE(^) = 90° Suy ra ADE(^) = 90°-ODA(^) = 90°-60° = 30°. Vì tam giác DAE vuông tại A nên AE = AD.tan(ADE(^)) = 6.tan(30°) = 2√3 (cm). Do đó diện tích tứ giác ADME là: S = AE.AD = 2√3.6 = 12√3 ≈ 20,8 (cm²). TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 16: Vị trí tương đối của đường thẳng và đường tròn Trắc nghiệm tổng hợp Toán 9 Chương 5 Trắc nghiệm Toán 9 Bài 18: Hàm số y = ax² (a ≠ 0) Trắc nghiệm Toán 9 Bài 19: Phương trình bậc hai một ẩn Trắc nghiệm Toán 9 Bài 20: Định lí Viète và ứng dụng Trắc nghiệm Toán 9 Bài 21: Giải bài toán bằng cách lập phương trình Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
+    }
+  ],
+  "18-1": [
+    {
+      "question": "Hàm số y = ax²(a ≠ 0)xác định với",
+      "answers": [
+        "mọi giá trị x ∈ ℝ",
+        "mọi giá trị x ∈ ℤ",
+        "mọi giá trị x ∈ ℕ",
+        "mọi giá trị x ∈ ℕ^*"
+      ],
+      "explain": "Hàm số y = ax²(a ≠ 0) xác định với mọi giá trị x ∈ ℝ. Đồ thị hàm số y = ax²(a ≠ 0) là một đường cong."
+    },
+    {
+      "question": "Kết luận nào sau đây là sai khi nói về đồ thị hàm số y = ax²(a ≠ 0)?",
+      "answers": [
+        "Với a>0thì đồ thị nằm phía trên trục hoành và O(0;0) là điểm cao nhất của đồ thị",
+        "Đồ thị hàm số nhận trục tung làm trục đối xứng",
+        "Với a thì đồ thị nằm phía dưới trục hoành và O(0;0)là điểm cao nhất của đồ thị",
+        "Với a>0 thì đồ thị nằm phía trên trục hoành và O(0;0) là điểm thấp nhất của đồ thị"
+      ],
+      "explain": "Đồ thị của hàm số y = ax²(a ≠ 0) là một đường cong, gọi là đường parabol, có các tính chất sau: Có đỉnh là gốc tọa độ O; Có trục đối xứng là Oy; Nằm phía trên trục hoành nếu a>0 và nằm phía dưới trục hoành nếu a"
+    },
+    {
+      "question": "Điểm đối xứng với điểm (x;y)qua trục Oy là",
+      "answers": [
+        "(-x;y)",
+        "O(0;0)",
+        "(x;y)",
+        "(x;-y)"
+      ],
+      "explain": "Hai điểm (x;y).và (-x;y) đối xứng nhau qua trục tung Oy"
+    },
+    {
+      "question": "Cho đồ thị của một hàm số bậc hai sau: Hệ số a của đồ thị hàm số bậc hai này là",
+      "answers": [
+        "a",
+        "a = -1",
+        "a = 1",
+        "a>0"
+      ],
+      "explain": "Đồ thị hàm số trong hình vẽ trên có dạng parabol nên y = ax²(a ≠ 0). Vì đồ thị hàm số đi nằm phía dưới trục hoành nên a II. Thông hiểu"
+    },
+    {
+      "question": "Điểm nào sau đây thuộc đồ thị hàm số y = 3x²?",
+      "answers": [
+        "(1;3)",
+        "(-1;-3)",
+        "(4;12)",
+        "(-2;-6)"
+      ],
+      "explain": "+Điểm (-1;-3)không thuộc đồ thị hàm số y = 3x²vì 3(-1)² = 3 ≠ -3. +Điểm (4;12)không thuộc đồ thị hàm số y = 3x² vì 3.4² = 48 ≠ 12. +Điểm (-2;-6)không thuộc đồ thị hàm số y = 3x² vì 2.(-2)² = 8 ≠ -6. +Đi(1;3) thuộc đồ thị hàm số y = 3x² vì 3.1² = 3."
+    }
+  ],
+  "18-2": [
+    {
+      "question": "Trong mặt phẳng tọa độ Oxy, cho hàm số y = (m + 2)x²có đồ thị đi qua điểm (-1;3). Khi đó giá trị của m tương ứng là",
+      "answers": [
+        "m = -1",
+        "m = 1",
+        "m = 0",
+        "m = 2"
+      ],
+      "explain": "Hàm số y = (m + 2)x² có đồ thị đi qua điểm (-1;3) nên ta có: 3 = (m + 2)(-1)² m + 2 = 3 m = 1 Vậy để đồ thị hàm số y = (m + 2)x²đi qua điểm (-1;3)thì m = 1"
+    },
+    {
+      "question": "Để vẽ được đồ thị hàm số y = (-1)/(4)x² cần xác định các điểm nào sau đây?",
+      "answers": [
+        "(-4;4);(-2;-1);(0;0);(2;-1);(4;-4)",
+        "(-4;-4);(-2;-1);(0;0);(2;-1);(4;-4)",
+        "(-4;-4);(-2;1);(0;0);(2;-1);(4;-4)",
+        "(-4;-4);(2;-1);(0;0);(2;1);(4;-4)"
+      ],
+      "explain": "Ta thấy: +Điểm (-4;-4)thuộc đồ thị hàm số y = (-1)/(4)x² vì (-1)/(4)(-4)² = -4. +Điểm (-2;-1)thuộc đồ thị hàm số y = (-1)/(4)x² vì (-1)/(4)(-2)² = -1. +Điểm (0;0)thuộc đồ thị hàm số y = (-1)/(4)x² vì (-1)/(4)0² = 0. +Điểm (2;-1)thuộc đồ thị hàm số y = (-1)/(4)x² (-1)/(4)2² = -1vì. +Điểm (4;-4)thuộc đồ thị hàm số y = (-1)/(4)x² vì (-1)/(4)4² = -4. Vậy để vẽ được đồ thị hàm số y = (-1)/(4)x² cần xác định các điểm(-4;4);(-2;-1);(0;0);(2;-1);(4;-4)."
+    },
+    {
+      "question": "Cho hàm số y = -2x² có đồ thị là (P).Tọa độ các điểm thuộc (P) có tung độ bằng -6 là",
+      "answers": [
+        "(√3;-6);(-√3;-6)",
+        "(-6;√3);(-6;-√3)",
+        "(√3;-6)",
+        "(-72;-6)"
+      ],
+      "explain": "Điểm thuộc (P) có tung độ bằng -6 thì hoành độ x thỏa mãn phương trình -6 = -2x² nên x² = 3. Do đó x = 3 hoặc x = -3 Vậy tọa độ các điểm cần tìm là (√3;-6);(-√3;-6). III. Vận dụng"
+    },
+    {
+      "question": "Cho hàm số y = x² có đồ thị là (P). Đường thẳng đi qua hai điểm thuộc (P) có hoành độ bằng -1 và 2 là",
+      "answers": [
+        "y = x + 2",
+        "y = -x + 2",
+        "y = -x-2",
+        "y = x-2"
+      ],
+      "explain": "+Điểm thuộc (P) có hoành độ bằng -1 thì tung độ là y = (-1)² = 1. Khi đó, điểm (-1;1)đi qua hai điểm thuộc (P) có hoành độ bằng -1. +Điểm thuộc (P) có hoành độ bằng 2 thì tung độ là y = 2² = 4. Khi đó, điểm (2;4)đi qua hai điểm thuộc (P) có hoành độ bằng 2. Đường thẳng cần tìm có dạng y = ax + b(d) Đường thẳng đi qua hai điểm thuộc (P) có hoành độ bằng -1 và 2 nên ta có Vậy đường thẳng cần tìm là y = x + 2."
+    },
+    {
+      "question": "Hàm số y = (m² + 3m - 3)x²(m² + 3m - 3 ≠ 0). Tính tổng các giá trị của tham số m, biết đồ thị của hàm số đi qua điểm A(-1; 1).",
+      "answers": [
+        "−3",
+        "0",
+        "1",
+        "2"
+      ],
+      "explain": "Đồ thị hàm số đi qua điểm A(-1; 1) nên ta có: (m² + 3m - 3)(-1)² = 1 Suy ra m² + 3m - 4 hay (m - 1)(m + 4) = 0 Do đó, m = 1 hoặc m = -4. Vậy tổng các giá trị của tham số m là 1 + (-4) = 3."
+    },
+    {
+      "question": "Tìm giá trị của tham số m thỏa mãn khi hàm số y = (m + 2)x² có đồ thị đi qua điểm (-1; 3)",
+      "answers": [
+        "1",
+        "2",
+        "0",
+        "3"
+      ],
+      "explain": "Vì đồ thị hàm số y = (m + 2)x² có đồ thị đi qua điểm (-1; 3) nên ta có: (m + 2)(-1)² = 3 hay m + 2 = 3, do đó m = 1. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm tổng hợp Toán 9 Chương 5 Trắc nghiệm Toán 9 Bài 19: Phương trình bậc hai một ẩn Trắc nghiệm Toán 9 Bài 20: Định lí Viète và ứng dụng Trắc nghiệm Toán 9 Bài 21: Giải bài toán bằng cách lập phương trình Trắc nghiệm tổng hợp Toán 9 Chương 6 Trắc nghiệm Toán 9 Bài 22: Bảng tần số và biểu đồ tần số Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
+    }
+  ],
+  "19-1": [
+    {
+      "question": "Phương trình nào dưới đây là phương trình bậc hai một ẩn?",
+      "answers": [
+        "2x²-2022 = 0",
+        "3x²-3√x + 2 = 0",
+        "4x + 1/x-5 = 0",
+        "5x-1 = 0"
+      ],
+      "explain": "Phương trình bậc hai một ẩn là phương trình có dạng ax² + bx + c = 0, trong đó x là ẩn; a,b,c là những số cho trước gọi là hệ số và a ≠ 0. Do đó, phương trình là phương trình bậc hai một ẩn."
+    },
+    {
+      "question": "Khẳng định nào sau đây sai?",
+      "answers": [
+        "x²-4x-5 = 0 trong đó a = 1;b = -4;c = 5",
+        "x²-4x-3 = 0 trong đó a = 1;b = -4;c = -3",
+        "4x²-√2x + 1 = 0 trong đó a = 4;b = -√2;c = 1",
+        "√5x²-m-1 = 0 trong đó a = √5;b = 0;c = -m-1"
+      ],
+      "explain": "vì x²-4x-5 = 0 trong đó a = 1;b = -4;c = -5."
+    },
+    {
+      "question": "Cho phương trình ax² + bx + c = 0(a ≠ 0) có biệt thức Δ = b²-4ac.Phương trình đã cho có nghiệm khi",
+      "answers": [
+        "Δ ≥ 0",
+        "Δ",
+        "Δ = 0",
+        "Δ>0"
+      ],
+      "explain": "Xét phương trình bậc hai một ẩn ax² + bx + c = 0(a ≠ 0) có Δ = b²-4ac. + Nếu Δ>0thì phương trình có hai nghiệm phân biệt: x₁ = (-b + √Δ)/(2a);x₂ = (-b-√Δ)/(2a). +Nếu Δ = 0thì phương trình có nghiệm kép x₁ = x₂ = -b/2a. +Nếu Δ Δ ≥ 0."
+    },
+    {
+      "question": "Phương trình 4x² + 9 = 0 có bao nhiêu nghiệm?",
+      "answers": [
+        "vô nghiệm",
+        "1 nghiệm",
+        "2nghiệm",
+        "3nghiệm"
+      ],
+      "explain": "Ta có 4x² + 9 = 0 suy ra 4x² = -9 suy ra x 2 = − 9 4 Vậy phương trình 4x² + 9 = 0vô nghiệm."
+    }
+  ],
+  "19-2": [
+    {
+      "question": "Giả sử x₁;x₂là hai nghiệm của phương trình bậc hai ax² + bx + c = 0 có Δ^'>0.Khẳng định nào say đây là đúng?",
+      "answers": [
+        "Phương trình có hai nghiệm phân biệt x₁ = -(b^' + √(Δ^'))/(2a);x₂ = -(b^'-√(Δ^'))/(2a)",
+        "Phương trình có hai nghiệm x₁ = -(b^' + √Δ)/(2a);x₂ = -(b^'-√Δ)/(2a)",
+        "Phương trình có hai nghiệm phân biệt x₁ = -(b^' + √Δ)/(2a);x₂ = -(b^'-√Δ)/(2a)",
+        "Phương trình có hai nghiệm x₁ = -(b^' + √(Δ^'))/(2a);x₂ = -(b^'-√(Δ^'))/(2a)"
+      ],
+      "explain": "Xét phương trình bậc hai một ẩn với ax² + bx + c = 0(a ≠ 0), và Δ^' = b^'²-4ac. + Nếu Δ^'>0thì phương trình có hai nghiệm phân biệt: x₁ = -(b^' + √(Δ^'))/(2a);x₂ = -(b^'-√(Δ^'))/(2a). +Nếu Δ^'>0thì phương trình có nghiệm kép x₁ = x₂ = -(b^')/(a). +Nếu Δ^'>0thì phương trình vô nghiệm. II. Thông hiểu"
+    },
+    {
+      "question": "Nghiệm của phương trình 2x²-5x + 2 = 0 là",
+      "answers": [
+        "x₁ = 2;x₂ = 1/2",
+        "x₁ = -2;x₂ = -1",
+        "x₁ = 2;x₂ = -1/2",
+        "x₁ = -1/2;x₂ = -2"
+      ],
+      "explain": "Phương trình 2x²-5x + 2 = 0 có Δ = (-5)²-4.2.2 = 9>0. Do đó, phương trình có hai nghiệm phân biệt x₁ = (5 + √9)/(2.2) = 2 và x₁ = (5-√9)/(2.2) = 2"
+    },
+    {
+      "question": "Phương trình 9x²-30x + 25 = 0có nghiệm là",
+      "answers": [
+        "x₁ = x₂ = 5/3",
+        "x₁ = x₂ = -5/3",
+        "x₁ = x₂ = -3/3",
+        "x₁ = x₂ = 3/5"
+      ],
+      "explain": "Phương trình 9x²-30x + 25 = 0 có Δ = (-30)²-4.9.25 = 0 Suy ra phương trình có nghiệm kép x₁ = x₂ = (30)/(2.9) = 5/3."
+    },
+    {
+      "question": "Cho phương trình 3x² + 6x + 9 = 0. Kết luận nào sau đây đúng?",
+      "answers": [
+        "Δ = -72 và phương trình vô nghiệm",
+        "Δ = 72 và phương trình có hai nghiệm phân biệt",
+        "Δ = -72 và phương trình có hai nghiệm phân biệt",
+        "Δ = 0 và phương trình có nghiệm kép"
+      ],
+      "explain": "Phương trình 3x² + 6x + 9 = 0 có Δ = 6 2 − 4.3.9 = − 72 Suy ra phương trình vô nghiệm."
+    }
+  ],
+  "19-3": [
+    {
+      "question": "Phương trình nào sau đây nhận x = 1 và x = -3 làm nghiệm?",
+      "answers": [
+        "x² + 2x-3 = 0",
+        "2x² + 6x = 0",
+        "x²-2x + 1 = 0",
+        "√3x² + x-3 = 0"
+      ],
+      "explain": "Phương trình nhận x = 1 và x = -3 làm nghiệm có dạng: (x + 1)(x + 3) = 0hay x² + 3x-x-3 = 0 hay x² + 2x-3 = 0. III. Vận dụng"
+    },
+    {
+      "question": "Tích các nghiệm của phương trình (x + 2)(x + 3)(x + 5)(x + 6) = 504 là",
+      "answers": [
+        "-9",
+        "2",
+        "-2",
         "9"
       ],
-      "explain": "\n            Ta có: <br><br>\n            √(49) = 7 và √(16) = 4. <br>\n            Do đó: 7 + 4 = 11.\n        "
+      "explain": "Ta có (x + 2)(x + 3)(x + 5)(x + 6) = 504 (x² + 8x + 12)(x² + 8x + 15) = 504(*) Đặt t = x² + 8x, phương trình (*) trở thành (t + 12)(t + 15) = 420 t² + 27t + 180 = 504 t² + 27t-324 = 0 (t-9)(t + 36) = 0 t = 9hoặc t = -32 Ta xét hai trường hợp sau: Vì (x + 4)² ≥ 0với mọi x ∈ ℝ,nên phương trình (***)vô nghiệm. Vậy tích các nghiệm của phương trình đã cho là: 1.(-9) = -9."
     },
     {
-      "question": "Tính giá trị của căn thức bậc ba ∛(x + 8) tại x = 1 (làm tròn đến hàng đơn vị):",
+      "question": "Phương trình x⁴ - 6x² - 7 = 0 có bao nhiêu nghiệm?",
       "answers": [
         "2",
         "3",
         "1",
         "4"
       ],
-      "explain": "Thay x = 1 vào biểu thức: ∛(1 + 8) = ∛(9) ≈ 2,08. Làm tròn đến hàng đơn vị được 2."
+      "explain": "Đặt x² = t (t ≥ 0) ta được phương trình t² - 6t - 7 = 0 (t + 1)(t + 7) = 0 t + 1 = 0 hoặc t - 7 = 0 t = -1 hoặc t = 7 Đối chiếu với điều kiện t ≥ 0 ta được t = 7. Với t = 7 ta có x² = 7. Do đó x = √7 hoặc x = -√7. Vậy phương trình đã cho có hai nghiệm."
     },
     {
-      "question": "\n            Rút gọn biểu thức √(25) - √(9)\n        ",
+      "question": "Tích các nghiệm của phương trình (x + 2)(x + 3)(x + 5)(x + 6) = 504 bằng bao nhiêu?",
       "answers": [
-        "2",
-        "3",
-        "4",
-        "1"
-      ],
-      "explain": "\n            Ta có: <br><br>\n            √(25) = 5 và √(9) = 3. <br>\n            Do đó: 5 - 3 = 2.\n        "
-    },
-    {
-      "question": "\n            Tính giá trị của căn bậc ba ∛(x + 125) tại x = 0\n        ",
-      "answers": [
-        "5",
-        "6",
-        "4",
-        "3"
-      ],
-      "explain": "\n            Ta có: <br><br>\n            ∛(x + 125) tại x = 0: <br>\n            Thay x = 0 vào: ∛(0 + 125) = ∛125 = 5.\n        "
-    },
-    {
-      "question": "\n            Tính giá trị của căn bậc hai √(x + 4) tại x = 12 (có làm tròn)\n        ",
-      "answers": [
-        "4",
-        "5",
-        "6",
-        "7"
-      ],
-      "explain": "\n            Ta có: <br><br>\n            √(x + 4) tại x = 12: <br>\n            Thay x = 12 vào: √(12 + 4) = √16 = 4.\n        "
-    }
-  ],
-  "11-1": [
-    {
-      "question": "Quan sát tam giác ABC vuông tại A gắn số đo hai cạnh trên hình vẽ bên. Tính tỉ số lượng giác sin(C).",
-      "answers": [
-        "3/5",
-        "4/5",
-        "3/4",
-        "5/3"
-      ],
-      "explain": "Từ hình vẽ: cạnh đối AB = 6 cm, cạnh huyền BC = 10 cm ⇒ sin(C) = AB / BC = 6/10 = 3/5.",
-      "figure": {
-        "type": "trig_right_triangle",
-        "params": {
-          "abLabel": "6 cm",
-          "bcLabel": "10 cm",
-          "acLabel": "?",
-          "tag": "Tam giác vuông gắn số đo cạnh"
-        }
-      }
-    },
-    {
-      "question": "\n            Xét góc C của tam giác ABC vuông tại A (H.4.3). Hãy chỉ ra cạnh đối và cạnh kề của góc C.\n        ",
-      "answers": [
-        "Cạnh đối: AB<br>\n             Cạnh kề: AC",
-        "Cạnh đối: AC<br>\n             Cạnh kề: AB",
-        "Cạnh đối: BC<br>\n             Cạnh kề: AC",
-        "Cạnh đối: AB<br>\n             Cạnh kề: BC"
-      ],
-      "explain": "Trong tam giác ABC vuông tại A, góc C nhọn nên cạnh đối diện với góc C là AB, cạnh kề với góc C là AC (còn BC là cạnh huyền)."
-    },
-    {
-      "question": "\n            Cho tam giác ABC vuông tại A có AB = 5 cm, AC = 12 cm. Hãy tính sin(B)\n        ",
-      "answers": [
-        "12/13",
-        "5/13",
-        "5/12",
-        "13/12"
-      ],
-      "explain": "\n            Ta có tam giác vuông ABC tại A, với AB = 5 cm và AC = 12 cm. Để tính sin(B), ta cần tìm BC (cạnh huyền). \n            Áp dụng định lý Pythagoras: BC² = AB² + AC² = 5² + 12² = 25 + 144 = 169. <br>\n            Do đó BC = √169 = 13. <br>\n            Sin(B) = đối/ huyền = AC/BC = 12/13.\n        "
-    },
-    {
-      "question": "\n            Cho tam giác vuông ABC tại A có AB = 9 cm, AC = 12 cm. Hãy tính cos(C)\n        ",
-      "answers": [
-        "3/5",
-        "9/15",
-        "12/15",
-        "5/12"
-      ],
-      "explain": "\n            Ta có tam giác vuông ABC tại A, với AB = 9 cm và AC = 12 cm. Để tính cos(C), ta cần tìm BC (cạnh huyền). \n            Áp dụng định lý Pythagoras: BC² = AB² + AC² = 9² + 12² = 81 + 144 = 225. <br>\n            Do đó BC = √225 = 15. <br>\n            Cos(C) = kề/ huyền = AB/BC = 9/15 = 3/5.\n        "
-    }
-  ],
-  "11-2": [
-    {
-      "question": "\n            Hãy viết tỉ số lượng giác sau thành tỉ số lượng giác của góc nhỏ hơn 45⁰: <br><br>\n            sin55⁰ = cos(A)<br><br>\n            Tính A\n        ",
-      "answers": [
-        "35⁰",
-        "45⁰",
-        "25⁰",
-        "40⁰"
-      ],
-      "explain": "\n            Ta biết công thức: sin(90⁰ - x) = cos(x). <br>\n            Do đó, sin55⁰ = cos(90⁰ - 55⁰) = cos35⁰. <br>\n            Vậy A = 35⁰.\n        "
-    },
-    {
-      "question": "\n            Hãy viết tỉ số lượng giác sau thành tỉ số lượng giác của góc nhỏ hơn 45⁰: <br><br>\n            cos60⁰ = sin(A)<br><br>\n            Tính A\n        ",
-      "answers": [
-        "30⁰",
-        "20⁰",
-        "40⁰",
-        "50⁰"
-      ],
-      "explain": "\n            Ta biết công thức: cos(90⁰ - x) = sin(x). <br>\n            Do đó, cos60⁰ = sin(90⁰ - 60⁰) = sin30⁰. <br>\n            Vậy A = 30⁰.\n        "
-    },
-    {
-      "question": "\n            Hãy viết tỉ số lượng giác sau thành tỉ số lượng giác của góc nhỏ hơn 45⁰: <br><br>\n            tan65⁰ = cot(A)<br><br>\n            Tính A\n        ",
-      "answers": [
-        "25⁰",
-        "35⁰",
-        "45⁰",
-        "40⁰"
-      ],
-      "explain": "\n            Ta biết công thức: tan(90⁰ - x) = cot(x). <br>\n            Do đó, tan65⁰ = cot(90⁰ - 65⁰) = cot25⁰. <br>\n            Vậy A = 25⁰.\n        "
-    }
-  ],
-  "11-3": [
-    {
-      "question": "\n            Hãy viết tỉ số lượng giác sau thành tỉ số lượng giác của góc nhỏ hơn 45⁰: <br><br>\n            sin55⁰ = cos(A)<br><br>\n            Tính A\n        ",
-      "answers": [
-        "35⁰",
-        "45⁰",
-        "25⁰",
-        "40⁰"
-      ],
-      "explain": "\n            Ta biết công thức: sin(90⁰ - x) = cos(x). <br>\n            Do đó, sin55⁰ = cos(90⁰ - 55⁰) = cos35⁰. <br>\n            Vậy A = 35⁰.\n        "
-    },
-    {
-      "question": "\n            Hãy viết tỉ số lượng giác sau thành tỉ số lượng giác của góc nhỏ hơn 45⁰: <br><br>\n            cos60⁰ = sin(A)<br><br>\n            Tính A\n        ",
-      "answers": [
-        "30⁰",
-        "20⁰",
-        "40⁰",
-        "50⁰"
-      ],
-      "explain": "\n            Ta biết công thức: cos(90⁰ - x) = sin(x). <br>\n            Do đó, cos60⁰ = sin(90⁰ - 60⁰) = sin30⁰. <br>\n            Vậy A = 30⁰.\n        "
-    },
-    {
-      "question": "\n            Hãy viết tỉ số lượng giác sau thành tỉ số lượng giác của góc nhỏ hơn 45⁰: <br><br>\n            tan65⁰ = cot(A)<br><br>\n            Tính A\n        ",
-      "answers": [
-        "25⁰",
-        "35⁰",
-        "45⁰",
-        "40⁰"
-      ],
-      "explain": "\n            Ta biết công thức: tan(90⁰ - x) = cot(x). <br>\n            Do đó, tan65⁰ = cot(90⁰ - 65⁰) = cot25⁰. <br>\n            Vậy A = 25⁰.\n        "
-    }
-  ],
-  "12-1": [
-    {
-      "question": "Một người quan sát đứng cách chân tháp như kích thước ghi trên hình vẽ bên. Chiều cao h của tháp (mét) bằng:",
-      "answers": [
-        "20 m",
-        "10 m",
-        "20√3 m",
-        "40 m"
-      ],
-      "explain": "Tam giác vuông cân do góc nâng = 45° ⇒ h = 20·tan(45°) = 20 m.",
-      "figure": {
-        "type": "trig_right_triangle",
-        "params": {
-          "mode": "height",
-          "base": 20,
-          "acLabel": "20 m",
-          "abLabel": "?",
-          "angleC": 45,
-          "tag": "Ứng dụng lượng giác đo chiều cao"
-        }
-      }
-    },
-    {
-      "question": "\n            Một chiếc thang dài 10 m được đặt nghiêng vào tường, đầu thang cách mặt đất 8 m. Hỏi chân thang cách chân tường bao xa?\n        ",
-      "answers": [
-        "6 m",
-        "8 m",
-        "5 m",
-        "4 m"
-      ],
-      "explain": "\n            Ta coi hình vẽ như tam giác vuông với: <br>\n            - Cạnh huyền là chiều dài chiếc thang: 10 m. <br>\n            - Một cạnh góc vuông là khoảng cách từ đầu thang đến mặt đất: 8 m. <br>\n            Sử dụng định lý Pythagoras: cạnh góc vuông còn lại = √(huyền² - góc vuông²) = √(10² - 8²) = √(100 - 64) = √36 = 6 m. <br>\n            Vậy chân thang cách chân tường 6 m.\n        "
-    },
-    {
-      "question": "\n            Một cột điện cao 15 m, dây chằng từ đỉnh cột điện đến mặt đất dài 25 m. Hỏi dây chằng cách chân cột điện bao xa?\n        ",
-      "answers": [
-        "20 m",
-        "18 m",
-        "22 m",
-        "24 m"
-      ],
-      "explain": "\n            Ta coi hình vẽ như tam giác vuông với: <br>\n            - Cạnh huyền là chiều dài dây chằng: 25 m. <br>\n            - Một cạnh góc vuông là chiều cao cột điện: 15 m. <br>\n            Sử dụng định lý Pythagoras: cạnh góc vuông còn lại = √(huyền² - góc vuông²) = √(25² - 15²) = √(625 - 225) = √400 = 20 m. <br>\n            Vậy dây chằng cách chân cột điện 20 m.\n        "
-    }
-  ],
-  "12-2": [
-    {
-      "question": "\n            Một mảnh đất hình chữ nhật có chiều dài 16 m và chiều rộng 12 m. Hỏi độ dài đường chéo nối hai góc đối diện của mảnh đất?\n        ",
-      "answers": [
-        "20 m",
-        "18 m",
-        "24 m",
-        "15 m"
-      ],
-      "explain": "\n            Đường chéo của hình chữ nhật chia mảnh đất thành hai tam giác vuông. <br>\n            Ta áp dụng định lý Pythagoras: đường chéo = √(dài² + rộng²). <br>\n            Đường chéo = √(16² + 12²) = √(256 + 144) = √400 = 20 m. <br>\n            Vậy độ dài đường chéo là 20 m.\n        "
-    },
-    {
-      "question": "\n            Một chiếc bảng hình chữ nhật có chiều dài 9 dm và chiều rộng 7 dm. Tính độ dài đường chéo của bảng.\n        ",
-      "answers": [
-        "11.4 dm",
-        "10 dm",
-        "13 dm",
-        "12 dm"
-      ],
-      "explain": "\n            Đường chéo của bảng tạo thành tam giác vuông với chiều dài và chiều rộng. <br>\n            Áp dụng định lý Pythagoras: đường chéo = √(dài² + rộng²). <br>\n            Đường chéo = √(9² + 7²) = √(81 + 49) = √130 ≈ 11.4 dm. <br>\n            Vậy độ dài đường chéo là 11.4 dm.\n        "
-    }
-  ],
-  "12-3": [
-    {
-      "question": "\n            Trong tam giác vuông ABC, vuông tại A, biết AB = 5 cm và AC = 12 cm. Hãy tính số đo 3 góc trong tam giác.\n        ",
-      "answers": [
-        "Góc B ≈ 67,38°, góc C ≈ 22,62°, góc A = 90°",
-        "Góc B = 22,62°, góc C = 67,38°, góc A = 90°",
-        "Góc B = 30°, góc C = 60°, góc A = 90°",
-        "Góc B = 40°, góc C = 50°, góc A = 90°"
-      ],
-      "explain": "Trong tam giác ABC vuông tại A: tan(B) = AC/AB = 12/5 ⇒ ∠B ≈ 67,38°.<br>Góc C = 90° − 67,38° = 22,62°, góc A = 90°."
-    },
-    {
-      "question": "\n            Trong tam giác vuông DEF, vuông tại D, biết góc E = 30° và cạnh DE = 6 cm. Hãy tính độ dài các cạnh DF và EF.\n        ",
-      "answers": [
-        "DF = 2√3 cm, EF = 4√3 cm",
-        "DF = 3√3 cm, EF = 12 cm",
-        "DF = 4 cm, EF = 10 cm",
-        "DF = 3 cm, EF = 6√3 cm"
-      ],
-      "explain": "Tam giác DEF vuông tại D, ∠E = 30°, cạnh kề DE = 6 cm:<br>• DF = DE · tan(30°) = 6 · (√3/3) = 2√3 cm.<br>• EF = DE / cos(30°) = 6 / (√3/2) = 4√3 cm."
-    }
-  ],
-  "12-4": [
-    {
-      "question": "\n            Trong tam giác vuông MNP, vuông tại N, biết MN = 8 cm và NP = 15 cm. Hãy tính số đo 3 góc trong tam giác.\n        ",
-      "answers": [
-        "Góc M ≈ 61,93°, góc P ≈ 28,07°, góc N = 90°",
-        "Góc M = 28,07°, góc P = 61,93°, góc N = 90°",
-        "Góc M = 30°, góc P = 60°, góc N = 90°",
-        "Góc M = 40°, góc P = 50°, góc N = 90°"
-      ],
-      "explain": "\n            - Tính cạnh huyền MP bằng định lý Pythagoras: MP = √(MN² + NP²) = √(8² + 15²) = √(64 + 225) = √289 = 17 cm. <br>\n            - Tính góc M bằng công thức: tan(M) = đối/kề = NP/MN = 15/8. <br>\n              Góc M = tan⁻¹(15/8) ≈ 61.93°. <br>\n            - Góc P = 90° - góc M = 90° - 61.93° ≈ 28.07°. <br>\n            - Góc N = 90° (góc vuông).\n        "
-    },
-    {
-      "question": "\n            Trong tam giác vuông ABC, vuông tại A, biết góc B = 45° và cạnh AB = 7√2 cm. Hãy tính độ dài các cạnh còn lại.\n        ",
-      "answers": [
-        "AC = 7√2 cm, BC = 14 cm",
-        "AC = 7 cm, BC = 14 cm",
-        "AC = 10 cm, BC = 20 cm",
-        "AC = 7√3 cm, BC = 10 cm"
-      ],
-      "explain": "Tam giác ABC vuông tại A có ∠B = 45° nên là tam giác vuông cân ⇒ AC = AB = 7√2 cm.<br>Cạnh huyền BC = AB√2 = 7√2 · √2 = 14 cm."
-    },
-    {
-      "question": "\n            Một mảnh đất hình chữ nhật có chiều dài 24 m và chiều rộng 18 m. Hỏi độ dài đường chéo của mảnh đất.\n        ",
-      "answers": [
-        "30 m",
-        "28 m",
-        "26 m",
-        "25 m"
-      ],
-      "explain": "\n            - Đường chéo chia mảnh đất thành hai tam giác vuông. <br>\n            - Áp dụng định lý Pythagoras: đường chéo = √(dài² + rộng²). <br>\n            - Đường chéo = √(24² + 18²) = √(576 + 324) = √900 = 30 m.\n        "
-    },
-    {
-      "question": "\n            Một chiếc thang dài 10 m được đặt nghiêng vào tường. Đầu thang cách mặt đất 6 m. Hỏi chân thang cách chân tường bao xa?\n        ",
-      "answers": [
-        "8 m",
-        "6 m",
-        "7 m",
-        "9 m"
-      ],
-      "explain": "\n            - Xem chiếc thang, tường và mặt đất như một tam giác vuông. <br>\n            - Sử dụng định lý Pythagoras: cạnh góc vuông còn lại = √(huyền² - góc vuông²). <br>\n            - Khoảng cách = √(10² - 6²) = √(100 - 36) = √64 = 8 m.\n        "
-    },
-    {
-      "question": "\n            Trong tam giác DEF vuông tại D, biết DE = 12 cm và DF = 5 cm. Hãy tính cạnh huyền EF.\n        ",
-      "answers": [
-        "13 cm",
-        "14 cm",
-        "15 cm",
-        "10 cm"
-      ],
-      "explain": "\n            - Áp dụng định lý Pythagoras: EF² = DE² + DF². <br>\n            - EF = √(DE² + DF²) = √(12² + 5²) = √(144 + 25) = √169 = 13 cm.\n        "
-    }
-  ],
-  "12-5": [
-    {
-      "question": "\n            Trong tam giác vuông ABC, vuông tại A, biết AB = 5 cm, AC = 12 cm. Hãy tính giá trị của sin(B).\n        ",
-      "answers": [
-        "sin(B) = 12/13",
-        "sin(B) = 5/13",
-        "sin(B) = 5/12",
-        "sin(B) = 12/5"
-      ],
-      "explain": "\n            - Tính cạnh huyền BC bằng định lý Pythagoras: BC = √(AB² + AC²) = √(5² + 12²) = √(25 + 144) = √169 = 13 cm. <br>\n            - sin(B) = đối/huyền = AC/BC = 12/13.\n        "
-    },
-    {
-      "question": "\n            Trong tam giác vuông XYZ, vuông tại Y, biết XY = 8 cm và YZ = 6 cm. Hãy tính số đo góc X (làm tròn đến 2 chữ số thập phân).\n        ",
-      "answers": [
-        "Góc X ≈ 36.87°",
-        "Góc X ≈ 45.00°",
-        "Góc X ≈ 53.13°",
-        "Góc X ≈ 30.00°"
-      ],
-      "explain": "\n            - Tính tan(X): tan(X) = đối/kề = YZ/XY = 6/8 = 0.75. <br>\n            - Góc X = tan⁻¹(0.75) ≈ 36.87°.\n        "
-    },
-    {
-      "question": "Một chiếc thang dài 15 m tựa vào tường, chân thang cách chân tường 9 m. Hỏi góc nghiêng của thang so với mặt đất bằng bao nhiêu (làm tròn đến 2 chữ số thập phân)?",
-      "answers": [
-        "Góc nghiêng ≈ 53.13°",
-        "Góc nghiêng ≈ 45.00°",
-        "Góc nghiêng ≈ 36.87°",
-        "Góc nghiêng ≈ 30.00°"
-      ],
-      "explain": "\n            - Tính cos(α): cos(α) = kề/huyền = 9/15 = 0.6. <br>\n            - Góc α = cos⁻¹(0.6) ≈ 53.13°.\n        "
-    },
-    {
-      "question": "Trong tam giác vuông DEF vuông tại D, biết DE = 7 cm, cạnh huyền EF = 25 cm. Hãy tính độ dài cạnh DF:",
-      "answers": [
-        "DF = 24 cm",
-        "DF = 26 cm",
-        "DF = 28 cm",
-        "DF = 20 cm"
-      ],
-      "explain": "Áp dụng định lí Pythagore trong tam giác DEF vuông tại D: DF² = EF² − DE² = 25² − 7² = 576 ⇒ DF = √(576) = 24 cm."
-    },
-    {
-      "question": "\n            Trong tam giác vuông GHI, vuông tại H, biết GH = 6 cm và sin(G) = 3/5. Hãy tính độ dài cạnh GI.\n        ",
-      "answers": [
-        "GI = 10 cm",
-        "GI = 8 cm",
-        "GI = 12 cm",
-        "GI = 9 cm"
-      ],
-      "explain": "\n            - Từ sin(G) = đối/huyền = GH/GI = 3/5. <br>\n            - Giả sử GI = x, ta có: 6/x = 3/5. <br>\n            - Giải phương trình: x = (6 × 5) / 3 = 10 cm.\n        "
-    }
-  ],
-  "13-1": [
-    {
-      "question": "\n            Cho đường tròn tâm O bán kính r = 5 cm. Hãy xác định xem các điểm sau có nằm trong đường tròn hay không:\n            <br>1. Điểm A có tọa độ (3, 4) \n            <br>2. Điểm B có tọa độ (6, 7)\n            <br>3. Điểm C có tọa độ (2, 1)\n            <br>4. Điểm D có tọa độ (5, 5)\n        ",
-      "answers": [
-        "Điểm A và C nằm trong đường tròn, điểm B và D không nằm trong đường tròn",
-        "Điểm A và D nằm trong đường tròn, điểm B và C không nằm trong đường tròn",
-        "Tất cả các điểm đều nằm trong đường tròn",
-        "Không có điểm nào nằm trong đường tròn"
-      ],
-      "explain": "Khoảng cách đến tâm O: OA = √(3² + 4²) = 5 (nằm trên đường tròn, ≤ r); OB = √(85) ≈ 9,22 > 5 (ngoài); OC = √(5) ≈ 2,24 < 5 (trong); OD = √(50) ≈ 7,07 > 5 (ngoài)."
-    },
-    {
-      "question": "\n            Cho đường tròn tâm O bán kính r = 7 cm. Hãy xác định xem các điểm sau có nằm trong đường tròn hay không:\n            <br>1. Điểm A có tọa độ (4, 5) \n            <br>2. Điểm B có tọa độ (8, 6)\n            <br>3. Điểm C có tọa độ (3, 2)\n            <br>4. Điểm D có tọa độ (6, 8)\n        ",
-      "answers": [
-        "Điểm A và C nằm trong đường tròn, điểm B và D không nằm trong đường tròn",
-        "Điểm A, C và D nằm trong đường tròn, điểm B không nằm trong đường tròn",
-        "Tất cả các điểm đều nằm trong đường tròn",
-        "Không có điểm nào nằm trong đường tròn"
-      ],
-      "explain": "\n            - Áp dụng công thức tính khoảng cách từ điểm đến tâm (O) của đường tròn: \n              Để điểm P(x, y) nằm trong đường tròn, điều kiện là: √(x² + y²) ≤ r. <br>\n            - Với r = 7 cm:\n              - A(4, 5): √(4² + 5²) = √16 + 25 = √41 ≈ 6.4 (nằm trong đường tròn).\n              - B(8, 6): √(8² + 6²) = √64 + 36 = √100 = 10 (không nằm trong đường tròn).\n              - C(3, 2): √(3² + 2²) = √9 + 4 = √13 ≈ 3.61 (nằm trong đường tròn).\n              - D(6, 8): √(6² + 8²) = √36 + 64 = √100 = 10 (không nằm trong đường tròn).\n        "
-    }
-  ],
-  "14-1": [
-    {
-      "question": "Từ điểm M nằm ngoài đường tròn (O), kẻ hai tiếp tuyến MA, MB với số đo bán kính và khoảng cách OM ghi trên hình vẽ bên. Độ dài đoạn MA là:",
-      "answers": [
-        "4 cm",
-        "5 cm",
-        "8 cm",
-        "2 cm"
-      ],
-      "explain": "Từ hình: OA = 3 cm, OM = 5 cm ⇒ MA = √(OM² − OA²) = √(5² − 3²) = 4 cm.",
-      "figure": {
-        "type": "circle_angle_chord",
-        "params": {
-          "mode": "tangent",
-          "R": 3,
-          "OM": 5,
-          "tag": "Hai tiếp tuyến & Bán kính đường tròn"
-        }
-      }
-    },
-    {
-      "question": "\n            Trong đường tròn tâm O bán kính r = 6 cm, dây AB có độ dài là 8 cm. Hỏi khoảng cách từ trung điểm của dây AB đến tâm O là bao nhiêu?\n        ",
-      "answers": [
-        "√20 ≈ 4,47 cm",
-        "3 cm",
-        "5 cm",
-        "6 cm"
-      ],
-      "explain": "\n            - Sử dụng định lý Pythagoras trong tam giác vuông OMB (O là tâm, M là trung điểm của AB): <br>\n            - OM² + (AB/2)² = r². <br>\n            - OM² + 4² = 6². <br>\n            - OM² + 16 = 36. <br>\n            - OM² = 36 - 16 = 20. <br>\n            - OM = √20 ≈ 4.47 cm.\n        "
-    },
-    {
-      "question": "\n            Cho đường tròn tâm O bán kính r = 10 cm, dây CD có độ dài 12 cm. Hỏi khoảng cách từ O đến dây CD là bao nhiêu?\n        ",
-      "answers": [
-        "8 cm",
-        "6 cm",
-        "5 cm",
-        "7 cm"
-      ],
-      "explain": "\n            - Giả sử M là trung điểm của dây CD, và OM là khoảng cách từ tâm O đến dây CD. <br>\n            - Sử dụng định lý Pythagoras trong tam giác vuông OMC: <br>\n            - OM² + (CD/2)² = r². <br>\n            - OM² + 6² = 10². <br>\n            - OM² + 36 = 100. <br>\n            - OM² = 100 - 36 = 64. <br>\n            - OM = √64 = 8 cm.\n        "
-    }
-  ],
-  "14-2": [
-    {
-      "question": "\n            Số đo cung chắn nửa đường tròn bằng\n        ",
-      "answers": [
-        "180⁰",
-        "90⁰",
-        "60⁰",
-        "135⁰"
-      ],
-      "explain": "\n            - Nửa đường tròn có góc chính là 180⁰, vì đường tròn có tổng số đo cung là 360⁰.\n        "
-    },
-    {
-      "question": "\n            Cung của góc vuông trong đường tròn có số đo bằng\n        ",
-      "answers": [
-        "90⁰",
-        "180⁰",
-        "45⁰",
-        "60⁰"
-      ],
-      "explain": "\n            - Cung của góc vuông trong đường tròn có số đo bằng 90⁰, vì góc vuông có số đo 90⁰.\n        "
-    }
-  ],
-  "14-3": [
-    {
-      "question": "\n            Số đo cung chắn một góc vuông trong đường tròn bằng\n        ",
-      "answers": [
-        "90⁰",
-        "180⁰",
-        "120⁰",
-        "45⁰"
-      ],
-      "explain": "\n            - Một góc vuông có số đo 90⁰, do đó, cung chắn góc vuông trong đường tròn có số đo 90⁰.\n        "
-    },
-    {
-      "question": "\n            Số đo cung chắn một nửa đường tròn bằng\n        ",
-      "answers": [
-        "180⁰",
-        "360⁰",
-        "90⁰",
-        "270⁰"
-      ],
-      "explain": "\n            - Nửa đường tròn tương ứng với một góc có số đo 180⁰, vì tổng số đo của đường tròn là 360⁰.\n        "
-    },
-    {
-      "question": "\n            Cung chắn một góc 60⁰ trong đường tròn có số đo bằng\n        ",
-      "answers": [
-        "60⁰",
-        "120⁰",
-        "180⁰",
-        "90⁰"
-      ],
-      "explain": "\n            - Cung chắn một góc 60⁰ trong đường tròn có số đo đúng bằng 60⁰.\n        "
-    },
-    {
-      "question": "\n            Cung chắn một góc 135⁰ trong đường tròn có số đo bằng\n        ",
-      "answers": [
-        "135⁰",
-        "180⁰",
-        "90⁰",
-        "150⁰"
-      ],
-      "explain": "\n            - Cung chắn một góc 135⁰ trong đường tròn có số đo đúng bằng 135⁰.\n        "
-    }
-  ],
-  "15-1": [
-    {
-      "question": "Diện tích phần hình quạt tròn tô màu (đọc góc ở tâm và bán kính trực tiếp trên hình bên) bằng:",
-      "answers": [
-        "12π cm²",
-        "6π cm²",
-        "36π cm²",
-        "24π cm²"
-      ],
-      "explain": "Từ hình: góc ở tâm n = 120°, bán kính R = 6 cm ⇒ S = π·6²·120/360 = 12π cm².",
-      "figure": {
-        "type": "circle_sector_shaded",
-        "params": {
-          "deg": 120,
-          "R": 6,
-          "tag": "Hình quạt tròn gắn góc & bán kính"
-        }
-      }
-    },
-    {
-      "question": "\n            Công thức tính độ dài C của đường tròn (O; R), với đường kính d = 2R là:\n        ",
-      "answers": [
-        "C = 2πR",
-        "C = πd",
-        "C = πR²",
-        "C = 2d"
-      ],
-      "explain": "\n            - Độ dài C của đường tròn được tính bằng công thức C = 2πR, trong đó R là bán kính của đường tròn.\n            - Với d = 2R, ta cũng có thể viết công thức là C = πd.\n        "
-    },
-    {
-      "question": "\n            Công thức tính độ dài l của cung n⁰ trên đường tròn (O; R) là:\n        ",
-      "answers": [
-        "l = (n/180) × πR",
-        "l = n × πR",
-        "l = (n/360) × πR²",
-        "l = (n/360) × πd"
-      ],
-      "explain": "\n            - Độ dài l của cung n⁰ trên đường tròn được tính bằng công thức l = (n/360) × 2πR, với n là số đo cung và R là bán kính của đường tròn.\n        "
-    }
-  ],
-  "15-2": [
-    {
-      "question": "\n            Tính diện tích hình vành khuyên nằm giữa hai đường tròn đồng tâm có bán kính là 3m và 5m.\n        ",
-      "answers": [
-        "S = 16π m²",
-        "S = 8π m²",
-        "S = 25π m²",
-        "S = 32π m²"
-      ],
-      "explain": "\n            - Diện tích hình vành khuyên được tính bằng công thức S = π(R² - r²), trong đó R là bán kính của đường tròn ngoài và r là bán kính của đường tròn trong.\n            - Ở đây, R = 5m và r = 3m, do đó diện tích là S = π(5² - 3²) = π(25 - 9) = 16π m².\n        "
-    },
-    {
-      "question": "\n            Cho hai đường tròn đồng tâm có bán kính lần lượt là 4m và 6m. Hãy tính diện tích hình vành khuyên giữa hai đường tròn này.\n        ",
-      "answers": [
-        "S = 20π m²",
-        "S = 10π m²",
-        "S = 24π m²",
-        "S = 12π m²"
-      ],
-      "explain": "\n            - Diện tích hình vành khuyên được tính bằng công thức S = π(R² - r²), trong đó R là bán kính của đường tròn ngoài và r là bán kính của đường tròn trong.\n            - Ở đây, R = 6m và r = 4m, do đó diện tích là S = π(6² - 4²) = π(36 - 16) = 20π m².\n        "
-    }
-  ],
-  "15-3": [
-    {
-      "question": "\n            Tính diện tích hình vành khuyên nằm giữa hai đường tròn đồng tâm có bán kính là 4m và 8m.\n        ",
-      "answers": [
-        "S = 48π m²",
-        "S = 32π m²",
-        "S = 50π m²",
-        "S = 64π m²"
-      ],
-      "explain": "\n            - Diện tích hình vành khuyên được tính bằng công thức S = π(R² - r²), trong đó R là bán kính của đường tròn ngoài và r là bán kính của đường tròn trong.\n            - Ở đây, R = 8m và r = 4m, do đó diện tích là S = π(8² - 4²) = π(64 - 16) = 48π m².\n        "
-    },
-    {
-      "question": "\n            Cho hai đường tròn đồng tâm có bán kính lần lượt là 2m và 6m. Tính diện tích hình vành khuyên.\n        ",
-      "answers": [
-        "S = 32π m²",
-        "S = 24π m²",
-        "S = 16π m²",
-        "S = 20π m²"
-      ],
-      "explain": "\n            - Diện tích hình vành khuyên được tính bằng công thức S = π(R² - r²), trong đó R là bán kính của đường tròn ngoài và r là bán kính của đường tròn trong.\n            - Ở đây, R = 6m và r = 2m, do đó diện tích là S = π(6² - 2²) = π(36 - 4) = 32π m².\n        "
-    },
-    {
-      "question": "\n            Tính diện tích hình vành khuyên nằm giữa hai đường tròn đồng tâm có bán kính là 7m và 9m.\n        ",
-      "answers": [
-        "S = 32π m²",
-        "S = 40π m²",
-        "S = 56π m²",
-        "S = 18π m²"
-      ],
-      "explain": "\n            - Diện tích hình vành khuyên được tính bằng công thức S = π(R² - r²), trong đó R là bán kính của đường tròn ngoài và r là bán kính của đường tròn trong.\n            - Ở đây, R = 9m và r = 7m, do đó diện tích là S = π(9² - 7²) = π(81 - 49) = 32π m².\n        "
-    },
-    {
-      "question": "\n            Cho hai đường tròn đồng tâm có bán kính lần lượt là 5m và 12m. Hãy tính diện tích hình vành khuyên giữa hai đường tròn này.\n        ",
-      "answers": [
-        "S = 119π m²",
-        "S = 85π m²",
-        "S = 60π m²",
-        "S = 170π m²"
-      ],
-      "explain": "\n            - Diện tích hình vành khuyên được tính bằng công thức S = π(R² - r²), trong đó R là bán kính của đường tròn ngoài và r là bán kính của đường tròn trong.\n            - Ở đây, R = 12m và r = 5m, do đó diện tích là S = π(12² - 5²) = π(144 - 25) = 119π m².\n        "
-    }
-  ],
-  "15-4": [
-    {
-      "question": "\n            Tính diện tích hình vành khuyên nằm giữa hai đường tròn đồng tâm có bán kính là 10m và 14m.\n        ",
-      "answers": [
-        "S = 96π m²",
-        "S = 56π m²",
-        "S = 72π m²",
-        "S = 50π m²"
-      ],
-      "explain": "\n            - Diện tích hình vành khuyên được tính bằng công thức S = π(R² - r²), trong đó R là bán kính của đường tròn ngoài và r là bán kính của đường tròn trong.\n            - Ở đây, R = 14m và r = 10m, do đó diện tích là S = π(14² - 10²) = π(196 - 100) = 96π m².\n        "
-    },
-    {
-      "question": "\n            Cho đường tròn đồng tâm với bán kính 3m và 7m. Hãy tính diện tích của hình vành khuyên này.\n        ",
-      "answers": [
-        "S = 40π m²",
-        "S = 48π m²",
-        "S = 56π m²",
-        "S = 60π m²"
-      ],
-      "explain": "\n            - Diện tích hình vành khuyên được tính bằng công thức S = π(R² - r²), trong đó R là bán kính của đường tròn ngoài và r là bán kính của đường tròn trong.\n            - Ở đây, R = 7m và r = 3m, do đó diện tích là S = π(7² - 3²) = π(49 - 9) = 40π m².\n        "
-    },
-    {
-      "question": "\n            Tính diện tích hình vành khuyên nằm giữa hai đường tròn đồng tâm có bán kính là 4m và 10m.\n        ",
-      "answers": [
-        "S = 84π m²",
-        "S = 72π m²",
-        "S = 56π m²",
-        "S = 36π m²"
-      ],
-      "explain": "\n            - Diện tích hình vành khuyên được tính bằng công thức S = π(R² - r²), trong đó R là bán kính của đường tròn ngoài và r là bán kính của đường tròn trong.\n            - Ở đây, R = 10m và r = 4m, do đó diện tích là S = π(10² - 4²) = π(100 - 16) = 84π m².\n        "
-    },
-    {
-      "question": "\n            Cho hai đường tròn đồng tâm có bán kính là 6m và 9m. Hãy tính diện tích hình vành khuyên.\n        ",
-      "answers": [
-        "S = 45π m²",
-        "S = 60π m²",
-        "S = 72π m²",
-        "S = 55π m²"
-      ],
-      "explain": "\n            - Diện tích hình vành khuyên được tính bằng công thức S = π(R² - r²), trong đó R là bán kính của đường tròn ngoài và r là bán kính của đường tròn trong.\n            - Ở đây, R = 9m và r = 6m, do đó diện tích là S = π(9² - 6²) = π(81 - 36) = 45π m².\n        "
-    }
-  ],
-  "16-1": [
-    {
-      "question": "\n            Cho đường thẳng a và điểm O cách a một khoảng bằng 6 cm. Không vẽ hình, hãy dự đoán xem mỗi đường tròn (O; 5cm) sau cắt, tiếp xúc hay không cắt đường thẳng a. Tại sao?\n        ",
-      "answers": [
-        "Cắt",
-        "Tiếp Xúc",
-        "Không cắt"
-      ],
-      "explain": "\n            - Khoảng cách từ điểm O đến đường thẳng a là 6cm. Bán kính của đường tròn là 5cm. Vì khoảng cách này lớn hơn bán kính, nên đường tròn không cắt đường thẳng a.\n        "
-    },
-    {
-      "question": "\n            Cho đường thẳng a và điểm O cách a một khoảng bằng 7 cm. Không vẽ hình, hãy dự đoán xem mỗi đường tròn (O; 7cm) sau cắt, tiếp xúc hay không cắt đường thẳng a. Tại sao?\n        ",
-      "answers": [
-        "Tiếp Xúc",
-        "Cắt",
-        "Không cắt"
-      ],
-      "explain": "\n            - Khoảng cách từ điểm O đến đường thẳng a là 7cm, đúng bằng bán kính của đường tròn. Do đó, đường tròn sẽ tiếp xúc với đường thẳng a tại một điểm.\n        "
-    },
-    {
-      "question": "\n            Cho đường thẳng a và điểm O cách a một khoảng bằng 8 cm. Không vẽ hình, hãy dự đoán xem mỗi đường tròn (O; 10cm) sau cắt, tiếp xúc hay không cắt đường thẳng a. Tại sao?\n        ",
-      "answers": [
-        "Cắt",
-        "Tiếp Xúc",
-        "Không cắt"
-      ],
-      "explain": "\n            - Khoảng cách từ điểm O đến đường thẳng a là 8cm. Bán kính của đường tròn là 10cm. Vì khoảng cách này nhỏ hơn bán kính, đường tròn sẽ cắt đường thẳng a tại hai điểm.\n        "
-    }
-  ],
-  "16-2": [
-    {
-      "question": "\n            Cho 2 tiếp tuyến PA và PB của đường tròn (O; R) (A và B là tiếp điểm). Tính PA và PB, biết R = 3cm và PO = 5cm.\n        ",
-      "answers": [
-        "PA = PB = 4cm",
-        "PA = PB = 3cm",
-        "PA = PB = 6cm",
-        "PA = PB = 5cm"
-      ],
-      "explain": "\n            - Khi biết R = 3cm và PO = 5cm, ta sử dụng định lý tiếp tuyến để tính chiều dài PA (hoặc PB). Theo định lý tiếp tuyến, PA^2 = PO^2 - R^2. Thay số vào, ta có PA = √(5² - 3²) = √(25 - 9) = √16 = 4cm. Vậy PA = PB = 4cm.\n        "
-    },
-    {
-      "question": "\n            Cho 2 tiếp tuyến PA và PB của đường tròn (O; R) (A và B là tiếp điểm). Tính PA và PB, biết R = 4cm và PO = 6cm.\n        ",
-      "answers": [
-        "PA = PB ≈ 4,5 cm",
-        "PA = PB = 5 cm",
-        "PA = PB = 2,5 cm",
-        "PA = PB = 6 cm"
-      ],
-      "explain": "\n            - Khi biết R = 4cm và PO = 6cm, ta sử dụng định lý tiếp tuyến để tính chiều dài PA (hoặc PB). Theo định lý tiếp tuyến, PA^2 = PO^2 - R^2. Thay số vào, ta có PA = √(6² - 4²) = √(36 - 16) = √20 ≈ 4.47cm. Vậy PA ≈ PB ≈ 4.5cm.\n        "
-    }
-  ],
-  "16-3": [
-    {
-      "question": "\n            Cho 2 tiếp tuyến PA và PB của đường tròn (O; R) (A và B là tiếp điểm). Tính PA và PB, biết R = 5cm và PO = 7cm.\n        ",
-      "answers": [
-        "PA = PB ≈ 4,9 cm",
-        "PA = PB = 6 cm",
-        "PA = PB = 3 cm",
-        "PA = PB = 5,5 cm"
-      ],
-      "explain": "\n            - Khi biết R = 5cm và PO = 7cm, ta sử dụng định lý tiếp tuyến để tính chiều dài PA (hoặc PB). Theo định lý tiếp tuyến, PA^2 = PO^2 - R^2. Thay số vào, ta có PA = √(7² - 5²) = √(49 - 25) = √24 ≈ 4.9cm. Vậy PA ≈ PB ≈ 5cm.\n        "
-    },
-    {
-      "question": "\n            Cho 2 tiếp tuyến PA và PB của đường tròn (O; R) (A và B là tiếp điểm). Tính PA và PB, biết R = 6cm và PO = 10cm.\n        ",
-      "answers": [
-        "PA = PB = 8cm",
-        "PA = PB = 7cm",
-        "PA = PB = 6.5cm",
-        "PA = PB = 9cm"
-      ],
-      "explain": "\n            - Khi biết R = 6cm và PO = 10cm, ta sử dụng định lý tiếp tuyến để tính chiều dài PA (hoặc PB). Theo định lý tiếp tuyến, PA^2 = PO^2 - R^2. Thay số vào, ta có PA = √(10² - 6²) = √(100 - 36) = √64 = 8cm. Vậy PA = PB = 8cm.\n        "
-    },
-    {
-      "question": "\n            Cho 2 tiếp tuyến PA và PB của đường tròn (O; R) (A và B là tiếp điểm). Tính PA và PB, biết R = 2cm và PO = 5cm.\n        ",
-      "answers": [
-        "PA = PB ≈ 4,6 cm",
-        "PA = PB = 3 cm",
-        "PA = PB = 3,5 cm",
-        "PA = PB = 2,5 cm"
-      ],
-      "explain": "\n            - Khi biết R = 2cm và PO = 5cm, ta sử dụng định lý tiếp tuyến để tính chiều dài PA (hoặc PB). Theo định lý tiếp tuyến, PA^2 = PO^2 - R^2. Thay số vào, ta có PA = √(5² - 2²) = √(25 - 4) = √21 ≈ 4.58cm. Vậy PA ≈ PB ≈ 4.6cm.\n        "
-    },
-    {
-      "question": "Cho 2 tiếp tuyến PA và PB của đường tròn (O; R) (A và B là tiếp điểm). Tính gần đúng PA và PB đến hàng đơn vị, biết R = 3 cm và PO = 8 cm.",
-      "answers": [
-        "PA = PB = 7cm",
-        "PA = PB = 6cm",
-        "PA = PB = 5cm",
-        "PA = PB = 4cm"
-      ],
-      "explain": "\n            - Khi biết R = 3cm và PO = 8cm, ta sử dụng định lý tiếp tuyến để tính chiều dài PA (hoặc PB). Theo định lý tiếp tuyến, PA^2 = PO^2 - R^2. Thay số vào, ta có PA = √(8² - 3²) = √(64 - 9) = √55 ≈ 7.42cm. Vậy PA ≈ PB ≈ 7cm.\n        "
-    }
-  ],
-  "17-1": [
-    {
-      "question": "\n            Cho hai điểm O và O' sao cho OO' = 4 cm. Xác định vị trí tương đối của hai đường tròn (O; 3 cm) và (O'; 2 cm).\n        ",
-      "answers": [
-        "Giao nhau tại hai điểm",
-        "Tiếp xúc ngoài",
-        "Tiếp xúc trong",
-        "Không giao nhau"
-      ],
-      "explain": "\n            - Khoảng cách giữa hai tâm OO' = 4 cm.\n            - Tổng bán kính: 3 + 2 = 5 cm (lớn hơn OO') nên hai đường tròn không tiếp xúc ngoài.\n            - Hiệu bán kính: |3 - 2| = 1 cm (nhỏ hơn OO') nên không tiếp xúc trong.\n            - Vậy hai đường tròn giao nhau tại hai điểm.\n        "
-    },
-    {
-      "question": "\n            Cho hai điểm O và O' sao cho OO' = 7 cm. Xác định vị trí tương đối của hai đường tròn (O; 4 cm) và (O'; 2 cm).\n        ",
-      "answers": [
-        "Không giao nhau",
-        "Tiếp xúc ngoài",
-        "Giao nhau tại hai điểm",
-        "Tiếp xúc trong"
-      ],
-      "explain": "\n            - Khoảng cách giữa hai tâm OO' = 7 cm.\n            - Tổng bán kính: 4 + 2 = 6 cm (nhỏ hơn OO') nên hai đường tròn không giao nhau.\n            - Vậy vị trí tương đối là không giao nhau.\n        "
-    },
-    {
-      "question": "\n            Cho hai điểm O và O' sao cho OO' = 5 cm. Xác định vị trí tương đối của hai đường tròn (O; 3 cm) và (O'; 2 cm).\n        ",
-      "answers": [
-        "Tiếp xúc ngoài",
-        "Không giao nhau",
-        "Giao nhau tại hai điểm",
-        "Tiếp xúc trong"
-      ],
-      "explain": "\n            - Khoảng cách giữa hai tâm OO' = 5 cm.\n            - Tổng bán kính: 3 + 2 = 5 cm (bằng OO') nên hai đường tròn tiếp xúc ngoài.\n            - Vậy vị trí tương đối là tiếp xúc ngoài.\n        "
-    }
-  ],
-  "17-2": [
-    {
-      "question": "\n            Cho hai đường tròn (O; 4 cm) và (O'; 2 cm) có OO' = 6 cm. Hỏi vị trí tương đối của hai đường tròn này.\n        ",
-      "answers": [
-        "Tiếp xúc ngoài",
-        "Không giao nhau",
-        "Giao nhau tại hai điểm",
-        "Tiếp xúc trong"
-      ],
-      "explain": "\n            - Khoảng cách giữa hai tâm OO' = 6 cm.\n            - Tổng bán kính: 4 + 2 = 6 cm (bằng OO') nên hai đường tròn tiếp xúc ngoài.\n            - Vị trí tương đối của hai đường tròn là tiếp xúc ngoài.\n        "
-    },
-    {
-      "question": "Cho hai đường tròn (O; 6 cm) và (O'; 4 cm) tiếp xúc trong với nhau. Tính khoảng cách OO' giữa hai tâm.",
-      "answers": [
-        "2 cm",
-        "10 cm",
-        "12 cm",
-        "6 cm"
-      ],
-      "explain": "\n            - Khi hai đường tròn tiếp xúc trong, khoảng cách giữa hai tâm OO' = |R - r| = |6 - 4| = 2 cm.\n            - Do đó, khoảng cách giữa hai tâm là 2 cm.\n        "
-    },
-    {
-      "question": "\n            Tính độ dài cung 60° của một đường tròn bán kính R = 10 cm.\n        ",
-      "answers": [
-        "10π/3 cm",
-        "10π cm",
-        "20π/3 cm",
-        "5π/3 cm"
-      ],
-      "explain": "\n            - Độ dài cung l được tính bằng công thức l = (n/360) × 2πR.\n            - Thay n = 60° và R = 10 cm, ta có l = (60/360) × 2π × 10 = (1/6) × 20π = 10π/3 cm.\n            - Độ dài cung là 10π/3 cm.\n        "
-    },
-    {
-      "question": "\n            Một đường tròn có chu vi 31.4 cm. Tính bán kính R của đường tròn này.\n        ",
-      "answers": [
-        "5 cm",
-        "10 cm",
-        "7 cm",
-        "6 cm"
-      ],
-      "explain": "\n            - Công thức tính chu vi đường tròn: C = 2πR.\n            - Thay C = 31.4 cm, ta có 2πR = 31.4.\n            - Giải phương trình: R = 31.4 / (2π) ≈ 5 cm.\n            - Bán kính R của đường tròn là 5 cm.\n        "
-    },
-    {
-      "question": "\n            Cho một hình vành khuyên được tạo bởi hai đường tròn đồng tâm có bán kính lần lượt là 7 cm và 5 cm. Tính diện tích hình vành khuyên.\n        ",
-      "answers": [
-        "24π cm²",
-        "12π cm²",
-        "36π cm²",
-        "48π cm²"
-      ],
-      "explain": "\n            - Diện tích hình vành khuyên được tính bằng công thức: S = π(R² - r²).\n            - Thay R = 7 cm và r = 5 cm, ta có S = π(7² - 5²) = π(49 - 25) = 24π cm².\n            - Diện tích hình vành khuyên là 24π cm².\n        "
-    }
-  ],
-  "18-1": [
-    {
-      "question": "Quan sát đồ thị Parabol (P): y = ax² đi qua điểm được đánh dấu trên lưới tọa độ như hình vẽ bên. Hệ số a bằng:",
-      "answers": [
+        "−9",
+        "0",
         "1",
-        "2",
-        "4",
-        "−1"
+        "2"
       ],
-      "explain": "Từ hình vẽ: (P) đi qua điểm (2; 4) ⇒ 4 = a·2² ⇒ a = 1.",
-      "figure": {
-        "type": "parabola_line_grid",
-        "params": {
-          "a": 1,
-          "ptX": 2,
-          "tag": "Đọc tọa độ điểm thuộc Parabol (P)"
-        }
-      }
-    },
-    {
-      "question": "\n            Một vật rơi tự do và quãng đường chuyển động s được tính bằng công thức s = 4,9t². Nếu thời gian rơi t = 3 giây, tính quãng đường s mà vật đã rơi được.\n        ",
-      "answers": [
-        "44,1 m",
-        "19,6 m",
-        "73,5 m",
-        "29,4 m"
-      ],
-      "explain": "\n            - Công thức quãng đường: s = 4,9t².\n            - Thay t = 3 vào, ta có s = 4,9 × 3² = 4,9 × 9 = 44,1 m.\n            - Vậy quãng đường s mà vật đã rơi được là 44,1 m.\n        "
-    },
-    {
-      "question": "\n            Một vật rơi tự do và quãng đường chuyển động s được tính bằng công thức s = 4,9t². Tìm giá trị thời gian t khi quãng đường s = 29,4 m.\n        ",
-      "answers": [
-        "2,45 giây",
-        "2 giây",
-        "3 giây",
-        "4 giây"
-      ],
-      "explain": "\n            - Công thức quãng đường: s = 4,9t².\n            - Với s = 29,4, ta có 29,4 = 4,9t².\n            - Giải phương trình: t² = 29,4 / 4,9 = 6 ⟹ t ≈ 2,45 giây.\n            - Vậy thời gian t là 2,45 giây.\n        "
-    },
-    {
-      "question": "\n            Một chiếc xe đạp chuyển động đều trên đường dốc. Quãng đường y (mét) mà xe đã đi được sau thời gian t (giây) tuân theo công thức y = 3t². Hỏi quãng đường mà xe đã đi được sau 4 giây là bao nhiêu?\n        ",
-      "answers": [
-        "48 m",
-        "12 m",
-        "36 m",
-        "24 m"
-      ],
-      "explain": "\n            - Công thức quãng đường: y = 3t².\n            - Thay t = 4 vào, ta có y = 3 × 4² = 3 × 16 = 48 m.\n            - Vậy quãng đường mà xe đã đi được là 48 m.\n        "
-    }
-  ],
-  "18-2": [
-    {
-      "question": "\n            Cho hình lăng trụ đứng có đáy là hình vuông cạnh a (cm) và chiều cao 10 cm. Tính giá trị của V khi a = 3 cm.\n        ",
-      "answers": [
-        "V = 90 cm³",
-        "V = 45 cm³",
-        "V = 30 cm³",
-        "V = 60 cm³"
-      ],
-      "explain": "\n            - Công thức tính thể tích lăng trụ: V = diện tích đáy × chiều cao.  \n            - Diện tích đáy là hình vuông cạnh a, nên diện tích đáy = a².  \n            - Thay chiều cao = 10 cm, ta có V = a² × 10.  \n            - Với a = 3 cm, ta có V = 3² × 10 = 9 × 10 = 90 cm³.\n        "
-    },
-    {
-      "question": "\n            Cho hình lăng trụ đứng có đáy là hình vuông cạnh a (cm) và chiều cao 10 cm.  \n            Nếu cạnh đáy tăng gấp đôi, hỏi thể tích của hình lăng trụ thay đổi bao nhiêu lần so với ban đầu?\n        ",
-      "answers": [
-        "Tăng 4 lần",
-        "Tăng 2 lần",
-        "Tăng 8 lần",
-        "Không thay đổi"
-      ],
-      "explain": "\n            - Công thức tính thể tích lăng trụ: V = a² × 10.  \n            - Khi cạnh đáy a tăng gấp đôi, diện tích đáy sẽ tăng gấp 4 lần vì diện tích = a².  \n            - Do đó, thể tích cũng tăng gấp 4 lần.\n        "
-    }
-  ],
-  "19-1": [
-    {
-      "question": "\n            Trong các phương trình sau, phương trình nào là phương trình bậc hai ẩn x?  \n            a) x² + 5x - 6 = 0  \n            b) x + 4 = 0  \n            c) 3x² - 2x + 1 = 0  \n            d) x³ - x² + 2 = 0\n        ",
-      "answers": [
-        "a và c",
-        "b và c",
-        "a và d",
-        "c và d"
-      ],
-      "explain": "\n            - Phương trình bậc hai có dạng tổng quát ax² + bx + c = 0 (a ≠ 0).  \n            - Trong các phương trình đã cho:  \n              + a) x² + 5x - 6 = 0 là phương trình bậc hai (a = 1).  \n              + c) 3x² - 2x + 1 = 0 là phương trình bậc hai (a = 3).  \n              + b) x + 4 = 0 là phương trình bậc nhất.  \n              + d) x³ - x² + 2 = 0 là phương trình bậc ba.  \n            - Vậy đáp án đúng là a và c.\n        "
-    },
-    {
-      "question": "\n            Trong các phương trình sau, phương trình nào là phương trình bậc hai ẩn x?  \n            a) 2x² + 3x + 1 = 0  \n            b) x³ - x² + x - 1 = 0  \n            c) x² - 5 = 0  \n            d) x + 2 = 0\n        ",
-      "answers": [
-        "a và c",
-        "b và d",
-        "a và b",
-        "c và d"
-      ],
-      "explain": "\n            - Phương trình bậc hai có dạng tổng quát ax² + bx + c = 0 (a ≠ 0).  \n            - Trong các phương trình đã cho:  \n              + a) 2x² + 3x + 1 = 0 là phương trình bậc hai (a = 2).  \n              + c) x² - 5 = 0 là phương trình bậc hai (a = 1, b = 0).  \n              + b) x³ - x² + x - 1 = 0 là phương trình bậc ba.  \n              + d) x + 2 = 0 là phương trình bậc nhất.  \n            - Vậy đáp án đúng là a và c.\n        "
-    },
-    {
-      "question": "\n            Trong các phương trình sau, phương trình nào là phương trình bậc hai ẩn x?  \n            a) x² - 4x + 4 = 0  \n            b) 4x + 2 = 0  \n            c) x² + 1 = 0  \n            d) x³ + 2x - 5 = 0\n        ",
-      "answers": [
-        "a và c",
-        "b và d",
-        "a và b",
-        "c và d"
-      ],
-      "explain": "\n            - Phương trình bậc hai có dạng tổng quát ax² + bx + c = 0 (a ≠ 0).  \n            - Trong các phương trình đã cho:  \n              + a) x² - 4x + 4 = 0 là phương trình bậc hai (a = 1).  \n              + c) x² + 1 = 0 là phương trình bậc hai (a = 1, b = 0).  \n              + b) 4x + 2 = 0 là phương trình bậc nhất.  \n              + d) x³ + 2x - 5 = 0 là phương trình bậc ba.  \n            - Vậy đáp án đúng là a và c.\n        "
-    }
-  ],
-  "19-2": [
-    {
-      "question": "\n            Giải phương trình:  \n            2x² + 6x = 0\n        ",
-      "answers": [
-        "x = 0 hoặc x = -3",
-        "x = 0 hoặc x = 3",
-        "x = -3",
-        "x = 3"
-      ],
-      "explain": "\n            - Phương trình 2x² + 6x = 0.  \n            - Đặt nhân tử chung: 2x(x + 3) = 0.  \n            - Khi 2x = 0 thì x = 0.  \n            - Khi x + 3 = 0 thì x = -3.  \n            - Vậy nghiệm của phương trình là x = 0 hoặc x = -3.\n        "
-    },
-    {
-      "question": "\n            Giải phương trình:  \n            x² - 5x = 0\n        ",
-      "answers": [
-        "x = 0 hoặc x = 5",
-        "x = 0 hoặc x = -5",
-        "x = 5",
-        "x = -5"
-      ],
-      "explain": "\n            - Phương trình x² - 5x = 0.  \n            - Đặt nhân tử chung: x(x - 5) = 0.  \n            - Khi x = 0 hoặc x - 5 = 0 thì x = 5.  \n            - Vậy nghiệm của phương trình là x = 0 hoặc x = 5.\n        "
-    },
-    {
-      "question": "\n            Giải phương trình:  \n            3x² + 9x = 0\n        ",
-      "answers": [
-        "x = 0 hoặc x = -3",
-        "x = 0 hoặc x = 3",
-        "x = -3",
-        "x = 3"
-      ],
-      "explain": "\n            - Phương trình 3x² + 9x = 0.  \n            - Đặt nhân tử chung: 3x(x + 3) = 0.  \n            - Khi 3x = 0 thì x = 0.  \n            - Khi x + 3 = 0 thì x = -3.  \n            - Vậy nghiệm của phương trình là x = 0 hoặc x = -3.\n        "
-    }
-  ],
-  "19-3": [
-    {
-      "question": "Giải phương trình bằng công thức nghiệm: 2x² − 3x + 1 = 0",
-      "answers": [
-        "x = 1 hoặc x = 0.5",
-        "x = 2 hoặc x = 0.5",
-        "x = 1 hoặc x = 4",
-        "Vô nghiệm"
-      ],
-      "explain": "Ta có Δ = (−3)² − 4·2·1 = 1 > 0 ⇒ √Δ = 1. Phương trình có hai nghiệm: x₁ = (3 + 1)/4 = 1 và x₂ = (3 − 1)/4 = 0,5."
-    },
-    {
-      "question": "\n            Giải phương trình bằng công thức nghiệm:  \n            x² - 4x + 4 = 0\n        ",
-      "answers": [
-        "x = 2 (nghiệm kép)",
-        "x = 4 hoặc x = -1",
-        "x = 0 hoặc x = 2",
-        "Vô nghiệm"
-      ],
-      "explain": "Ta có Δ = (−4)² − 4·1·4 = 0. Phương trình có nghiệm kép: x₁ = x₂ = 4/2 = 2."
-    },
-    {
-      "question": "\n            Giải phương trình bằng công thức nghiệm:  \n            x² - 2x - 3 = 0\n        ",
-      "answers": [
-        "x = 3 hoặc x = -1",
-        "x = 3 hoặc x = 1",
-        "x = 1 hoặc x = -3",
-        "Vô nghiệm"
-      ],
-      "explain": "Ta có Δ = (−2)² − 4·1·(−3) = 16 > 0 ⇒ √Δ = 4. Hai nghiệm là x₁ = (2 + 4)/2 = 3 và x₂ = (2 − 4)/2 = −1."
+      "explain": "Ta có (x + 2)(x + 3)(x + 5)(x + 6) = 504 [(x + 2)(x + 6)][(x + 5)(x + 6)] = 504 (x² + 8x + 12)(x² + 8x + 15) = 504 (*) Đặt t = x² + 8x, phương trình (*) trở thành (t + 12)(t + 15) = 420 t² + 27t + 180 = 504 t² + 27t - 324 = 0 (t - 9)(t + 36) = 0 t = 9 hoặc t = -32 Ta xét hai trường hợp sau: Vì (x + 4)² ≥ 0 với mọi x ∈ ℝ nên phương trình (***) vô nghiệm. Vậy tích các nghiệm của phương trình đã cho là: 1.(-9) = -9. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 18: Hàm số y = ax² (a ≠ 0) Trắc nghiệm Toán 9 Bài 20: Định lí Viète và ứng dụng Trắc nghiệm Toán 9 Bài 21: Giải bài toán bằng cách lập phương trình Trắc nghiệm tổng hợp Toán 9 Chương 6 Trắc nghiệm Toán 9 Bài 22: Bảng tần số và biểu đồ tần số Trắc nghiệm Toán 9 Bài 23: Bảng tần số tương đối và biểu đồ tần số tương đối Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
     }
   ],
   "19-4": [
     {
-      "question": "\n            Giải phương trình bằng công thức nghiệm:  \n            3x² - 7x + 2 = 0\n        ",
+      "question": "Cho phương trình ax² + bx + c = 0(a ≠ 0) có Δ = b²-4ac. Khẳng định nào sau đây là đúng",
       "answers": [
-        "x = 2 hoặc x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">1</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>",
-        "x = 3 hoặc x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">1</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>",
-        "x = 1 hoặc x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">1</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>",
-        "Vô nghiệm"
+        "Phương trình có hai nghiệm phân biệt khi Δ>0; phương trình có nghiệm kép khi Δ = 0",
+        "Phương trình có hai nghiệm phân biệt khi Δ>0; phương trình vô nghiệm khi Δ = 0",
+        "Phương trình có nghiệm phân biệt khi Δ ≥ 0; phương trình vô nghiệm khi Δ = 0",
+        "Phương trình có hai nghiệm phân biệt khi Δ = 0; phương trình vô nghiệm khi Δ"
       ],
-      "explain": "Ta có Δ = (−7)² − 4·3·2 = 25 > 0 ⇒ √Δ = 5. Hai nghiệm là x₁ = (7 + 5)/6 = 2 và x₂ = (7 − 5)/6 = 1/3."
+      "explain": "Xét phương trình bậc hai một ẩn ax² + bx + c = 0(a ≠ 0)Tính biệt thức Δ = b²-4ac. Nếu Δ>0thì phương trình có hai nghiệm phân biệt: x₁ = (-b + √Δ)/(2a);x₂ = (-b-√Δ)/(2a). Nếu Δ = 0thì phương trình có nghiệm kép x₁ = x₂ = -b/2a. Nếu Δ thì phương trình vô nghiệm."
     },
     {
-      "question": "\n            Giải phương trình bằng công thức nghiệm:  \n            x² - 6x + 9 = 0\n        ",
+      "question": "Nếu hai số x;ycó x + y = S và xy = P (điều kiện S²-4P ≥ 0) thì x;y là hai nghiệm của phương trình",
       "answers": [
-        "x = 3 (nghiệm kép)",
-        "x = -3 hoặc x = 3",
-        "x = 0 hoặc x = 3",
-        "Vô nghiệm"
+        "x²-Sx + P = 0",
+        "x² + Sx + P = 0",
+        "x² + Sx-P = 0",
+        "x²-Sx-P = 0"
       ],
-      "explain": "Ta có Δ = (−6)² − 4·1·9 = 0. Phương trình có nghiệm kép x₁ = x₂ = 6/2 = 3."
+      "explain": "Nếu hai số có tổng bằng S và tích bằng P thì hai số đó là hai nghiệm của phương trình bậc hai x²-Sx + P = 0. Điều kiện để có hai số đó là S²-4P ≥ 0."
     },
     {
-      "question": "\n            Giải phương trình bằng công thức nghiệm:  \n            2x² + 4x + 2 = 0\n        ",
+      "question": "Một hình chữ nhật có chiều dài gấp 3 lần chiều rộng. Nếu cả chiều dài và chiều rộng cùng tăng thêm 5 cm thì được một hình chữ nhật mới có diện tích bằng 153cm². Nếu gọi chiều rộng của hình chữ nhật là x(cm) với x>0 và chiều dài của hình chữ nhật là 3x cm. Khi đó, chiều rộng và chiều dài hình chữ nhật sau khi tăng thêm lần lượt là x + 5 (cm) và 3x + 5 (cm). Phương trình của bài toán để tính chu vi hình chữ nhật ban đầu là",
       "answers": [
-        "x = -1 (nghiệm kép)",
-        "x = -1 hoặc x = 1",
-        "x = 0 hoặc x = -2",
-        "Vô nghiệm"
+        "(x + 5)(3x + 5) = 153",
+        "(x-5)(3x + 5) = 153",
+        "(x + 5)(3x-5) = 153",
+        "(x + 5)(3-x).5 = 153"
       ],
-      "explain": "Ta có Δ = 4² − 4·2·2 = 0. Phương trình có nghiệm kép x₁ = x₂ = −4/4 = −1."
+      "explain": "Gọi chiều rộng của hình chữ nhật là x (cm) với x>0 và chiều dài của hình chữ nhật là là 3x cm. Chiều rộng và chiều dài hình chữ nhật sau khi tăng thêm lần lượt là x + 5 (cm) và 3x + 5 (cm). Vì hình chữ nhật mới có diện tích bằng 153cm² nên ta có phương trình (x + 5)(3x + 5) = 153. II. Thông hiểu"
     },
     {
-      "question": "\n            Giải phương trình bằng công thức nghiệm:  \n            x² - 5x + 6 = 0\n        ",
+      "question": "Cho hàm số bậc hai y = 4x².Giá trị của y khi x = -2 là",
       "answers": [
-        "x = 3 hoặc x = 2",
-        "x = -3 hoặc x = 2",
-        "x = 0 hoặc x = 2",
-        "Vô nghiệm"
+        "y = -16",
+        "y = 4",
+        "y = 16",
+        "y = -4"
       ],
-      "explain": "Ta có Δ = (−5)² − 4·1·6 = 1 > 0 ⇒ √Δ = 1. Hai nghiệm là x₁ = (5 + 1)/2 = 3 và x₂ = (5 − 1)/2 = 2."
+      "explain": "Thay x = -2 vào hàm số bậc hai y = 4x² ta được y = 4.(-2)² = 16. Vậy giá trị của y khi x = -2 là y = -16."
     }
   ],
   "19-5": [
     {
-      "question": "\n            Giải phương trình bằng công thức nghiệm:  \n            x² - 3x - 4 = 0\n        ",
+      "question": "Cho đồ thị của một hàm số bậc hai sau: Hệ số a của đồ thị hàm số bậc hai này là",
       "answers": [
-        "x = 4 hoặc x = -1",
-        "x = 1 hoặc x = -4",
-        "x = 2 hoặc x = -2",
-        "Vô nghiệm"
+        "a > 0",
+        "a = -1",
+        "a = 1",
+        "a"
       ],
-      "explain": "Ta có Δ = (−3)² − 4·1·(−4) = 25 > 0 ⇒ √Δ = 5. Hai nghiệm là x₁ = (3 + 5)/2 = 4 và x₂ = (3 − 5)/2 = −1."
+      "explain": "Từ đồ thị ta thấy: Đây là đồ thị hàm số y = ax²(a ≠ 0) Vì hàm số đi có đồ thị nằm phía trên trục hoành nên a>0.",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Đồ thị hàm số bậc hai với hệ số a",
+        "params": {
+          "tag": "Đồ thị hàm số bậc hai với hệ số a",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><g transform=\"translate(180, 240)\"><line x1=\"-150\" y1=\"0\" x2=\"150\" y2=\"0\" stroke=\"#1e293b\" stroke-width=\"1.5\" marker-end=\"url(#arrow)\"/><line x1=\"0\" y1=\"20\" x2=\"0\" y2=\"-220\" stroke=\"#1e293b\" stroke-width=\"1.5\" marker-end=\"url(#arrow)\"/><defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#1e293b\"/></marker></defs><path d=\"M -70 -196 Q 0 0 70 -196\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"-70\" y1=\"0\" x2=\"-70\" y2=\"-196\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"70\" y1=\"0\" x2=\"70\" y2=\"-196\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><line x1=\"-70\" y1=\"-196\" x2=\"70\" y2=\"-196\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-dasharray=\"4,4\"/><circle cx=\"-70\" cy=\"-196\" r=\"3.5\" fill=\"#2563eb\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"70\" cy=\"-196\" r=\"3.5\" fill=\"#2563eb\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"0\" cy=\"-196\" r=\"3.5\" fill=\"#2563eb\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"0\" cy=\"-98\" r=\"3.5\" fill=\"#2563eb\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"-70\" cy=\"0\" r=\"3.5\" fill=\"#2563eb\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"70\" cy=\"0\" r=\"3.5\" fill=\"#2563eb\" stroke=\"#1e293b\" stroke-width=\"1\"/><circle cx=\"0\" cy=\"0\" r=\"3.5\" fill=\"#2563eb\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"10\" y=\"18\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"14\">O</text><text x=\"65\" y=\"20\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"14\">1</text><text x=\"-78\" y=\"20\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"14\">-1</text><text x=\"-15\" y=\"-94\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"14\">1</text><text x=\"-15\" y=\"-191\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"14\">2</text></g></svg>"
+        }
+      }
     },
     {
-      "question": "\n            Giải phương trình bằng công thức nghiệm:  \n            2x² - 8x = 0\n        ",
+      "question": "Cho phương trình 2x² + 2√11x + 3 = 0. Khẳng định nào sau đây là đúng",
       "answers": [
-        "x = 0 hoặc x = 4",
-        "x = 0 hoặc x = -4",
-        "x = -2 hoặc x = 2",
-        "Vô nghiệm"
+        "Phương trình có hai nghiệm phân biệt",
+        "Phương trình vô nghiệm",
+        "Phương trình có nghiệm kép",
+        "Phương trình có vô số nghiệm"
       ],
-      "explain": "Ta có Δ = (−8)² − 4·2·0 = 64 ⇒ √Δ = 8. Hai nghiệm là x₁ = (8 + 8)/4 = 4 và x₂ = (8 − 8)/4 = 0."
+      "explain": "Ta có: Δ^' = (√11)²-2.3 = 5>0. Vậy phương trình có hai nghiệm phân biệt."
     },
     {
-      "question": "\n            Giải phương trình bằng công thức nghiệm:  \n            x² - 7x + 12 = 0\n        ",
+      "question": "Tìm nghiệm của phương trình 2x²-2√5x + 1 = 0.",
       "answers": [
-        "x = 4 hoặc x = 3",
-        "x = -3 hoặc x = 4",
-        "x = 1 hoặc x = 12",
-        "Vô nghiệm"
+        "x₁ = (√5 + √3)/(2);x₂ = (√5-√3)/(2)",
+        "x₁ = (2√5 + √3)/(2);x₂ = (2√5-√3)/(2)",
+        "x₁ = x₂ = (√5)/(2)",
+        "x₁ = √5 + √3;x₂ = √5-√3"
       ],
-      "explain": "Ta có Δ = (−7)² − 4·1·12 = 1 ⇒ √Δ = 1. Hai nghiệm là x₁ = (7 + 1)/2 = 4 và x₂ = (7 − 1)/2 = 3."
+      "explain": "Ta có Δ^' = (√5)²-2.1 = 3>0. Phương trình có hai nghiệm phân biệt x₁ = (2√5 + √3)/(2);x₂ = (2√5-√3)/(2). III. Vận dụng"
     },
     {
-      "question": "\n            Giải phương trình bằng công thức nghiệm:  \n            x² + 5x + 6 = 0\n        ",
+      "question": "Cho phương trình x²-4mx + 4m²-2 = 0(1) có hai nghiệm phân biệt là x₁;x₂. Giá trị của biểu thức P = x_1^2 + 4mx₂-12m²-6 là",
       "answers": [
-        "x = -2 hoặc x = -3",
-        "x = 2 hoặc x = -3",
-        "x = -3 hoặc x = 1",
-        "Vô nghiệm"
+        "-4",
+        "3",
+        "-6",
+        "5"
       ],
-      "explain": "Ta có Δ = 5² − 4·1·6 = 1 ⇒ √Δ = 1. Hai nghiệm là x₁ = (−5 + 1)/2 = −2 và x₂ = (−5 − 1)/2 = −3."
-    },
-    {
-      "question": "\n            Giải phương trình bằng công thức nghiệm:  \n            x² + 3x - 10 = 0\n        ",
-      "answers": [
-        "x = 2 hoặc x = −5",
-        "x = −2 hoặc x = 5",
-        "x = 1 hoặc x = −10",
-        "Vô nghiệm"
-      ],
-      "explain": "Ta có Δ = 3² − 4·1·(−10) = 49 > 0 ⇒ √Δ = 7. Hai nghiệm là x₁ = (−3 + 7)/2 = 2 và x₂ = (−3 − 7)/2 = −5."
+      "explain": "Ta có Δ^' = (2m)²-(4m²-2) = 2>0 với mọi m Do đó, phương trình (1) luôn có hai nghiệm phân biệt x₁;x₂ với mọi m. Khi đó, theo định lý Viète: x₁ + x₂ = 4m P = x_1^2 + 4mx₂-12m²-6 = (x_1^2-4mx₁ + 4m²-2) + 4m(x₁ + x₂)-16m²-4 = 0 + 4m·4m-16m²-4 = -4. Vậy P = -4."
     }
   ],
   "20-1": [
     {
-      "question": "\n            Không giải phương trình, hãy tính biệt thức ∆ để kiểm tra điều kiện có nghiệm, rồi tính tổng và tích các nghiệm của phương trình sau:  \n            2x² - 7x + 3 = 0\n        ",
+      "question": "Cho phương trình ax² + bx + c = 0(a ≠ 0) Nếu a + b + c = 0 thì nghiệm của phương trình là",
       "answers": [
-        "Tổng = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">7</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>, Tích = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">3</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>",
-        "Tổng = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">7</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>, Tích = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">2</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>",
-        "Tổng = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">7</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>, Tích = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">2</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>",
-        "Tổng = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">7</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>, Tích = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">1</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>"
+        "x₁ = 1;x₂ = c/a",
+        "x₁ = 1;x₂ = (-c)/(a)",
+        "x₁ = -1;x₂ = c/a",
+        "x₁ = -1;x₂ = (-c)/(a)"
       ],
-      "explain": "Ta có Δ = (−7)² − 4·2·3 = 25 > 0 nên phương trình có hai nghiệm phân biệt. Theo định lí Viète: x₁ + x₂ = 7/2 và x₁x₂ = 3/2."
+      "explain": "Xét phương trình ax² + bx + c = 0(a ≠ 0). Nếu a + b + c = 0 thì phương trình có một nghiệm là x₁ = 1, còn nghiệm kia là x₂ = c/a."
     },
     {
-      "question": "Không giải phương trình, hãy tính biệt thức Δ để kiểm tra điều kiện có nghiệm, rồi tính tổng và tích các nghiệm của phương trình sau: 3x² − 5x + 2 = 0",
+      "question": "Cho phương trình ax² + bx + c = 0(a ≠ 0) Nếu a-b + c = 0 thì nghiệm của phương trình là",
       "answers": [
-        "Tổng = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">5</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>, Tích = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">2</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>",
-        "Tổng = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">5</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>, Tích = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">6</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>",
-        "Tổng = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">5</mi><mi style=\"font-weight: 600;\">3</mi></mfrac></math>, Tích = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">3</mi><mi style=\"font-weight: 600;\">6</mi></mfrac></math>",
-        "Tổng = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">5</mi><mi style=\"font-weight: 600;\">6</mi></mfrac></math>, Tích = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">3</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>"
+        "x₁ = -1;x₂ = (-c)/(a)",
+        "x₁ = 1;x₂ = (-c)/(a)",
+        "x₁ = -1;x₂ = c/a",
+        "x₁ = 1;x₂ = c/a"
       ],
-      "explain": "Ta có Δ = (−5)² − 4·3·2 = 1 > 0 nên phương trình có hai nghiệm phân biệt. Theo định lí Viète: x₁ + x₂ = 5/3 và x₁x₂ = 2/3."
+      "explain": "Xét phương trình ax² + bx + c = 0(a ≠ 0). Nếu a-b + c = 0 thì phương trình có một nghiệm là x₁ = -1, còn nghiệm kia là x₂ = -c/a."
     },
     {
-      "question": "\n            Không giải phương trình, hãy tính biệt thức ∆ để kiểm tra điều kiện có nghiệm, rồi tính tổng và tích các nghiệm của phương trình sau:  \n            x² + 4x - 5 = 0\n        ",
+      "question": "Hai số x₁;x₂có tổng là S và tích là P (điều kiện S²-4P ≥ 0). Khi đó x₁;x₂ là nghiệm của phương trình nào sau đây?",
       "answers": [
-        "Tổng = −4, Tích = −5",
-        "Tổng = −4, Tích = 5",
-        "Tổng = 4, Tích = −5",
-        "Tổng = 4, Tích = 5"
+        "x²-Sx + P = 0",
+        "x² + Sx + P = 0",
+        "x² + Sx-P = 0",
+        "x²-Sx-P = 0"
       ],
-      "explain": "Ta có Δ = 4² − 4·1·(−5) = 36 > 0 nên phương trình có hai nghiệm phân biệt. Theo định lí Viète: x₁ + x₂ = −4 và x₁x₂ = −5."
+      "explain": "Nếu hai số có tổng bằng S và tích bằng P thì hai số đó là hai nghiệm của phương trình bậc hai x²-Sx + P = 0. Điều kiện để có hai số đó là S²-4P ≥ 0"
+    },
+    {
+      "question": "Gọi x₁;x₂ là hai nghiệm của phương trình x²-3x + 2 = 0 khi đó ta có",
+      "answers": [
+        "x₁ + x₂ = 3;x₁x₂ = 2",
+        "x₁ + x₂ = -3;x₁x₂ = 2",
+        "x₁ + x₂ = 3;x₁x₂ = -2",
+        "x₁ + x₂ = -3;x₁x₂ = -2"
+      ],
+      "explain": "Theo định lí Viète, ta có: x₁ + x₂ = 3;x₁x₂ = 2. II. Thông hiểu"
     }
   ],
   "20-2": [
     {
-      "question": "\n            Cho phương trình 2x² - 7x + 5 = 0 và x1 = 1 là một nghiệm của phương trình. \n            Dùng định lý Viète để tìm nghiệm còn lại x2 của phương trình.\n        ",
+      "question": "Nghiệm của phương trình x²-3x + 2 = 0 là",
       "answers": [
-        "x₂ = 2,5",
-        "x₂ = −2,5",
-        "x₂ = 5",
-        "x₂ = −5"
+        "x₁ = 1;x₂ = 2",
+        "x₁ = -1;x₂ = 2",
+        "x₁ = 1;x₂ = -2",
+        "x₁ = -1;x₂ = -2"
       ],
-      "explain": "Theo định lí Viète cho phương trình 2x² − 7x + 5 = 0: x₁ + x₂ = 7/2 = 3,5. Với x₁ = 1 ⇒ x₂ = 3,5 − 1 = 2,5."
+      "explain": "Phương trình x²-3x + 2 = 0 có a = 1;b = -3;c = 2. Ta có a + b + c = 1 + (-3) + 2 = 0 nên phương trình đã cho có hai nghiệm: x₁ = 1;x₂ = 2."
     },
     {
-      "question": "Cho phương trình 3x² − 12x − 15 = 0 và x₁ = −1 là một nghiệm của phương trình. Dùng định lí Viète để tìm nghiệm còn lại x₂:",
+      "question": "Phương trình √2x² + x-√2 + 1 = 0 có nghiệm là bao nhiêu?",
       "answers": [
-        "x₂ = 5",
-        "x₂ = −5",
-        "x₂ = 4",
-        "x₂ = −4"
+        "x₁ = -1;x₂ = (√2-1)/(√2)",
+        "x₁ = 1;x₂ = (-√2-1)/(√2)",
+        "x₁ = -1;x₂ = (-√2 + 1)/(√2)",
+        "x₁ = 1;x₂ = (√2 + 1)/(√2)"
       ],
-      "explain": "Theo định lí Viète: x₁ + x₂ = −(−12)/3 = 4. Vì x₁ = −1 nên x₂ = 4 − (−1) = 5 (kiểm tra tích: (−1)·5 = −5 = −15/3, đúng)."
+      "explain": "Phương trình √2x² + x-√2 + 1 = 0 có a = √2;b = 1;c = -√2 + 1. Ta có a-b + c = √2-1 + (-√2 + 1) = 0 nên phương trình có hai nghiệm: x₁ = -1;x₂ = (√2-1)/(√2)."
     },
     {
-      "question": "\n            Cho phương trình x² - 5x + 6 = 0 và x1 = 2 là một nghiệm của phương trình. \n            Dùng định lý Viète để tìm nghiệm còn lại x2 của phương trình.\n        ",
+      "question": "Hai số có S = x₁ + x₂ = -6;P = x₁x₂ = -8 là nghiệm của phương trình nào?",
       "answers": [
-        "x2 = 3",
-        "x2 = -3",
-        "x2 = 1",
-        "x2 = -1"
+        "x² + 6x-8 = 0",
+        "x²-6x-8 = 0",
+        "x² + 6x + 8 = 0",
+        "-x² + 6x-8 = 0"
       ],
-      "explain": "\n            Áp dụng định lý Viète cho phương trình x² - 5x + 6 = 0, ta có:\n            - Tổng của các nghiệm: x1 + x2 = 5\n            - Tích của các nghiệm: x1 * x2 = 6\n            Biết x1 = 2, ta có:\n            - Tổng: 2 + x2 = 5, suy ra x2 = 5 - 2 = 3.\n        "
+      "explain": "Xét điều kiện để có hai số đó là (-6)²-4·(-8) = 78>0 (thỏa mãn). Vậy hai số có S = x₁ + x₂ = -6;P = x₁x₂ = -8 là nghiệm của phương trình x² + 6x-8 = 0."
+    },
+    {
+      "question": "Phương trình nào đưới đây có hai nghiệm 3 + √2 và 3-√2",
+      "answers": [
+        "x²-6x + 7 = 0",
+        "x² + 6x + 7 = 0",
+        "x²-7x + 6 = 0",
+        "x² + 7x + 6 = 0"
+      ],
+      "explain": "Tổng của hai nghiệm là 3 + √2 + 3-√2 = 6 và tích của hai nghiệm là (3 + √2)(3-√2) = 9-2 = 7. Do đó 3 + √2 và 3-√2là nghiệm của phương trình x²-6x + 7 = 0. III. Vận dụng"
     }
   ],
   "20-3": [
     {
-      "question": "\n            Tìm hai số biết tổng của chúng bằng 9, tích của chúng bằng 20.\n            Lời giải: Hai số cần tìm là hai nghiệm của phương trình x² - 9x + 20 = 0.\n        ",
+      "question": "để phương trình x² + 2x + m = 0 có hai nghiệm x₁;x₂ thỏa mãn 3x + 12x₂ = 1 thì giá trị m là bao nhiêu?",
       "answers": [
-        "x = 4 và x = 5",
-        "x = 2 và x = 7",
-        "x = -4 và x = -5",
-        "x = 1 và x = 8"
+        "m = 3/5",
+        "m = -35",
+        "m = 35",
+        "m = -3/5"
       ],
-      "explain": "\n            Đặt hai số cần tìm là x1 và x2.\n            Áp dụng định lý Viète: x1 + x2 = 9 và x1 * x2 = 20.\n            Phương trình tương ứng là x² - 9x + 20 = 0, từ đó ta tìm được hai nghiệm là x = 4 và x = 5.\n        "
+      "explain": "Phương trình x² + 2x + m = 0có a = 1 ≠ 0và Δ = 4-4.1.m = 4-4m. Để phương tình có hai nghiệm phân biệt thì Δ>0hay 4-4m>0hay m ịnh lí Viète,ta có Theo đề bài ta có 3x + 12x₂ = 1(3) Từ (1) và (3) ta có hệ phương trình Thay x₁ = 5và x₂ = -7 vào phương trình (2)ta được m = 5.(-7) = -35 Vậy m = -35 thì phương trình x² + 2x + m = 0 có hai nghiệm x₁;x₂ thỏa mãn 3x + 12x₂ = 1."
     },
     {
-      "question": "\n            Tìm hai số biết tổng của chúng bằng –5, tích của chúng bằng 6.\n            Lời giải: Hai số cần tìm là hai nghiệm của phương trình x² + 5x + 6 = 0.\n        ",
+      "question": "Nếu phương trình $ax^2 + bx + c = 0$ ($a ≠ 0$) có hai nghiệm $x_1; x_2$ thì",
       "answers": [
-        "x = -2 và x = -3",
-        "x = -1 và x = -6",
-        "x = 2 và x = 3",
-        "x = 1 và x = 5"
+        "A. $\\begin{cases} x_1 + x_2 = \\dfrac{b}{a} \\\\ x_1 x_2 = \\dfrac{c}{a} \\end{cases}$",
+        "B. $\\begin{cases} x_1 + x_2 = -\\dfrac{b}{a} \\\\ x_1 x_2 = \\dfrac{c}{a} \\end{cases}$",
+        "C. $\\begin{cases} x_1 + x_2 = \\dfrac{b}{a} \\\\ x_1 x_2 = \\dfrac{a}{c} \\end{cases}$",
+        "D. $\\begin{cases} x_1 + x_2 = \\dfrac{b}{a} \\\\ x_1 x_2 = -\\dfrac{c}{a} \\end{cases}$"
       ],
-      "explain": "\n            Đặt hai số cần tìm là x1 và x2.\n            Áp dụng định lý Viète: x1 + x2 = -5 và x1 * x2 = 6.\n            Phương trình tương ứng là x² + 5x + 6 = 0, từ đó ta tìm được hai nghiệm là x = -2 và x = -3.\n        "
+      "explain": "Định lí Viète: Nếu x₁;x₂ là hai nghiệm của phương trình ax² + bx + c = 0(a ≠ 0) thì",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Định lý Vi-ét cho phương trình bậc hai",
+        "params": {
+          "tag": "Định lý Vi-ét cho phương trình bậc hai",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 140\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#000000\"><text x=\"20\" y=\"45\" font-weight=\"bold\">A.</text><path d=\"M45,15 Q35,15 35,25 L35,55 Q35,65 25,70 Q35,75 35,85 L35,115 Q35,125 45,125\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.5\"/><text x=\"55\" y=\"45\">x₁ + x₂ =</text><line x1=\"130\" y1=\"35\" x2=\"150\" y2=\"35\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"135\" y=\"30\">b</text><text x=\"137\" y=\"52\">a</text><text x=\"55\" y=\"105\">x₁x₂ =</text><line x1=\"120\" y1=\"95\" x2=\"140\" y2=\"95\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"127\" y=\"90\">c</text><text x=\"128\" y=\"112\">a</text><text x=\"155\" y=\"105\">.</text><text x=\"180\" y=\"45\" font-weight=\"bold\">B.</text><path d=\"M205,15 Q195,15 195,25 L195,55 Q195,65 185,70 Q195,75 195,85 L195,115 Q195,125 205,125\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.5\"/><text x=\"215\" y=\"45\">x₁ + x₂ =</text><text x=\"280\" y=\"45\">-</text><line x1=\"295\" y1=\"35\" x2=\"320\" y2=\"35\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"303\" y=\"30\">b</text><text x=\"305\" y=\"52\">a</text><text x=\"215\" y=\"105\">x₁x₂ =</text><line x1=\"280\" y1=\"95\" x2=\"300\" y2=\"95\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"287\" y=\"90\">c</text><text x=\"288\" y=\"112\">a</text><text x=\"315\" y=\"105\">.</text><text x=\"345\" y=\"45\" font-weight=\"bold\">C.</text><path d=\"M370,15 Q360,15 360,25 L360,55 Q360,65 350,70 Q360,75 360,85 L360,115 Q360,125 370,125\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.5\"/><text x=\"380\" y=\"45\">x₁ + x₂ =</text><line x1=\"455\" y1=\"35\" x2=\"475\" y2=\"35\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"460\" y=\"30\">b</text><text x=\"462\" y=\"52\">a</text><text x=\"380\" y=\"105\">x₁x₂ =</text><line x1=\"445\" y1=\"95\" x2=\"465\" y2=\"95\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"452\" y=\"90\">a</text><text x=\"452\" y=\"112\">c</text><text x=\"480\" y=\"105\">.</text><text x=\"505\" y=\"45\" font-weight=\"bold\">D.</text><path d=\"M530,15 Q520,15 520,25 L520,55 Q520,65 510,70 Q520,75 520,85 L520,115 Q520,125 530,125\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.5\"/><text x=\"540\" y=\"45\">x₁ + x₂ =</text><line x1=\"615\" y1=\"35\" x2=\"635\" y2=\"35\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"620\" y=\"30\">b</text><text x=\"622\" y=\"52\">a</text><text x=\"540\" y=\"105\">x₁x₂ =</text><text x=\"595\" y=\"105\">-</text><line x1=\"610\" y1=\"95\" x2=\"630\" y2=\"95\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"616\" y=\"90\">c</text><text x=\"618\" y=\"112\">a</text><text x=\"640\" y=\"105\">.</text></g></svg>"
+        }
+      }
     },
     {
-      "question": "\n            Tìm hai số biết tổng của chúng bằng 13, tích của chúng bằng 36.\n            Lời giải: Hai số cần tìm là hai nghiệm của phương trình x² - 13x + 36 = 0.\n        ",
+      "question": "Để phương trình x² + 2x + m = 0 có hai nghiệm x₁; x₂ thỏa mãn 3x₁ + 2x₂ = 1 thì giá trị m là bao nhiêu?",
       "answers": [
-        "x = 4 và x = 9",
-        "x = 3 và x = 12",
-        "x = -4 và x = -9",
-        "x = 6 và x = 6"
+        "-35",
+        "-34",
+        "-36",
+        "-33"
       ],
-      "explain": "\n            Đặt hai số cần tìm là x1 và x2.\n            Áp dụng định lý Viète: x1 + x2 = 13 và x1 * x2 = 36.\n            Phương trình tương ứng là x² - 13x + 36 = 0, từ đó ta tìm được hai nghiệm là x = 4 và x = 9.\n        "
+      "explain": "Phương trình x² + 2x + m = 0 có a = 1 ≠ 0 và ∆ = 4 - 4.1.m = 4 - 4m. Để phương tình có hai nghiệm phân biệt thì ∆>0 hay 4 - 4m > 0 hay m < 1. Theo định lí Viète,ta có {{ x₁ + x₂ = -2(1) | x₁x₂ = m(2) } Theo đề bài ta có 3x₁ + 2x₂ = 1 (3) Từ (1) và (3) ta có hệ phương trình {{ x₁ + x₂ = 2 | 3x₁ + 2x₂ = 1 } suy ra {{ x₁ = 5 | x₂ = -7 } Thay x₁ = 5 và x₂ = -7 vào phương trình (2) ta được m = 5.(-7) = -35 Vậy m = -35 thì phương trình x² + 2x + m = 0 có hai nghiệm x₁; x₂ thỏa mãn 3x₁ + 2x₂ = 1. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 19: Phương trình bậc hai một ẩn Trắc nghiệm Toán 9 Bài 21: Giải bài toán bằng cách lập phương trình Trắc nghiệm tổng hợp Toán 9 Chương 6 Trắc nghiệm Toán 9 Bài 22: Bảng tần số và biểu đồ tần số Trắc nghiệm Toán 9 Bài 23: Bảng tần số tương đối và biểu đồ tần số tương đối Trắc nghiệm Toán 9 Bài 24: Bảng tần số, tần số tương đối ghép nhóm và biểu đồ Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
+    },
+    {
+      "question": "Nếu phương trình ax² + bx + c = 0 (a ≠ 0) có hai nghiệm x₁; x₂ thì",
+      "answers": [
+        "A. { x₁ + x₂ = b/a ; x₁x₂ = c/a }",
+        "B. { x₁ + x₂ = -b/a ; x₁x₂ = c/a }",
+        "C. { x₁ + x₂ = b/a ; x₁x₂ = a/c }",
+        "D. { x₁ + x₂ = b/a ; x₁x₂ = -c/a }"
+      ],
+      "explain": "Định lí Viète: Nếu x₁;x₂ là hai nghiệm của phương trình ax² + bx + c = 0(a ≠ 0) thì",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Định lý Vi-ét cho phương trình bậc hai",
+        "params": {
+          "tag": "Định lý Vi-ét cho phương trình bậc hai",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 160\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><text x=\"20\" y=\"60\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#0f172a\">A.</text><path d=\"M 45 20 Q 55 20 55 45 L 55 70 Q 55 95 45 95\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M 45 95 Q 55 95 55 120 L 55 145 Q 55 170 45 170\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"65\" y=\"50\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">x₁ + x₂ = b</text><line x1=\"130\" y1=\"38\" x2=\"160\" y2=\"38\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"140\" y=\"58\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">a</text><text x=\"170\" y=\"50\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">.</text><text x=\"65\" y=\"115\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">x₁x₂ = c</text><line x1=\"120\" y1=\"103\" x2=\"150\" y2=\"103\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"130\" y=\"123\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">a</text><text x=\"160\" y=\"115\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">.</text><text x=\"210\" y=\"60\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#0f172a\">B.</text><path d=\"M 235 20 Q 245 20 245 45 L 245 70 Q 245 95 235 95\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M 235 95 Q 245 95 245 120 L 245 145 Q 245 170 235 170\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"255\" y=\"50\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">x₁ + x₂ = - b</text><line x1=\"335\" y1=\"38\" x2=\"365\" y2=\"38\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"345\" y=\"58\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">a</text><text x=\"375\" y=\"50\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">.</text><text x=\"255\" y=\"115\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">x₁x₂ = c</text><line x1=\"310\" y1=\"103\" x2=\"340\" y2=\"103\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"320\" y=\"123\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">a</text><text x=\"350\" y=\"115\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">.</text><text x=\"405\" y=\"60\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#0f172a\">C.</text><path d=\"M 430 20 Q 440 20 440 45 L 440 70 Q 440 95 430 95\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M 430 95 Q 440 95 440 120 L 440 145 Q 440 170 430 170\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"450\" y=\"50\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">x₁ + x₂ = b</text><line x1=\"515\" y1=\"38\" x2=\"545\" y2=\"38\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"525\" y=\"58\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">a</text><text x=\"555\" y=\"50\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">.</text><text x=\"450\" y=\"115\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">x₁x₂ = a</text><line x1=\"505\" y1=\"103\" x2=\"535\" y2=\"103\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"515\" y=\"123\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">c</text><text x=\"545\" y=\"115\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">.</text><text x=\"595\" y=\"60\" font-family=\"Arial, sans-serif\" font-size=\"20\" fill=\"#0f172a\">D.</text><path d=\"M 620 20 Q 630 20 630 45 L 630 70 Q 630 95 620 95\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M 620 95 Q 630 95 630 120 L 630 145 Q 630 170 620 170\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><text x=\"640\" y=\"50\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">x₁ + x₂ = b</text><line x1=\"705\" y1=\"38\" x2=\"735\" y2=\"38\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"715\" y=\"58\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">a</text><text x=\"745\" y=\"50\" font-family=\"Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">.</text></svg>"
+        }
+      }
     }
   ],
   "20-4": [
     {
-      "question": "\n            Tìm hai số biết tổng của chúng bằng –8, tích của chúng bằng 15.\n            Lời giải: Hai số cần tìm là hai nghiệm của phương trình x² + 8x + 15 = 0.\n        ",
+      "question": "Gọi x₁; x₂ là nghiệm của phương trình x² - 5x + 2 = 0. Tính giá trị của biểu thức A = x_1^2 + x_2^2",
       "answers": [
-        "x = -3 và x = -5",
-        "x = -1 và x = -15",
-        "x = 3 và x = -5",
-        "x = 1 và x = -15"
+        "29",
+        "30",
+        "28",
+        "31"
       ],
-      "explain": "\n            Đặt hai số cần tìm là x1 và x2.\n            Áp dụng định lý Viète: x1 + x2 = -8 và x1 * x2 = 15.\n            Phương trình tương ứng là x² + 8x + 15 = 0, từ đó ta tìm được hai nghiệm là x = -3 và x = -5.\n        "
+      "explain": "Phương trình x² - 5x + 2 = 0 có biệt thức ∆ = (-5)²-4.2 = 17>0 nên phương trình luôn có hai nghiệm phân biệt. Áp dụng hệ thức Viète, ta có: {{ x₁ + x₂ = 5 | x₁x₂ = -2 }. Ta có: A = x_1^2 + x_2^2= x_1^2 + x_2^2 + 2x₁x₂-2x₁x₂ = (x₁ + x₂)² - 2x₁x₂ = 5² - 2(-2) = 29. Vậy A = 29."
     },
     {
-      "question": "\n            Tìm hai số biết tổng của chúng bằng 7, tích của chúng bằng 12.\n            Lời giải: Hai số cần tìm là hai nghiệm của phương trình x² - 7x + 12 = 0.\n        ",
+      "question": "Cho parabol (P): y = (m - 1)x² và đường thẳng (d): y = 3 - 2x. Tìm m để đường thẳng d cắt (P) tại điểm có tung độ y = 5.",
       "answers": [
-        "x = 3 và x = 4",
-        "x = -3 và x = -4",
-        "x = 1 và x = 12",
-        "x = -1 và x = -12"
+        "6",
+        "7",
+        "5",
+        "8"
       ],
-      "explain": "\n            Đặt hai số cần tìm là x1 và x2.\n            Áp dụng định lý Viète: x1 + x2 = 7 và x1 * x2 = 12.\n            Phương trình tương ứng là x² - 7x + 12 = 0, từ đó ta tìm được hai nghiệm là x = 3 và x = 4.\n        "
+      "explain": "Thay y = 5 vào phương trình đường thẳng (d), ta được: 5 = 3 - 2x suy ra x = 1. Do đó, tọa độ giao điểm của đường thẳng (d) và (P) là (-1; 5). Thay x = -1, y = 5 vào (P), ta được: (m - 1). (-1)² = 5 hay m - 1 = 5 suy ra m = 6. Vậy m = 6 là giá trị cần tìm. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 21: Giải bài toán bằng cách lập phương trình Trắc nghiệm Toán 9 Bài 22: Bảng tần số và biểu đồ tần số Trắc nghiệm Toán 9 Bài 23: Bảng tần số tương đối và biểu đồ tần số tương đối Trắc nghiệm Toán 9 Bài 24: Bảng tần số, tần số tương đối ghép nhóm và biểu đồ Trắc nghiệm tổng hợp Toán 9 Chương 7 Trắc nghiệm Toán 9 Bài 25: Phép thử ngẫu nhiên và không gian mẫu Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
     },
     {
-      "question": "\n            Tìm hai số biết tổng của chúng bằng –3, tích của chúng bằng –10.\n            Lời giải: Hai số cần tìm là hai nghiệm của phương trình x² + 3x - 10 = 0.\n        ",
+      "question": "Cho phương trình ax² + bx + c = 0(a ≠ 0) có Δ = b²-4ac. Khẳng định nào sau đây là đúng",
       "answers": [
-        "x = -5 và x = 2",
-        "x = 5 và x = -2",
-        "x = 4 và x = -3",
-        "x = -4 và x = 3"
+        "Phương trình có hai nghiệm phân biệt khi Δ>0; phương trình có nghiệm kép khi Δ = 0",
+        "Phương trình có hai nghiệm phân biệt khi Δ>0; phương trình vô nghiệm khi Δ = 0",
+        "Phương trình có nghiệm phân biệt khi Δ ≥ 0; phương trình vô nghiệm khi Δ = 0",
+        "Phương trình có hai nghiệm phân biệt khi Δ = 0; phương trình vô nghiệm khi Δ"
       ],
-      "explain": "\n            Đặt hai số cần tìm là x1 và x2.\n            Áp dụng định lý Viète: x1 + x2 = -3 và x1 * x2 = -10.\n            Phương trình tương ứng là x² + 3x - 10 = 0, từ đó ta tìm được hai nghiệm là x = -5 và x = 2.\n        "
+      "explain": "Xét phương trình bậc hai một ẩn ax² + bx + c = 0(a ≠ 0)Tính biệt thức Δ = b²-4ac. Nếu Δ>0thì phương trình có hai nghiệm phân biệt: x₁ = (-b + √Δ)/(2a);x₂ = (-b-√Δ)/(2a). Nếu Δ = 0thì phương trình có nghiệm kép x₁ = x₂ = -b/2a. Nếu Δ thì phương trình vô nghiệm."
     },
     {
-      "question": "\n            Tìm hai số biết tổng của chúng bằng 10, tích của chúng bằng 21.\n            Lời giải: Hai số cần tìm là hai nghiệm của phương trình x² - 10x + 21 = 0.\n        ",
+      "question": "Nếu hai số x;ycó x + y = S và xy = P (điều kiện S²-4P ≥ 0) thì x;y là hai nghiệm của phương trình",
       "answers": [
-        "x = 3 và x = 7",
-        "x = 4 và x = 6",
-        "x = 1 và x = 20",
-        "x = -1 và x = -20"
+        "x²-Sx + P = 0",
+        "x² + Sx + P = 0",
+        "x² + Sx-P = 0",
+        "x²-Sx-P = 0"
       ],
-      "explain": "\n            Đặt hai số cần tìm là x1 và x2.\n            Áp dụng định lý Viète: x1 + x2 = 10 và x1 * x2 = 21.\n            Phương trình tương ứng là x² - 10x + 21 = 0, từ đó ta tìm được hai nghiệm là x = 3 và x = 7.\n        "
+      "explain": "Nếu hai số có tổng bằng S và tích bằng P thì hai số đó là hai nghiệm của phương trình bậc hai x²-Sx + P = 0. Điều kiện để có hai số đó là S²-4P ≥ 0."
     }
   ],
   "21-1": [
     {
-      "question": "\n            Một mảnh đất hình chữ nhật có diện tích 360 m². Nếu tăng chiều rộng 3 m và giảm chiều dài 4 m thì diện tích mảnh đất không đổi. Tìm các kích thước của mảnh đất đó.\n        ",
+      "question": "Chiều dài của mảnh đất hình chữ nhật tính theo là",
       "answers": [
-        "Chiều dài = 24 m, chiều rộng = 15 m",
-        "Chiều dài = 20 m, chiều rộng = 18 m",
-        "Chiều dài = 30 m, chiều rộng = 12 m",
-        "Chiều dài = 25 m, chiều rộng = 14 m"
+        "x + 14 (m)",
+        "x-14(m)",
+        "14.x (m)",
+        "x:14 (m)"
       ],
-      "explain": "\n            Gọi chiều dài của mảnh đất là x m và chiều rộng là y m. <br><br>\n            Diện tích của mảnh đất là xy = 360. <br><br>\n            Sau khi thay đổi, diện tích vẫn không đổi, ta có phương trình: (x - 4)(y + 3) = 360. <br><br>\n            \n            Mở rộng phương trình: <br><br>\n            (x - 4)(y + 3) = xy + 3x - 4y - 12 = 360. <br><br>\n            Thay xy = 360 vào phương trình, ta có: <br><br>\n            360 + 3x - 4y - 12 = 360 <br><br>\n            => 3x - 4y = 12. <br><br>\n    \n            Giờ ta có hệ phương trình: <br><br>\n            1. x * y = 360 <br><br>\n            2. 3x - 4y = 12 <br><br>\n            \n            Biến đổi phương trình thứ hai: <br><br>\n            y = (3x - 12) / 4. <br><br>\n            Thay vào phương trình đầu tiên: <br><br>\n            x * (3x - 12) / 4 = 360 <br><br>\n            => 3x² - 12x = 1440 <br><br>\n            => x² - 4x = 480 <br><br>\n            => x² - 4x - 480 = 0. <br><br>\n    \n            Giải phương trình bậc hai: <br><br>\n            x = (4 ± √(4² - 4 * 1 * (-480))) / 2 <br><br>\n            = (4 ± √(16 + 1920)) / 2 <br><br>\n            = (4 ± √1936) / 2 <br><br>\n            = (4 ± 44) / 2. <br><br>\n    \n            Ta có hai nghiệm: <br><br>\n            x = (4 + 44) / 2 = 24 m <br><br>\n            hoặc <br><br>\n            x = (4 - 44) / 2 = -20 m (loại vì chiều dài không thể âm). <br><br>\n    \n            Với x = 24 m, thay vào phương trình x * y = 360, ta có y = 15 m. <br><br>\n    \n            Vậy kích thước của mảnh đất là: chiều dài = 24 m và chiều rộng = 15 m. <br><br>\n        "
+      "explain": "Gọi chiều rộng của mảnh đất là x (m) với x>0. Vì chiều dài hơn chiều rộng 14m nên ta có chiều dài là x + 14 (m)."
+    },
+    {
+      "question": "Nếu gọi mảnh đất hình chữ nhật với các đỉnh là A,B,C,D, thì biểu thức nào sau đây biểu diễn độ dài đường chéo của hình chữ nhật?",
+      "answers": [
+        "BD² = AD² + AB²",
+        "BD² = AC² + AB²",
+        "BD² = AD² + AC²",
+        "BD² = AC²-AB²"
+      ],
+      "explain": "Áp dụng định lý Pythagore trong tam giác vuông ABD vuông tại A ta có: BD² = AD² + AB²."
+    },
+    {
+      "question": "Dựa vào biểu thức biểu diễn độ dài đường chéo ở Câu 2, hãy lập phương trình cho bài toán",
+      "answers": [
+        "x² + (x + 14)² = 26²",
+        "x² + (x-14)² = 26²",
+        "x²-(x + 14)² = 26²",
+        "(x + 7)²-x² = 26²"
+      ],
+      "explain": "Dựa vào biểu thức biểu diễn độ dài đường chéo ở Câu 2, ta lập được phương trình cho bài toán x² + (x + 14)² = 26²."
+    },
+    {
+      "question": "Giải phương trình ở Câu 3, và kết luận về độ dài của chiều dài và rộng của mảnh đất hình chữ nhật.",
+      "answers": [
+        "Chiều dài: 24m; chiều rộng:10 m",
+        "Chiều dài: 24m; chiều rộng: 24 m",
+        "Chiều dài: 34m; chiều rộng: 10 m",
+        "Chiều dài: 14 m; chiều rộng:7 m"
+      ],
+      "explain": "Ta có x² + (x + 14)² = 26². x² + x² + 28x + 196 = 676 2x² + 28x-480 = 0 x² + 14x-240 = 0 Ta có: Δ^' = 7²-1.(-240) = 289 Phương trình có hai nghiệm phân biệt x₁ = (-7-√(289))/(1) = -24(không thỏa mãn điều kiện); x₂ = (-7 + √(289))/(1) = 10 (thỏa mãn điều kiện); Vậy chiều rộng của mảnh đất hình chữ nhật là 10 m và chiều dài của mảnh đất hình chữ nhật là 10 + 14 = 24(m)."
+    },
+    {
+      "question": "Hai vòi nước cùng chảy vào bể thì 6 giờ đầy bể. Nếu mỗi vòi chảy một mình cho đây bể thì vòi thứ hai cần nhiều hơn vòi thứ nhất 3 giờ. Nếu gọi thời gian vòi thứ nhất chảy một mình đầy bể là x (giờ) với x>6. Phương trình của bài toán này là",
+      "answers": [
+        "1/x + (1)/(x + 3) = 1/6",
+        "1/x + (1)/(x-3) = 1/6",
+        "1/x-(1)/(x + 3) = 1/6",
+        "1/x-(1)/(x-3) = 1/6"
+      ],
+      "explain": "Gọi thời gian vòi thứ nhất chảy một mình đầy bể là x (giờ) với x>6. Vì nều mỗi vòi chảy một mình cho đây bể thì vòi thứ hai cần nhiều hơn vòi thứ nhất 3 giờ nên thời gian vòi thứ hai chảy một mình đầy bể là x-3(giờ) Trong 1 giờ, vòi thứ nhất chảy được 1/x(bể) Trong 1 giờ, vòi thứ nhất chảy được (1)/(x-3) (bể) Trong 1 giờ, cả hai vòi chảy được 1/6 (bể) Phương trình của bài toán là: 1/x + (1)/(x + 3) = 1/6."
     }
   ],
   "21-2": [
     {
-      "question": "\n            Một mảnh đất hình chữ nhật có diện tích 360 m². Nếu tăng chiều rộng 3 m và giảm chiều dài 4 m thì diện tích mảnh đất không đổi. Hãy lập phương trình bậc hai và giải bài toán để tìm chiều dài và chiều rộng ban đầu của mảnh đất.\n        ",
+      "question": "Một đội xe cần phải chuyên chở 150 tấn hàng. Hôm làm việc có 5 xe được điều đi làm việc khác nên mỗi xe còn lại phải chở thêm 5 tấn. Nếu gọi số xe ban đầu là x . Phương trình của bài toán này là",
       "answers": [
-        "Chiều dài = 24 m, Chiều rộng = 15 m",
-        "Chiều dài = 20 m, Chiều rộng = 18 m",
-        "Chiều dài = 30 m, Chiều rộng = 12 m",
-        "Chiều dài = 25 m, Chiều rộng = 14 m"
+        "(150)/(x-5)-(150)/(x) = 5",
+        "(150)/(x + 5)-(150)/(x) = 5",
+        "(150)/(x-5) + (150)/(x) = 5",
+        "(150)/(x + 5) + (150)/(x) = 5"
       ],
-      "explain": "Gọi chiều dài ban đầu là x (m, x > 4), chiều rộng là 360/x (m). Ta có (x − 4)(360/x + 3) = 360 ⇔ 3x − 1440/x − 12 = 0 ⇔ x² − 4x − 480 = 0 ⇒ x = 24 (nhận) hoặc x = −20 (loại). Suy ra chiều dài 24 m, chiều rộng 360/24 = 15 m."
+      "explain": "Gọi số xe ban đầu là x (xe) (x>0,x ∈ ℕ^*). Trong thực tế, số xe là x-5(xe) Trong dự định, số hàng mỗi xe chở là (150)/(x) (tấn) Trong thực tế, mỗi xe chờ được số tấn hàng là (150)/(x-5)(tấn) Vì trong thực tế, mỗi xe còn lại phải chở thêm tấn nên ta có phương trình: (150)/(x-5)-(150)/(x) = 5"
     },
     {
-      "question": "\n            Một người lái xe đi từ A đến B với quãng đường 120 km. Nếu tốc độ của anh ta giảm 10 km/h, thời gian đi từ A đến B sẽ tăng thêm 1 giờ. Hãy lập phương trình bậc hai để tính tốc độ ban đầu của người lái xe.\n        ",
+      "question": "Tìm hai số tự nhiên liên tiếp có tổng các bình phương của nó là 85",
       "answers": [
-        "Tốc độ ban đầu = 40 km/h",
-        "Tốc độ ban đầu = 50 km/h",
-        "Tốc độ ban đầu = 60 km/h",
-        "Tốc độ ban đầu = 30 km/h"
+        "4 và 5",
+        "8 và 9",
+        "6 và 7",
+        "7 và 8"
       ],
-      "explain": "\n            Gọi tốc độ ban đầu của người lái xe là x km/h. <br><br>\n            Thời gian để đi từ A đến B với tốc độ x là: 120/x giờ. <br><br>\n            Nếu giảm tốc độ 10 km/h, thời gian sẽ tăng thêm 1 giờ, tức là thời gian sẽ là 120/(x - 10) giờ. <br><br>\n            Ta có phương trình: 120/(x - 10) - 120/x = 1. <br><br>\n            Giải phương trình để tìm x.\n        "
+      "explain": "Gọi số bé là (x ∈ ℕ). Số tự nhiên liền kề sau là x + 1. Vì tổng các bình phương của nó là 85 nên ta có phương trình x² + (x + 1)² = 85 x² + x² + 2x + 1 = 85 2x² + 2x-84 = 0 x² + x-42 = 0 Ta có: Δ = 1²-4.1.(-42) = 169>0 Phương trình có hai nghiệm x₁ = (-1 + 13)/(2) = 6 (thỏa mãn điều kiện) và x₁ = (-1-13)/(2) = -7(loại). Vậy hai số cần tìm là 6 và 7 III. Vận dụng"
     },
     {
-      "question": "Trong một bài kiểm tra, điểm số của các học sinh được tính theo công thức: điểm = (số câu trả lời đúng)² − 4. Nếu một học sinh có điểm số bằng 60, hãy tìm số câu trả lời đúng của học sinh đó.",
+      "question": "Bác An đi xe máy từ nhà đến nơi làm việc cách nhau km với vận tốc dự định trước. Sau khi đi được 1/3 quãng đưỡng, do điều kiện thời tiết không thuận lợi nên trên quãng đường còn lại bác An phải đi với vận tốc ít hơn so với vận tốc dự định ban đầu 10 km/h. Vận tốc dự định của bác An khi đi từ nhà đến nơi làm việc là bao nhiêu? Biết bác An đến nơi làm việc muộn hơn dự định 20 phút.",
       "answers": [
-        "Số câu trả lời đúng = 8",
-        "Số câu trả lời đúng = 7",
-        "Số câu trả lời đúng = 6",
-        "Số câu trả lời đúng = 9"
+        "40 km/h",
+        "70 km/h",
+        "60 km/h",
+        "30 km/h"
       ],
-      "explain": "Gọi số câu trả lời đúng là x (x ∈ ℕ). Ta có phương trình x² − 4 = 60 ⇔ x² = 64 ⇒ x = 8 (vì x ≥ 0). Vậy học sinh đó trả lời đúng 8 câu."
+      "explain": "Đổi 20 phút = 1/3 (giờ). Gọi vận tốc dự định của bác An đi từ nhà đến nơi làm việc là x(km/h) (x>10) Thời gian bác An dự định đi từ nhà đến nơi làm việc là 60/x(giờ). Thời gian bác An đi trong 1/3 quãng đường đầu là 20/x(giờ). Thời gian bác An đi 2/3 quãng đường còn lại là (40)/(x-10) (giờ). Theo bài ra ta có phương trình: 20/x + (40)/(x-10) = 60/x + 1/3 (40)/(x-10) = 40/x + 1/3 40x·3 = 40·3·(x-10) + x(x-10) 120x = 120x-1200 + x²-10x x²-10x-1200 = 0 Ta có Δ^' = (-5)²-1·(-1200) = 1225 Suy ra phương trình có hai nghiệm phân biệt: x₁ = (5 + √(1225))/(1) = 40 (thỏa mãn điều kiện); x₁ = (5-√(1225))/(1) = -30 (không thỏa mãn điều kiện) Vậy vận tốc dự định của bác An khi đi từ nhà đến nơi làm việc là 40 km/h."
+    },
+    {
+      "question": "Một đoàn xe vận tải nhận chuyên chở 24 tấn hàng. Khi sắp khởi hành thì đoàn xe được điều thêm 6 chiếc xe nữa nên mỗi xe lúc đó phải chởi ít hơn 2 tấn hàng so với dự định. Tính số xe thực tế tham gia vận chuyển (đơn vị: chiếc, biết khối lượng hàng mỗi xe chở là như nhau).",
+      "answers": [
+        "12",
+        "13",
+        "11",
+        "14"
+      ],
+      "explain": "Gọi số chiếc xe theo dự định của đoàn xe là x (chiếc) (x ∈ ℕ^*) Số chiếc xe thực tế chuyên chở là x + 6 (chiếc) Theo dự định mỗi xe phải chở số tấn hàng là 24/x (tấn) Thực tế mỗi xe phải chở số tấn hàng là (24)/(x + 6) (tấn) Do thực tế mỗi xe chở ít hơn dự định là 2 tấn nên ta có phương trình: 24/x-(24)/(x + 6) = 2 24(x + 6) - 24x = 2(x² + 6x) x² + 6x - 72 = 0 Ta có: ∆' = 3²-1.(-72) = 81 Suy ra phương trình có hai nghiệm phân biệt: x₁ = (-3-√81)/(1) = -12 (loại); x₁ = (-3 + √81)/(1) = 6 (thỏa mãn điều kiện) Vậy thực tế đoàn xe có 6 + 6 = 12 (chiếc xe)."
+    },
+    {
+      "question": "Một công nhân dự định làm 70 sản phẩm trong thời gian quy định. Nhưng do áp dụng kĩ thuật nên đã tăng năng suất thêm 5 sản phẩm mỗi giờ. Do đó, không những hoàn thành kế hoạch trước thời hạn 40 phút mà còn làm thêm được 10 sản phẩm so với dự định. Hỏi năng suất dự định là bao nhiêu? (Đơn vị: sản phẩm/giờ)",
+      "answers": [
+        "hay",
+        "0",
+        "1",
+        "2"
+      ],
+      "explain": "nghiệm Toán 9 Bài 20: Định lí Viète và ứng dụng Trắc nghiệm tổng hợp Toán 9 Chương 6 Trắc nghiệm Toán 9 Bài 22: Bảng tần số và biểu đồ tần số Trắc nghiệm Toán 9 Bài 23: Bảng tần số tương đối và biểu đồ tần số tương đối Trắc nghiệm Toán 9 Bài 24: Bảng tần số, tần số tương đối ghép nhóm và biểu đồ Trắc nghiệm tổng hợp Toán 9 Chương 7 Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
     }
   ],
   "22-1": [
     {
-      "question": "Biểu đồ cột bên dưới thống kê kết quả học lực của học sinh một lớp. Tỉ lệ phần trăm học sinh đạt loại Tốt là:",
+      "question": "Cỡ mẫu là",
       "answers": [
-        "30%",
-        "25%",
-        "40%",
-        "15%"
+        "số giá trị của mẫu dữ liệu",
+        "dãy dữ liệu",
+        "số lần xuất hiện một giá trị trong mẫu dữ liệu",
+        "số lần xuất hiện một số giá trị trong mẫu dữ liệu"
       ],
-      "explain": "Tổng số HS = 12 + 18 + 8 + 2 = 40. Số HS loại Tốt = 12 ⇒ (12/40)·100% = 30%.",
+      "explain": "Số giá trị của mẫu dữ liệu được gọi là cỡ mẫu."
+    },
+    {
+      "question": "Bảng thống kê cho biết tần số của các giá trị trong mẫu dữ liệu được gọi là",
+      "answers": [
+        "bảng tần số",
+        "tần số",
+        "mẫu dữ liệu",
+        "biểu đồ tần số"
+      ],
+      "explain": "Bảng tần số là bảng thống kê cho biết tần số của các giá trị trong mẫu dữ liệu."
+    },
+    {
+      "question": "Tần số của một giá trị là",
+      "answers": [
+        "số lần xuất hiện giá trị đó trong mẫu dữ liệu",
+        "biểu đồ biểu diễn bảng tần số",
+        "số giá trị của mẫu dữ liệu",
+        "bảng thống kê cho biết tần số của các giá trị trong mẫu dữ liệu"
+      ],
+      "explain": "Tần số của một giá trị là số lần xuất hiện giá trị đó trong mẫu dữ liệu."
+    },
+    {
+      "question": "Khẳng định nào sau đây là đúng? Biểu đồ tần số thường gặp là",
+      "answers": [
+        "biểu đồ tần số dạng cột và biểu đồ tần số dạng đoạn thẳng",
+        "biểu đồ tần số dạng cột",
+        "biểu đồ tần số dạng đoạn thẳng",
+        "đa giác tần số (frequency polygon)"
+      ],
+      "explain": "Biểu đồ tần số thường gặp là biểu đồ tần số dạng cột và biểu đồ tần số dạng đoạn thẳng."
+    },
+    {
+      "question": "Biểu đồ tần số dạng cột là",
+      "answers": [
+        "biểu đồ cột với trục đứng biểu diễn tần số",
+        "biểu đồ đoạn thẳng với trục ngang biểu diễn tần số",
+        "biểu đồ cột với trục ngang biểu diễn tần số",
+        "biểu đồ đoạn thẳng với trục đứng biểu diễn tần số"
+      ],
+      "explain": "Biểu đồ tần số dạng cột chính là biểu đồ cột với trục đứng biểu diễn tần số. II. Thông hiểu"
+    },
+    {
+      "question": "Kết quả điều tra về số con của 30 gia đình thuộc một tổ dân phố được cho trong bảng sau: Mẫu giá trị trên có bao nhiêu giá trị khác nhau?",
+      "answers": [
+        "5",
+        "3",
+        "2",
+        "4"
+      ],
+      "explain": "Mẫu giá trị đã cho có các giá trị là 0; 1; 2; 3; 4. Do đó mẫu giá trị đã cho có 5 giá trị khác nhau."
+    },
+    {
+      "question": "Một cửa hàng đem cân một số bao gạo (đơn vị: kilogam), kết quả thu được ghi lại ở bảng sau: Khối lượng mỗi bao gạo nhận các giá trị là",
+      "answers": [
+        "40; 45; 50; 55; 60; 65",
+        "45; 55; 60; 65",
+        "4; 5; 8; 7; 9; 3",
+        "40"
+      ],
+      "explain": "Khối lượng mỗi bao gạo nhận các giá trị là:40; 45; 50; 55; 60; 65.",
       "figure": {
-        "type": "stat_bar_pie_chart",
+        "type": "vietjack_svg",
+        "caption": "Bảng khối lượng bao gạo và tần số",
         "params": {
-          "labels": [
-            "Tốt",
-            "Khá",
-            "Đạt",
-            "Chưa đạt"
-          ],
-          "values": [
-            12,
-            18,
-            8,
-            2
-          ],
-          "tag": "Biểu đồ cột phân bố xếp loại"
+          "tag": "Bảng khối lượng bao gạo và tần số",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 120\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"600\" height=\"100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"60\" x2=\"610\" y2=\"60\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"10\" x2=\"160\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"235\" y1=\"10\" x2=\"235\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"310\" y1=\"10\" x2=\"310\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"385\" y1=\"10\" x2=\"385\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"460\" y1=\"10\" x2=\"460\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"535\" y1=\"10\" x2=\"535\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"85\" y=\"38\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">Kh&#x1ed1;i l&#x1b0;&#x1ee3;ng 1 bao</text><text x=\"85\" y=\"88\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0f172a\">T&#x1ea7;n s&#x1ed1;</text><text x=\"197.5\" y=\"38\" font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#0f172a\">40</text><text x=\"197.5\" y=\"88\" font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#0f172a\">4</text><text x=\"272.5\" y=\"38\" font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#0f172a\">45</text><text x=\"272.5\" y=\"88\" font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#0f172a\">5</text><text x=\"347.5\" y=\"38\" font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#0f172a\">50</text><text x=\"347.5\" y=\"88\" font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#0f172a\">8</text><text x=\"422.5\" y=\"38\" font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#0f172a\">55</text><text x=\"422.5\" y=\"88\" font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#0f172a\">7</text><text x=\"497.5\" y=\"38\" font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#0f172a\">60</text><text x=\"497.5\" y=\"88\" font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#0f172a\">9</text><text x=\"572.5\" y=\"38\" font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#0f172a\">65</text><text x=\"572.5\" y=\"88\" font-family=\"Arial, sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#0f172a\">3</text></svg>"
         }
       }
     },
     {
-      "question": "\n            Một nhóm học sinh đã khảo sát ý kiến về ý thức giữ gìn vệ sinh công cộng của các bạn trong trường với các mức đánh giá Tốt, Khá, Trung bình, Kém và thu được kết quả như sau:\n            Tốt, Trung bình, Tốt, Trung bình, Khá, Tốt, Khá, Tốt, Tốt, Khá, Trung bình, Kém, Khá, Tốt, Khá, Tốt, Trung bình, Khá, Tốt, Tốt, Tốt, Khá, Kém, Trung bình, Tốt, Khá, Tốt, Khá, Tốt, Khá, Khá.\n            Hãy xác định mức đánh giá nào chiếm ưu thế nhất từ bảng tần số.\n        ",
+      "question": "Biểu đồ tần số sau đây biểu diễn số học sinh khối 9 đến thư viện của trường mượn sách vào các ngày trong tuần: Ngày nào trong tuần có 15 học sinh đến mượn sách của thư viện?",
       "answers": [
-        "Tốt",
-        "Khá",
-        "Trung bình",
-        "Kém"
+        "Thứ ba",
+        "Thứ hai",
+        "Thứ tư",
+        "Thứ sáu"
       ],
-      "explain": "Đếm lần lượt trong 31 kết quả khảo sát: Tốt: 13 lần, Khá: 11 lần, Trung bình: 5 lần, Kém: 2 lần. Mức Tốt xuất hiện nhiều nhất nên chiếm ưu thế nhất."
+      "explain": "Quan sát biểu đồ, ta thấy ngày có 15 học sinh đến mượn sách của thư viện là ngày thứ ba."
     },
     {
-      "question": "\n            Sau khi khảo sát về ý thức giữ gìn vệ sinh công cộng trong trường học, các mức đánh giá được ghi nhận là Tốt, Trung bình, Tốt, Trung bình, Khá, Tốt, Khá, Tốt, Tốt, Khá, Trung bình, Kém, Khá, Tốt, Khá, Tốt, Trung bình, Khá, Tốt, Tốt, Tốt, Khá, Kém, Trung bình, Tốt, Khá, Tốt, Khá, Tốt, Khá, Khá.\n            Dựa trên bảng tần số, mức đánh giá nào có tần suất thấp nhất?\n        ",
+      "question": "Kết quả của 24 học sinh Quận A tham gia Cuộc thi Olympic cấp Thành phố được thống kê ở bảng tần số sau: Học sinh Quận A đạt giải nào nhiều nhất?",
       "answers": [
-        "Kém",
-        "Trung bình",
-        "Khá",
-        "Tốt"
+        "Giải Bạc",
+        "Giải Vàng",
+        "Giải Đồng",
+        "Không đạt giải"
       ],
-      "explain": "Đếm lần lượt trong 31 kết quả khảo sát: Tốt: 13 lần, Khá: 11 lần, Trung bình: 5 lần, Kém: 2 lần. Mức Kém xuất hiện ít nhất (2 lần)."
+      "explain": "Quan sát bảng tần số, ta thấy học sinh Quận A đạt giải Bạc nhiều nhất với số lượng 10 học sinh. III. Vận dụng",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Bảng tần số xếp hạng học sinh",
+        "params": {
+          "tag": "Bảng tần số xếp hạng học sinh",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 120\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"central\"><rect x=\"10\" y=\"10\" width=\"140\" height=\"40\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"150\" y=\"10\" width=\"90\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"240\" y=\"10\" width=\"90\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"330\" y=\"10\" width=\"90\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"420\" y=\"10\" width=\"90\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"10\" y=\"50\" width=\"140\" height=\"40\" fill=\"#f8fafc\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"150\" y=\"50\" width=\"90\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"240\" y=\"50\" width=\"90\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"330\" y=\"50\" width=\"90\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><rect x=\"420\" y=\"50\" width=\"90\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1\"/><text x=\"80\" y=\"30\" font-weight=\"bold\" fill=\"#0f172a\">Xếp hạng</text><text x=\"195\" y=\"30\" fill=\"#0f172a\">Vàng</text><text x=\"285\" y=\"30\" fill=\"#0f172a\">Bạc</text><text x=\"375\" y=\"30\" fill=\"#0f172a\">Đồng</text><text x=\"465\" y=\"30\" fill=\"#0f172a\">Không đạt giải</text><text x=\"80\" y=\"70\" font-weight=\"bold\" fill=\"#0f172a\">Tần số</text><text x=\"195\" y=\"70\" fill=\"#0f172a\">5</text><text x=\"285\" y=\"70\" fill=\"#0f172a\">10</text><text x=\"375\" y=\"70\" fill=\"#0f172a\">7</text><text x=\"465\" y=\"70\" fill=\"#0f172a\">5</text></g></svg>"
+        }
+      }
+    },
+    {
+      "question": "Công ty A quyết định khen thưởng theo tuần cho các cửa hàng của mình. Điều kiệnđể một cửa hàng được khen thưởng là doanh thu mỗi tuần phải trên 50 triệu đồng. Bảngthống kê doanh thu trong một tuần của 40 cửa hàng thuộc công ty A như sau: Có bao nhiêu cửa hàng không được thưởng?",
+      "answers": [
+        "8",
+        "32",
+        "3",
+        "9"
+      ],
+      "explain": "Điều kiệnđể một cửa hàng được khen thưởng là doanh thu mỗi tuần phải trên 50 triệu đồng. Quan sát bảng tần số, ta thấy: ⦁ Có 8 cửa hàng có doanh thu 45 triệu đồng (dưới 50 triệu đồng). ⦁ Các cửa hàng còn lại đều có doanh thu trên 50 triệu đồng. Vậy có 8 cửa hàng không được thưởng."
+    },
+    {
+      "question": "Công ty A quyết định khen thưởng theo tuần cho các cửa hàng của mình. Điều kiệnđể một cửa hàng được khen thưởng là doanh thu mỗi tuần phải trên 50 triệu đồng. Bảngthống kê doanh thu trong một tuần của 40 cửa hàng thuộc công ty A như sau: Doanh thu (triệu đồng) 45 60 82 91 100 Tần số (số lượng cửa hàng) 8 5 15 9 3 Có bao nhiêu cửa hàng không được thưởng?",
+      "answers": [
+        "8",
+        "9",
+        "7",
+        "10"
+      ],
+      "explain": "Điều kiệnđể một cửa hàng được khen thưởng là doanh thu mỗi tuần phải trên 50 triệu đồng. Quan sát bảng tần số, ta thấy: ⦁ Có 8 cửa hàng có doanh thu 45 triệu đồng (dưới 50 triệu đồng). ⦁ Các cửa hàng còn lại đều có doanh thu trên 50 triệu đồng. Vậy có 8 cửa hàng không được thưởng."
+    },
+    {
+      "question": "Lớp 9C có 45 học sinh. Số học sinh nam đăng kí tham gia một số môn thể thao mà trường đề ra: bóng bàn, cầu lông, chạy bộ và bơi lội được biểu diễn ở biểu đồ tần số dưới đây. Mỗi học sinh nam đều phải đăng kí tham gia duy nhất một môn thể thao. Hỏi số học sinh nữ của lớp 9C là bao nhiêu? (Đơn vị: học sinh)",
+      "answers": [
+        "22",
+        "23",
+        "21",
+        "24"
+      ],
+      "explain": "Quan sát biểu đồ, ta thấy: ⦁ Có 6 học sinh nam chọn môn bóng bàn. ⦁ Có 8 học sinh nam chọn môn cầu lông. ⦁ Có 5 học sinh nam chọn môn chạy bộ. ⦁ Có 4 học sinh nam chọn môn bơi lội. Suy ra lớp 9C có tổng cộng 6 + 8 + 5 + 4 = 23 (học sinh nam). Khi đó số học sinh nữ của lớp 9C là: 45 - 23 = 22 (học sinh nữ). Vậy lớp 9C có 22 học sinh nữ. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm tổng hợp Toán 9 Chương 6 Trắc nghiệm Toán 9 Bài 23: Bảng tần số tương đối và biểu đồ tần số tương đối Trắc nghiệm Toán 9 Bài 24: Bảng tần số, tần số tương đối ghép nhóm và biểu đồ Trắc nghiệm tổng hợp Toán 9 Chương 7 Trắc nghiệm Toán 9 Bài 25: Phép thử ngẫu nhiên và không gian mẫu Trắc nghiệm Toán 9 Bài 26: Xác suất của biến cố liên quan tới phép thử Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
     }
   ],
   "23-1": [
     {
-      "question": "\n            Quay 50 lần một tấm bìa hình tròn được chia thành ba hình quạt với các màu xanh, đỏ, vàng. Quan sát và ghi lại mũi tên chỉ vào hình quạt có màu nào khi tấm bìa dừng lại. Kết quả thu được như sau: <br><br>\n            Xanh: ||||| ||||| ||||| <br><br>\n            Đỏ: ||||| ||||| ||||| ||||| ||||| <br><br>\n            Vàng: ||||| ||||| <br><br>\n            Hãy ước lượng xác suất mũi tên chỉ vào hình quạt màu vàng.\n        ",
+      "question": "Tần số tương đối còn được gọi là",
       "answers": [
-        "0.2",
-        "0.3",
-        "0.1",
-        "0.4"
+        "tần suất",
+        "tần số",
+        "bảng tần số tương đối",
+        "biểu đồ tần số tương đối"
       ],
-      "explain": "\n            Để ước lượng xác suất, ta tính tần suất xuất hiện của màu vàng. <br><br>\n            Tổng số lần quay là 50. Số lần mũi tên chỉ vào màu vàng là 10 lần. <br><br>\n            Xác suất mũi tên chỉ vào màu vàng = Số lần chỉ vào màu vàng / Tổng số lần quay = 10 / 50 = 0.2. <br><br>\n        "
+      "explain": "Tần số tương đối còn được gọi là tần suất."
     },
     {
-      "question": "\n            Quay 50 lần một tấm bìa hình tròn được chia thành ba hình quạt với các màu xanh, đỏ, vàng. Quan sát và ghi lại mũi tên chỉ vào hình quạt có màu nào khi tấm bìa dừng lại. Kết quả thu được như sau: <br><br>\n            Xanh: ||||| ||||| ||||| <br><br>\n            Đỏ: ||||| ||||| ||||| ||||| ||||| <br><br>\n            Vàng: ||||| ||||| <br><br>\n            Hãy ước lượng xác suất mũi tên chỉ vào hình quạt màu xanh.\n        ",
+      "question": "Cho x₁ = 3 là một trong các giá trị khác nhau của mẫu dữ liệu cỡ n = 20. Biết rằng tần số của giá trị này làm₁ = 8. Khi đó tần số tương đối f₁của giá trị x₁ là",
       "answers": [
-        "0.3",
-        "0.4",
-        "0.5",
-        "0.6"
+        "40%",
+        "15%",
+        "20%",
+        "60%"
       ],
-      "explain": "\n            Để ước lượng xác suất, ta tính tần suất xuất hiện của màu xanh. <br><br>\n            Tổng số lần quay là 50. Số lần mũi tên chỉ vào màu xanh là 15 lần. <br><br>\n            Xác suất mũi tên chỉ vào màu xanh = Số lần chỉ vào màu xanh / Tổng số lần quay = 15 / 50 = 0.3. <br><br>\n        "
+      "explain": "Ta có f₁ = m₁/n·100% = 8/20·100% = 40%."
+    },
+    {
+      "question": "Điền vào chỗ trống: “... là ước lượng cho xác suất xuất hiện giá trị đó.”",
+      "answers": [
+        "Tần số tương đối của một giá trị",
+        "Biểu đồ tần số tương đối",
+        "Tần số của một giá trị",
+        "Tần số tương đối của tất cả các giá trị"
+      ],
+      "explain": "Ta điền như sau: “Tần số tương đối của một giá trị là ước lượng cho xác suất xuất hiện giá trị đó.”"
+    },
+    {
+      "question": "Dạng thường gặp của biểu đồ tần số tương đối là",
+      "answers": [
+        "biểu đổ cột và biểu đồ hình quạt tròn",
+        "chỉ biểu đồ cột",
+        "biểu đồ hình quạt tròn và biểu đồ đoạn thẳng",
+        "biểu đồ cột, biểu đồ đoạn thẳng và biểu đồ hình quạt tròn"
+      ],
+      "explain": "Dạng thường gặp của biểu đồ tần số tương đối là biểu đồ cột và biểu đồ hình quạt tròn."
+    },
+    {
+      "question": "Để xác định số đo cung tương ứng của các hình quạt dùng để biểu diễn tần số tương đối của kgiá trị, ta sử dụng công thức",
+      "answers": [
+        "360°·f_i,với i = 1,...,k",
+        "180°·f_i, với i = 1,...,k",
+        "(f_i)/(360°), với i = 1,...,k",
+        "(f_i)/(180°), với i = 1,...,k"
+      ],
+      "explain": "Ta xác định số đo cung tương ứng của các hình quạt dùng để biểu diễn tần số tương đối của kgiá trị theo công thức 360°·f_i,với i = 1,.,k. II. Thông hiểu"
+    },
+    {
+      "question": "Kết quả bài thi 200 câu trắc nghiệm Tiếng Anh trên Internet của 80 học sinh với thang điểm 2000 được ghi lại như sau: Có 3 học sinh được 880 điểm; 24 học sinh được 1450 điểm; 30 học sinh được 1650 điểm; 21 học sinh được 1800 điểm; 2 học sinh được 2000 điểm. Tần số tương đối của học sinh đạt được 2000 điểm là",
+      "answers": [
+        "2,5%",
+        "25%",
+        "80%",
+        "2%"
+      ],
+      "explain": "Theo đề, ta có tổng cộng 80 học sinh có kết quả bài thi 200 câu trắc nghiệm Tiếng Anh trên Internet. Suy ra n = 80. Ta thấy số học sinh đạt được 2000 điểm có tần số m = 2. Do đó tần số tương đối của học sinh đạt được 2000 điểm là: f = m/n·100% = 2/80·100% = 2,5%."
     }
   ],
   "23-2": [
     {
-      "question": "\n            Trong một cuộc khảo sát về việc lựa chọn các món ăn yêu thích trong bữa ăn của học sinh, kết quả thu được như sau: <br><br>\n            Món ăn A: 30 học sinh <br><br>\n            Món ăn B: 15 học sinh <br><br>\n            Món ăn C: 5 học sinh <br><br>\n            Hãy tính xác suất một học sinh được chọn ngẫu nhiên sẽ chọn món ăn A.\n        ",
+      "question": "Kết quả đo tốc độ của các xe ô tô (đơn vị: km/h) khi đi qua một trạm quan sát được đo tốc độ ghi lại ở bảng sau: 60 54,2 61 43 54 55 60 45 60 48,8 48,8 53 53 45 60 53 55 54,2 45 55 Tần số tương đối của tốc độ xe ô tô từ 60 km/h trở lên là",
       "answers": [
-        "0.6",
-        "0.5",
-        "0.7",
-        "0.4"
+        "25%",
+        "5%",
+        "75%",
+        "20%"
       ],
-      "explain": "\n            Xác suất một học sinh được chọn ngẫu nhiên sẽ chọn món ăn A = Số học sinh chọn món A / Tổng số học sinh. <br><br>\n            Tổng số học sinh là 30 + 15 + 5 = 50. <br><br>\n            Xác suất = 30 / 50 = 0.6. <br><br>\n        "
+      "explain": "Đọc số liệu ở bảng thống kê, ta thấy có tất cả 20 xe ô tô được đo tốc độ khi đi qua một trạm quan sát. Tức là, n = 20. Đọc số liệu ở bảng thống kê, ta thấy: ⦁ Có 1 xe ô tô có tốc độ 43 km/h. ⦁ Có 3 xe ô tô có tốc độ 45 km/h. ⦁ Có 2 xe ô tô có tốc độ 48,8 km/h. ⦁ Có 3 xe ô tô có tốc độ 53 km/h. ⦁ Có 1 xe ô tô có tốc độ 54 km/h. ⦁ Có 2 xe ô tô có tốc độ 54,2 km/h. ⦁ Có 3 xe ô tô có tốc độ 55 km/h. ⦁ Có 4 xe ô tô có tốc độ 60 km/h. ⦁ Có 1 xe ô tô có tốc độ 61 km/h. Như vậy có tất cả 5 xe ô tô có tốc độ từ 60 km/h trở lên, tức làm = 5. Do đó tần số tương đối của tốc độ xe ô tô từ 60 km/h trở lên là: f = m/n·100% = 5/20·100% = 25%. Vậy tần số tương đối của tốc độ xe ô tô từ 60 km/h trở lên là 25%."
     },
     {
-      "question": "\n            Trong một cuộc khảo sát về số lượng học sinh thích các môn thể thao khác nhau, kết quả thu được như sau: <br><br>\n            Môn bóng đá: 20 học sinh <br><br>\n            Môn bóng rổ: 10 học sinh <br><br>\n            Môn cầu lông: 20 học sinh <br><br>\n            Hãy tính xác suất một học sinh được chọn ngẫu nhiên sẽ thích môn bóng rổ.\n        ",
+      "question": "Biểu đồ hình quạt tròn dưới đây biểu diễn tần số tương đối của các ngôn ngữ lập trình được sử dụng khi viết 200 phần mềm của một công ty công nghệ. Biết rằng, mỗi phần mềm được viết bằng đúng một ngôn ngữ lập trình. Ngôn ngữ lập trình nào được sử dụng phổ biến nhất trong công ty trên khi viết 200 phần mềm?",
       "answers": [
-        "0.2",
-        "0.1",
-        "0.4",
-        "0.3"
+        "Python",
+        "JavaScript",
+        "Java",
+        "Ruby"
       ],
-      "explain": "Tổng số học sinh được khảo sát là 20 + 10 + 20 = 50. Xác suất chọn được học sinh thích môn bóng rổ là 10 / 50 = 0,2."
+      "explain": "Quan sát biểu đồ, ta thấy ngôn ngữ lập trình được sử dụng phổ biến nhất khi viết 200 phần mềm là Python (chiếm 35%).",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Biểu đồ tần số tương đối của các ngôn ngữ lập trình",
+        "params": {
+          "tag": "Biểu đồ tần số tương đối của các ngôn ngữ lập trình",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 300\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><text x=\"280\" y=\"32\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#000000\">Biểu đồ tần số tương đối của các ngôn ngữ lập trình</text><g transform=\"translate(150, 155)\"><path d=\"M0,0 L0,-100 A100,100 0 1,1 95.1,-30.9 Z\" fill=\"#ffc107\"/><path d=\"M0,0 L95.1,-30.9 A100,100 0 0,1 -80.9,58.8 Z\" fill=\"#8bc34a\"/><path d=\"M0,0 L-80.9,58.8 A100,100 0 0,1 -95.1,-30.9 Z\" fill=\"#00b0ff\"/><path d=\"M0,0 L-95.1,-30.9 A100,100 0 0,1 -47.6,-88.2 Z\" fill=\"#ff0000\"/><path d=\"M0,0 L-47.6,-88.2 A100,100 0 0,1 0,-100 Z\" fill=\"#9c27b0\"/><text x=\"40\" y=\"-30\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#ffffff\" font-weight=\"bold\">35%</text><text x=\"-25\" y=\"65\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#ffffff\" font-weight=\"bold\">30%</text><text x=\"-70\" y=\"20\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#ffffff\" font-weight=\"bold\">18%</text><text x=\"-65\" y=\"-50\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#ffffff\" font-weight=\"bold\">10%</text><text x=\"-30\" y=\"-80\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#ffffff\" font-weight=\"bold\">7%</text></g><g transform=\"translate(350, 80)\"><rect x=\"0\" y=\"0\" width=\"14\" height=\"14\" fill=\"#ffc107\"/><text x=\"24\" y=\"12\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#000000\">Python</text><rect x=\"0\" y=\"35\" width=\"14\" height=\"14\" fill=\"#8bc34a\"/><text x=\"24\" y=\"47\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#000000\">JavaScript</text><rect x=\"0\" y=\"70\" width=\"14\" height=\"14\" fill=\"#00b0ff\"/><text x=\"24\" y=\"82\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#000000\">Java</text><rect x=\"0\" y=\"105\" width=\"14\" height=\"14\" fill=\"#ff0000\"/><text x=\"24\" y=\"117\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#000000\">Ruby</text><rect x=\"0\" y=\"140\" width=\"14\" height=\"14\" fill=\"#9c27b0\"/><text x=\"24\" y=\"152\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#000000\">Các ngôn ngữ lập</text><text x=\"24\" y=\"172\" font-family=\"Arial, sans-serif\" font-size=\"16\" fill=\"#000000\">trình khác</text></g></svg>"
+        }
+      }
+    },
+    {
+      "question": "Cho bảng tần số tương đối thống kê về phần trăm học sinh xếp kết quả rèn luyện loại Tốt, Khá, Đạt, Chưa đạt của một trường THCS như sau: Giá trị Tốt Khá Đạt Chưa đạt Tần số tương đối (%) 80 10 8 2 Tần số tương đối của xếp loại Khá là",
+      "answers": [
+        "10%",
+        "80%",
+        "8%",
+        "2%"
+      ],
+      "explain": "Quan sát bảng tần số tương đối, ta thấy tần số tương đối của giá trị Khá là 10%. III. Vận dụng"
+    },
+    {
+      "question": "Thống kê về phần trăm khối lượng các loại hoa quả bán được trong một tháng của một cửa hàng được ghi lại như sau: 25% khối lượng bán được là Cam; 32% khối lượng bán được là Xoài; 10% là Thanh Long; còn lại là Ổi. Biết tổng khối lượng hoa quả bán được trong tháng đó là 200 kg. Khi đó khối lượng Ổi đã bán là",
+      "answers": [
+        "66 kg",
+        "133 kg",
+        "33 kg",
+        "166 kg"
+      ],
+      "explain": "Gọi m₄ (kg) là khối lượng Ổi bán được trong tháng đó và f₄(%) là tần số tương đối của khối lượng bán được là Ổi. Vì tổng khối lượng hoa quả bán được trong tháng đó là 200 kg nên ta có n = 200 (kg). Tần số tương đối của khối lượng Ổi bán được trong một tháng là: 100%-25%-32%-10% = 33%. Tức là, f₄ = 33%. Suy ra m₄ = 200·33% = 66(kg). Do đó khối lượng Ổi đã bán là 66 kg."
+    },
+    {
+      "question": "Một địa phương cho trẻ em từ 12 tháng tuổi trở lên tiêm vacxin viêm não Nhật Bản và được thống kê số mũi tiêm vacxin viêm não Nhật Bản của 50 trẻ em từ 12 tháng tuổi đến 24 tháng tuổi tại địa phương này như sau: Số mũi tiêm 0 1 2 3 Số trẻ được tiêm 5 20 16 9 Khi vẽ biểu đồ tròn, số đo cung tương ứng của hình quạt biểu diễn tần số tương ứng cho số trẻ được tiêm 1 mũi là bao nhiêu độ?",
+      "answers": [
+        "144",
+        "145",
+        "143",
+        "146"
+      ],
+      "explain": "Ta có: n = 50. Tần số tương đối của số trẻ được tiêm 1 mũi là: f₂ = 20/50.100% = 40%. Số đo cung tương ứng của hình quạt biểu diễn tần số tương ứng cho số trẻ được tiêm 1 mũi là: 360°.f₂ = 360°.40% = 144°."
+    },
+    {
+      "question": "Cho bảng tần số tương đối sau về các loại sách trong tủ sách thư viện một trường học. Biết số sách tham khảo bằng số sách giáo khoa và sách giáo khoa có 140 cuốn. Loại sách Sách tham khảo Sách giáo khoa Sách truyện Các loại sách khác Tần số tương đối ... ... 40% 4% Hãy cho biết trong tủ sách trường học đó có tất cả bao nhiêu cuốn sách các loại?",
+      "answers": [
+        "500",
+        "501",
+        "499",
+        "502"
+      ],
+      "explain": "Gọi n là tổng số cuốn sách các.ó trong tủ sách của trường học. Tổng số sách tham khảo và số sách giáo khoa là: 140 + 140 = 280 (cuốn). Suy ra m = 280. Tổng tần số tương đối của số sách tham khảo và số sách giáo khoa là: 100% - 40% - 4% = 56%. Suy ra f = 56%. Do đó n = 280: 56% = 500. Suy ra trong tủ sách trường học đó có tất cả 500 cuốn sách các loại. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 22: Bảng tần số và biểu đồ tần số Trắc nghiệm Toán 9 Bài 24: Bảng tần số, tần số tương đối ghép nhóm và biểu đồ Trắc nghiệm tổng hợp Toán 9 Chương 7 Trắc nghiệm Toán 9 Bài 25: Phép thử ngẫu nhiên và không gian mẫu Trắc nghiệm Toán 9 Bài 26: Xác suất của biến cố liên quan tới phép thử Trắc nghiệm tổng hợp Toán 9 Chương 8 Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
     }
   ],
   "24-1": [
     {
-      "question": "\n            Một nhóm nghiên cứu khảo sát về sự phân bố nhiệt độ trung bình của các khu vực trên thế giới trong tháng 12. Sau khi thu thập dữ liệu, các giá trị nhiệt độ được ghi nhận lần lượt là: <br><br>\n            15°C, 20°C, 25°C, 22°C, 18°C, 20°C, 23°C, 24°C, 19°C, 22°C, 21°C. <br><br>\n            Hãy xác định số lượng khu vực có nhiệt độ trung bình trên 20°C.\n        ",
+      "question": "Nhóm số liệu là nhóm gồm các số liệu",
       "answers": [
-        "6",
-        "5",
-        "4",
-        "3"
+        "lớn hơn hoặc bằng a và nhỏ hơn b",
+        "lớn hơn a và nhỏ hơn b",
+        "lớn hơn a và nhỏ hơn hoặc bằng b",
+        "lớn hơn hoặc bằng a và nhỏ hơn hoặc bằng b"
       ],
-      "explain": "Các giá trị nhiệt độ trung bình strictly lớn hơn 20°C là: 25°C, 22°C, 23°C, 24°C, 22°C, 21°C (lưu ý 20°C không tính là trên 20°C). Vậy có 6 khu vực."
+      "explain": "Nhóm số liệu là nhóm gồm các số liệu lớn hơn hoặc bằng a và nhỏ hơn b"
     },
     {
-      "question": "\n            Trong một lớp học, giáo viên khảo sát số giờ các học sinh dành cho việc học mỗi tuần và thu thập được các kết quả sau: <br><br>\n            10, 15, 12, 8, 7, 16, 10, 9, 13, 12, 15. <br><br>\n            Hãy tính số lượng học sinh dành hơn 12 giờ mỗi tuần cho việc học.\n        ",
+      "question": "Biểu đồ tần số tương đối ghép nhóm dạng cột là",
       "answers": [
-        "4",
-        "3",
-        "2",
-        "5"
+        "biểu đồ gồm các cột liền nhau dùng để biểu diễn bảng tần số tương đối ghép nhóm",
+        "biểu đồ gồm các cột dùng để biểu diễn bảng tần số",
+        "biểu đồ gồm các cột liền nhau dùng để biểu diễn bảng tần số tương đối",
+        "biểu đồ gồm các cột dùng để biểu diễn bảng tần số tương đối ghép nhóm"
       ],
-      "explain": "\n            Các giá trị số giờ học trên 12 là: <br><br>\n            15, 16, 13, 15. <br><br>\n            Tần số là 4. <br><br>\n        "
+      "explain": "Biểu đồ tần số tương đối ghép nhóm dạng cột là biểu đồ gồm các cột liền nhau dùng để biểu diễn bảng tần số tương đối ghép nhóm."
     },
     {
-      "question": "\n            Một cuộc khảo sát được thực hiện trong một khu vực, ghi nhận thời gian đi làm trung bình của mọi người là: <br><br>\n            30 phút, 45 phút, 40 phút, 50 phút, 60 phút, 55 phút, 35 phút. <br><br>\n            Hãy xác định số lượng người mất hơn 45 phút để đi làm.\n        ",
+      "question": "Công thức tính giá trị đại diện của nhóm là",
       "answers": [
-        "3",
-        "2",
-        "4",
-        "1"
+        "x_i = (a_i + a_i + 1)/(2)",
+        "x_i = a_i + 1-a_i",
+        "x_i = a_i + 1 + a_i",
+        "x_i = (a_i-a_i + 1)/(2)"
       ],
-      "explain": "\n            Các giá trị thời gian đi làm hơn 45 phút là: <br><br>\n            50 phút, 60 phút, 55 phút. <br><br>\n            Tần số là 3. <br><br>\n        "
+      "explain": "Công thức tính giá trị đại diện của nhóm là: x_i = (a_i + a_i + 1)/(2). với i = 1,2,.,k."
+    },
+    {
+      "question": "Trục ngang của biểu đồ tần số tương đối ghép nhóm dạng cột xác định",
+      "answers": [
+        "các nhóm số liệu cần biểu diễn",
+        "tần số tương đối của nhóm số liệu",
+        "đơn vị độ dài phù hợp với các tần số tương đối",
+        "tiêu đề cho biểu đồ"
+      ],
+      "explain": "Trục ngang của biểu đồ tần số tương đối ghép nhóm dạng cột xác định các nhóm số liệu cần biểu diễn."
+    },
+    {
+      "question": "Trục ngang của biểu đồ tần số tương đối ghép nhóm dạng đoạn thẳng dùng để",
+      "answers": [
+        "biểu diễn các giá trị đại diện cho các nhóm số liệu",
+        "thể hiện tần số tương đối",
+        "biểu diễn các nhóm số liệu",
+        "tiêu đề cho biểu đồ"
+      ],
+      "explain": "Trục ngang của biểu đồ tần số tương đối ghép nhóm dạng đoạn thẳng dùng để biểu diễn các giá trị đại diện cho các nhóm số liệu. II. Thông hiểu"
+    },
+    {
+      "question": "Bạn Hà ghi lại cự li nhảy xa của các bạn trong câu lạc bộ thể thao ở bảng tần số ghép nhóm sau (đơn vị: mét): Trong bảng tần số ghép nhóm, có bao nhiêu nhóm số liệu?",
+      "answers": [
+        "4 nhóm",
+        "3 nhóm",
+        "5 nhóm",
+        "8 nhóm"
+      ],
+      "explain": "Quan sát bảng tần số ghép nhóm, ta thấy có 4 nhóm số liệu là:"
     }
   ],
   "24-2": [
     {
-      "question": "\n            Một lớp học có 40 học sinh với các sở thích khác nhau: 10 học sinh thích chơi thể thao, 15 học sinh thích đọc sách, và 15 học sinh thích chơi game. Tính tần số phần trăm của các sở thích.\n        ",
+      "question": "Khối lượng (đơn vị: gam) của 32 củ khoai tây thu được được ghi lại trong bảng tần số tương đối ghép nhóm sau: Một củ khoai tây có khối lượng 86 gam. Vậy củ khoai tây đó nằm ở nhóm số liệu nào?",
       "answers": [
-        "Tần số thể thao: 25%, sách: 37.5%, game: 37.5%",
-        "Tần số thể thao: 20%, sách: 40%, game: 40%",
-        "Tần số thể thao: 30%, sách: 40%, game: 30%",
-        "Tần số thể thao: 35%, sách: 45%, game: 20%"
+        "[80; 90)",
+        "[70; 80)",
+        "[90; 100)",
+        "[100; 110)"
       ],
-      "explain": "\n            Tổng số học sinh: 40. <br><br>\n            Bảng tần số:<br>\n            | Sở thích   | Tần số | Tần số phần trăm |<br>\n            |------------|--------|------------------|<br>\n            | Thể thao   | 10     | (10/40)*100 = 25% |<br>\n            | Đọc sách   | 15     | (15/40)*100 = 37.5% |<br>\n            | Chơi game  | 15     | (15/40)*100 = 37.5% |<br><br>\n        "
+      "explain": "Vì 86 ∈ [80; 90) nên củ khoai tây đó nằm ở nhóm số liệu [80; 90)",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Bảng tần số tương đối ghép nhóm khối lượng củ khoai tây",
+        "params": {
+          "tag": "Bảng tần số tương đối ghép nhóm khối lượng củ khoai tây",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 110\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\" text-anchor=\"middle\" dominant-baseline=\"central\"><rect x=\"10\" y=\"10\" width=\"150\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"85\" y=\"30\" font-weight=\"bold\" fill=\"#0f172a\">Khối lượng</text><rect x=\"160\" y=\"10\" width=\"95\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"207.5\" y=\"30\" fill=\"#0f172a\">[70;80)</text><rect x=\"255\" y=\"10\" width=\"95\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"302.5\" y=\"30\" fill=\"#0f172a\">[80;90)</text><rect x=\"350\" y=\"10\" width=\"100\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"400\" y=\"30\" fill=\"#0f172a\">[90;100)</text><rect x=\"450\" y=\"10\" width=\"100\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"500\" y=\"30\" fill=\"#0f172a\">[100;110)</text><rect x=\"550\" y=\"10\" width=\"90\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"595\" y=\"30\" fill=\"#0f172a\">[110;120)</text><rect x=\"10\" y=\"50\" width=\"150\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"85\" y=\"70\" font-weight=\"bold\" fill=\"#0f172a\">Tần số tương đối</text><rect x=\"160\" y=\"50\" width=\"95\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"207.5\" y=\"70\" fill=\"#0f172a\">6,25%</text><rect x=\"255\" y=\"50\" width=\"95\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"302.5\" y=\"70\" fill=\"#0f172a\">18,75%</text><rect x=\"350\" y=\"50\" width=\"100\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"400\" y=\"70\" fill=\"#0f172a\">37,5%</text><rect x=\"450\" y=\"50\" width=\"100\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"500\" y=\"70\" fill=\"#0f172a\">25%</text><rect x=\"550\" y=\"50\" width=\"90\" height=\"40\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"595\" y=\"70\" fill=\"#0f172a\">12,5%</text></g></svg>"
+        }
+      }
     },
     {
-      "question": "\n            Trong một cuộc khảo sát về thói quen ăn uống của học sinh, có 50 học sinh tham gia, trong đó: 15 học sinh ăn chay, 20 học sinh ăn mặn, và 15 học sinh ăn cả chay và mặn. Tính tỷ lệ học sinh ăn chay.\n        ",
+      "question": "Giáo viên chủ nhiệm lớp 9A đã thống kê lại số buổi nghỉ học của các học sinh trong một năm học như sau: Giá trị đại diện của nhóm [8; 12) là",
       "answers": [
-        "30%",
-        "40%",
-        "50%",
-        "25%"
+        "6,5",
+        "10",
+        "12",
+        "13"
       ],
-      "explain": "\n            Tổng số học sinh tham gia khảo sát là 50. <br><br>\n            Bảng tần số:<br>\n            | Thói quen ăn uống  | Tần số | Tần số phần trăm |<br>\n            |---------------------|--------|------------------|<br>\n            | Ăn chay             | 15     | (15/50)*100 = 30% |<br>\n            | Ăn mặn              | 20     | (20/50)*100 = 40% |<br>\n            | Ăn cả chay và mặn   | 15     | (15/50)*100 = 30% |<br><br>\n        "
+      "explain": "Giá trị đại diện của nhóm [8; 12) là: x₃ = (8 + 12)/(2) = 10. Do đó giá trị đại diện của nhóm [8; 12) là 10.",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Bảng thống kê số buổi nghỉ học",
+        "params": {
+          "tag": "Bảng thống kê số buổi nghỉ học",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 120\"><rect width=\"100%\" height=\"100%\" rx=\"4\" fill=\"#ffffff\"/><rect x=\"10\" y=\"10\" width=\"500\" height=\"100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"210\" y1=\"10\" x2=\"210\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"285\" y1=\"10\" x2=\"285\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"360\" y1=\"35\" x2=\"360\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"435\" y1=\"35\" x2=\"435\" y2=\"110\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"60\" x2=\"510\" y2=\"60\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"285\" y1=\"35\" x2=\"510\" y2=\"35\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><text x=\"110\" y=\"38\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Số buổi nghỉ học</text><text x=\"110\" y=\"88\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-weight=\"bold\" fill=\"#0f172a\" text-anchor=\"middle\">Số lượt học sinh nghỉ học</text><text x=\"247.5\" y=\"27\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">[0;4)</text><text x=\"322.5\" y=\"27\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">[4;8)</text><text x=\"397.5\" y=\"27\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">[8;12)</text><text x=\"472.5\" y=\"27\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">[12;16)</text><text x=\"247.5\" y=\"88\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">8</text><text x=\"322.5\" y=\"88\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">12</text><text x=\"397.5\" y=\"88\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">13</text><text x=\"472.5\" y=\"88\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">7</text></svg>"
+        }
+      }
     },
     {
-      "question": "\n            Một công ty tiến hành khảo sát độ tuổi của 50 nhân viên. Kết quả như sau: 10 nhân viên từ 20 đến 30 tuổi, 15 nhân viên từ 30 đến 40 tuổi, 25 nhân viên từ 40 đến 50 tuổi. Tính tần số phần trăm của từng nhóm độ tuổi.\n        ",
+      "question": "Trong một kỳ thi học sinh giỏi Toán (thang điểm 20) của 50 học sinh, kết quả được cho bởi biểu đồ sau: Tần số của nhóm thí sinh có điểm thi thấp nhất là",
       "answers": [
-        "20-30 tuổi: 20%, 30-40 tuổi: 30%, 40-50 tuổi: 50%",
-        "20-30 tuổi: 10%, 30-40 tuổi: 25%, 40-50 tuổi: 65%",
-        "20-30 tuổi: 30%, 30-40 tuổi: 40%, 40-50 tuổi: 30%",
-        "20-30 tuổi: 25%, 30-40 tuổi: 25%, 40-50 tuổi: 50%"
+        "3",
+        "1",
+        "5",
+        "18"
       ],
-      "explain": "\n            Tổng số nhân viên khảo sát là 50. <br><br>\n            Bảng tần số:<br>\n            | Độ tuổi    | Tần số | Tần số phần trăm |<br>\n            |------------|--------|------------------|<br>\n            | 20-30 tuổi | 10     | (10/50)*100 = 20% |<br>\n            | 30-40 tuổi | 15     | (15/50)*100 = 30% |<br>\n            | 40-50 tuổi | 25     | (25/50)*100 = 50% |<br><br>\n        "
+      "explain": "Quan sát biểu đồ, ta thấy nhóm thí sinh có điểm thi thấp nhất là [8; 10) có tần số là 3. III. Vận dụng"
+    },
+    {
+      "question": "Bảng sau ghi lại thời gian một bác sĩ khám cho một số bệnh nhân (đơn vị: phút): Thời gian bác sĩ khám cho bệnh nhân chủ yếu là",
+      "answers": [
+        "Từ 5 đến dưới 6,5 phút hoặc từ 6,5 đến dưới 8 phút",
+        "Từ 5 đến dưới 6,5 phút",
+        "Từ 6,5 đến dưới 8 phút",
+        "Từ 5 đến dưới 8 phút"
+      ],
+      "explain": "Quan sát bảng tần số ghép nhóm, ta thấy thời gian bác sĩ khám cho bệnh nhân chủ yếu trong khoảng từ 5 đến dưới 6,5 phút (với tần số là 6 bệnh nhân) hoặc từ 6,5 đến dưới 8 phút (với tần số là 6 bệnh nhân).",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Bảng thời gian khám bệnh",
+        "params": {
+          "tag": "Bảng thời gian khám bệnh",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 140\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#000000\" text-anchor=\"middle\" dominant-baseline=\"central\"><rect x=\"20\" y=\"20\" width=\"120\" height=\"45\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.5\"/><text x=\"80\" y=\"42\" font-weight=\"bold\">Thời gian</text><rect x=\"140\" y=\"20\" width=\"100\" height=\"45\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.5\"/><text x=\"190\" y=\"42\">[5;6,5)</text><rect x=\"240\" y=\"20\" width=\"100\" height=\"45\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.5\"/><text x=\"290\" y=\"42\">[6,5;8)</text><rect x=\"340\" y=\"20\" width=\"100\" height=\"45\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.5\"/><text x=\"390\" y=\"42\">[8;9,5)</text><rect x=\"440\" y=\"20\" width=\"100\" height=\"45\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.5\"/><text x=\"490\" y=\"42\">[9,5;11)</text><rect x=\"540\" y=\"20\" width=\"90\" height=\"45\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.5\"/><text x=\"585\" y=\"42\">[11;12,5)</text><rect x=\"20\" y=\"65\" width=\"120\" height=\"45\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.5\"/><text x=\"80\" y=\"87\" font-weight=\"bold\">Tần số</text><rect x=\"140\" y=\"65\" width=\"100\" height=\"45\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.5\"/><text x=\"190\" y=\"87\">6</text><rect x=\"240\" y=\"65\" width=\"100\" height=\"45\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.5\"/><text x=\"290\" y=\"87\">6</text><rect x=\"340\" y=\"65\" width=\"100\" height=\"45\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.5\"/><text x=\"390\" y=\"87\">4</text><rect x=\"440\" y=\"65\" width=\"100\" height=\"45\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.5\"/><text x=\"490\" y=\"87\">1</text><rect x=\"540\" y=\"65\" width=\"90\" height=\"45\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.5\"/><text x=\"585\" y=\"87\">3</text></g></svg>"
+        }
+      }
+    },
+    {
+      "question": "Số tiền (đơn vị: triệu đồng) chi tiêu cho tiền học phí trong một tháng của 20 hộ gia đình được thống kê ở biểu đồ sau: Số tiền chi tiêu cho tiền học phí trong một tháng từ 1 đến dưới 2 triệu đồng chiếm bao nhiêu phần trăm?",
+      "answers": [
+        "23,3",
+        "23,4",
+        "23,2",
+        "23,5"
+      ],
+      "explain": "Quan sát biểu đồ, ta thấy giá trị đại diện cho nhóm [1; 2) là 1,5 có tần số tương đối là 23,3%. Do đó số tiền chi tiêu cho tiền học phí trong một tháng từ 1 đến dưới 2 triệu đồng chiếm 23,3%.",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Biểu đồ tần số tương đối chi tiêu học phí",
+        "params": {
+          "tag": "Biểu đồ tần số tương đối chi tiêu học phí",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\">\n  <rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/>\n  <text x=\"300\" y=\"28\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#000000\">Chi tiêu tiền học phí trong một tháng</text>\n  \n  <!-- Grid lines -->\n  <line x1=\"80\" y1=\"55\" x2=\"520\" y2=\"55\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"80\" y1=\"85\" x2=\"520\" y2=\"85\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"80\" y1=\"115\" x2=\"520\" y2=\"115\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"80\" y1=\"145\" x2=\"520\" y2=\"145\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"80\" y1=\"175\" x2=\"520\" y2=\"175\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"80\" y1=\"205\" x2=\"520\" y2=\"205\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  <line x1=\"80\" y1=\"235\" x2=\"520\" y2=\"235\" stroke=\"#e2e8f0\" stroke-width=\"1\"/>\n  \n  <!-- Y Axis -->\n  <line x1=\"80\" y1=\"55\" x2=\"80\" y2=\"235\" stroke=\"#000000\" stroke-width=\"1.5\"/>\n  <polygon points=\"80,45 76,55 84,55\" fill=\"#000000\"/>\n  \n  <!-- X Axis -->\n  <line x1=\"80\" y1=\"235\" x2=\"540\" y2=\"235\" stroke=\"#000000\" stroke-width=\"1.5\"/>\n  <polygon points=\"550,235 540,231 540,239\" fill=\"#000000\"/>\n  \n  <!-- Y Labels -->\n  <text x=\"68\" y=\"239\" font-family=\"Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000000\">0%</text>\n  <text x=\"68\" y=\"209\" font-family=\"Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000000\">5%</text>\n  <text x=\"68\" y=\"179\" font-family=\"Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000000\">10%</text>\n  <text x=\"68\" y=\"149\" font-family=\"Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000000\">15%</text>\n  <text x=\"68\" y=\"119\" font-family=\"Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000000\">20%</text>\n  <text x=\"68\" y=\"89\" font-family=\"Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000000\">25%</text>\n  <text x=\"68\" y=\"59\" font-family=\"Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000000\">30%</text>\n  <text x=\"68\" y=\"35\" font-family=\"Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000000\">35%</text>\n  <text x=\"68\" y=\"15\" font-family=\"Arial, sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#000000\">40%</text>\n  \n  <!-- Axis Title Y -->\n  <text x=\"30\" y=\"145\" font-family=\"Arial, sans-serif\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" transform=\"rotate(-90, 30, 145)\" fill=\"#000000\">Tần số tương đối (%)</text>\n  \n  <!-- Axis Title X -->\n  <text x=\"310\" y=\"305\" font-family=\"Arial, sans-serif\" font-size=\"13\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#000000\">Số tiền (triệu đồng)</text>\n  \n  <!-- X Labels -->\n  <text x=\"160\" y=\"260\" font-family=\"Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000000\">0.5</text>\n  <text x=\"270\" y=\"260\" font-family=\"Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000000\">1.5</text>\n  <text x=\"380\" y=\"260\" font-family=\"Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000000\">2.5</text>\n  <text x=\"490\" y=\"260\" font-family=\"Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000000\">3.5</text>\n  \n  <!-- Dashed lines -->\n  <line x1=\"160\" y1=\"235\" x2=\"160\" y2=\"149\" stroke=\"#000000\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n  <line x1=\"270\" y1=\"235\" x2=\"270\" y2=\"115\" stroke=\"#000000\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n  <line x1=\"380\" y1=\"235\" x2=\"380\" y2=\"103\" stroke=\"#000000\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n  <line x1=\"490\" y1=\"235\" x2=\"490\" y2=\"49\" stroke=\"#000000\" stroke-width=\"1\" stroke-dasharray=\"3,3\"/>\n  \n  <!-- Graph line and points -->\n  <polyline points=\"160,149 270,115 380,103 490,49\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  \n  <!-- Data points (diamonds) -->\n  <polygon points=\"160,141 168,149 160,157 152,149\" fill=\"#2563eb\"/>\n  <polygon points=\"270,107 278,115 270,123 262,115\" fill=\"#2563eb\"/>\n  <polygon points=\"380,95 388,103 380,111 372,103\" fill=\"#2563eb\"/>\n  <polygon points=\"490,41 498,49 490,57 482,49\" fill=\"#2563eb\"/>\n  \n  <!-- Data labels -->\n  <text x=\"160\" y=\"132\" font-family=\"Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000000\">15%</text>\n  <text x=\"270\" y=\"98\" font-family=\"Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000000\">23.3%</text>\n  <text x=\"380\" y=\"86\" font-family=\"Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000000\">26%</text>\n  <text x=\"490\" y=\"32\" font-family=\"Arial, sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000000\">35.7%</text>\n</svg>"
+        }
+      }
+    },
+    {
+      "question": "Điểm thi giữa kì môn Tiếng Anh lớp 9A biểu diễn bởi biểu đồ sau. Biết rằng số học sinh có điểm thuộc nhóm [5,5; 7) là 5 học sinh. Tổng số học sinh lớp 9A là bao nhiêu?",
+      "answers": [
+        "40",
+        "41",
+        "39",
+        "42"
+      ],
+      "explain": "Gọi n là số học sinh của lớp 9A. Theo đề, ta có số học sinh có điểm thuộc nhóm [5,5; 7) là 5 học sinh. Suy ra m₂ = 5. Quan sát biểu đồ, ta thấy nhóm [5,5; 7) có tần số tương đối là 12,5%. Tức là, f₂ = 12,5%. Do đó n = 5:12,5% = 40. Vậy lớp 9A có tất cả 40 học sinh. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 23: Bảng tần số tương đối và biểu đồ tần số tương đối Trắc nghiệm tổng hợp Toán 9 Chương 7 Trắc nghiệm Toán 9 Bài 25: Phép thử ngẫu nhiên và không gian mẫu Trắc nghiệm Toán 9 Bài 26: Xác suất của biến cố liên quan tới phép thử Trắc nghiệm tổng hợp Toán 9 Chương 8 Trắc nghiệm Toán 9 Bài 27: Góc nội tiếp Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Biểu đồ điểm thi môn Tiếng Anh lớp 9A",
+        "params": {
+          "tag": "Biểu đồ điểm thi môn Tiếng Anh lớp 9A",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 350\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><text x=\"250\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"bold\" fill=\"#000000\">Điểm thi giữa kì môn Tiếng Anh lớp 9A</text><line x1=\"70\" y1=\"270\" x2=\"450\" y2=\"270\" stroke=\"#000000\" stroke-width=\"1.5\" marker-end=\"url(#arrow)\"/><line x1=\"70\" y1=\"270\" x2=\"70\" y2=\"60\" stroke=\"#000000\" stroke-width=\"1.5\" marker-end=\"url(#arrow)\"/><defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"#000000\"/></marker></defs><line x1=\"70\" y1=\"230\" x2=\"440\" y2=\"230\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"70\" y1=\"190\" x2=\"440\" y2=\"190\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"70\" y1=\"150\" x2=\"440\" y2=\"150\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"70\" y1=\"110\" x2=\"440\" y2=\"110\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"70\" y1=\"70\" x2=\"440\" y2=\"70\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"55\" y=\"274\" font-family=\"Arial\" font-size=\"12\" fill=\"#000000\">0%</text><text x=\"50\" y=\"234\" font-family=\"Arial\" font-size=\"12\" fill=\"#000000\">10%</text><text x=\"50\" y=\"194\" font-family=\"Arial\" font-size=\"12\" fill=\"#000000\">20%</text><text x=\"50\" y=\"154\" font-family=\"Arial\" font-size=\"12\" fill=\"#000000\">30%</text><text x=\"50\" y=\"114\" font-family=\"Arial\" font-size=\"12\" fill=\"#000000\">40%</text><text x=\"50\" y=\"74\" font-family=\"Arial\" font-size=\"12\" fill=\"#000000\">60%</text><text x=\"420\" y=\"300\" font-family=\"Arial\" font-size=\"14\" font-weight=\"bold\" fill=\"#000000\">Điểm</text><text x=\"30\" y=\"160\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#000000\" transform=\"rotate(-90 30 160)\">Tần số tương đối (%)</text><rect x=\"70\" y=\"220\" width=\"65\" height=\"50\" fill=\"#0080cc\" stroke=\"#d4af37\" stroke-width=\"1.5\"/><text x=\"93\" y=\"208\" font-family=\"Arial\" font-size=\"13\" fill=\"#000000\">12.5%</text><rect x=\"135\" y=\"220\" width=\"65\" height=\"50\" fill=\"#0080cc\" stroke=\"#d4af37\" stroke-width=\"1.5\"/><text x=\"158\" y=\"208\" font-family=\"Arial\" font-size=\"13\" fill=\"#000000\">12.5%</text><rect x=\"200\" y=\"90\" width=\"85\" height=\"180\" fill=\"#0080cc\" stroke=\"#d4af37\" stroke-width=\"1.5\"/><text x=\"232\" y=\"78\" font-family=\"Arial\" font-size=\"13\" fill=\"#000000\">50%</text><rect x=\"285\" y=\"170\" width=\"95\" height=\"100\" fill=\"#0080cc\" stroke=\"#d4af37\" stroke-width=\"1.5\"/><text x=\"320\" y=\"158\" font-family=\"Arial\" font-size=\"13\" fill=\"#000000\">25%</text><text x=\"70\" y=\"290\" font-family=\"Arial\" font-size=\"12\" fill=\"#000000\">4</text><text x=\"135\" y=\"290\" font-family=\"Arial\" font-size=\"12\" fill=\"#000000\">5.5</text><text x=\"200\" y=\"290\" font-family=\"Arial\" font-size=\"12\" fill=\"#000000\">7</text><text x=\"285\" y=\"290\" font-family=\"Arial\" font-size=\"12\" fill=\"#000000\">8.5</text><text x=\"380\" y=\"290\" font-family=\"Arial\" font-size=\"12\" fill=\"#000000\">10</text></svg>"
+        }
+      }
     }
   ],
   "25-1": [
     {
-      "question": "\n            Màu hạt của đậu Hà Lan có hai kiểu hình: màu vàng và màu xanh, có hai gene ứng với hai kiểu hình này allele trội A và allele lặn a. Hình dạng hạt của đậu Hà Lan có hai kiểu hình: hạt trơn và hạt nhăn, có hai gene ứng với hai kiểu hình này allele trội B và allele lặn b.<br><br>\n            Khi cho lai hai cây đậu Hà Lan, cây con lấy ngẫu nhiên một gene từ cây bố và một gene từ cây mẹ để hình thành một cặp gene. Phép thử là cho lai hai cây đậu Hà Lan, trong đó cây bố có kiểu gene là (AA, Bb), cây mẹ có kiểu gene là (Aa, Bb).<br><br>\n            Gợi ý: Về kiểu gene, có hai kiểu gene ứng với màu hạt của cây con là AA; Aa.<br>\n            Có bốn kiểu gene ứng với hình dạng hạt của cây con là BB; Bb; bB; bb.<br><br>\n            Hãy mô tả không gian mẫu của phép thử trên. Không gian mẫu có bao nhiêu phần tử?\n        ",
+      "question": "Phát biểu đúng nhất trong các phát biểu sau là",
       "answers": [
-        "8 phần tử",
-        "4 phần tử",
-        "6 phần tử",
-        "16 phần tử"
+        "Tập hợp tất cả các kết quả có thể xảy ra của một phép thử được gọi là không gian mẫu của phép thử đó",
+        "Tập hợp tất cả các kết quả không thể xảy ra của một phép thử được gọi là không gian mẫu của phép thử đó",
+        "Tập hợp các kết quả có thể xảy ra của một phép thử với khả năng xuất hiện như nhau được gọi là không gian mẫu của phép thử đó",
+        "Tập hợp tất cả các kết quả không thể xảy ra của một phép thử với khả năng xuất hiện như nhau được gọi là không gian mẫu của phép thử đó"
       ],
-      "explain": "\n            Để mô tả không gian mẫu, ta cần xét tất cả các sự kết hợp có thể xảy ra giữa các allele từ cây bố và cây mẹ.<br><br>\n            - Cây bố có kiểu gene (AA, Bb), tức là cây bố chỉ có thể truyền AA cho màu hạt và BB hoặc Bb cho hình dạng hạt.<br>\n            - Cây mẹ có kiểu gene (Aa, Bb), tức là cây mẹ có thể truyền AA hoặc Aa cho màu hạt và BB, Bb, bB, bb cho hình dạng hạt.<br><br>\n            Kết hợp các allele từ cây bố và cây mẹ, ta có 8 sự kết hợp khác nhau:<br>\n            | Màu hạt | Hình dạng hạt |<br>\n            |----------|---------------|<br>\n            | AA       | BB            |<br>\n            | AA       | Bb            |<br>\n            | AA       | bB            |<br>\n            | AA       | bb            |<br>\n            | Aa       | BB            |<br>\n            | Aa       | Bb            |<br>\n            | Aa       | bB            |<br>\n            | Aa       | bb            |<br><br>\n            Vậy không gian mẫu có 8 phần tử.\n        "
+      "explain": "Tập hợp các kết quả có thể xảy ra của một phép thử được gọi là không gian mẫu của phép thử đó."
+    },
+    {
+      "question": "Ký hiệu không gian mẫu của phép thử là",
+      "answers": [
+        "Ω",
+        "α",
+        "β",
+        "℧"
+      ],
+      "explain": "Không gian mẫu của phép thử được ký hiệu là Ω."
+    },
+    {
+      "question": "Trong các thí nghiệm sau, thí nghiệm nào không phải là phép thử ngẫu nhiên?",
+      "answers": [
+        "Bỏ hai viên bi xanh và ba viên bi đỏ trong một chiếc hộp, sau đó lấy từng viên một để đếm xem có tất cả bao nhiêu viên bi",
+        "Gieo đồng xu xem đồng xu đó xuất hiện mặt ngửa hay mặt sấp",
+        "Gieo hai đồng xu và xem có mấy đồng tiền lật ngửa",
+        "Chọn bất kì 1 học sinh trong lớp và xem là nam hay nữ"
+      ],
+      "explain": "Theo định nghĩa, ta có phép thử ngẫu nhiên là những phép thử mà ta không thể đoán trước kết quả của nó, mặc dù đã biết được tập hợp tất cả các kết quả của phép thử đó.không phải là phép thử vì ta biết chắc chắn kết quả chỉ có thể là một số cụ thể số bi xanh và số bi đỏ."
+    },
+    {
+      "question": "Gieo một con xúc xắc cân đối và đồng chất. Không gian mẫu của phép thử có số phần tử là",
+      "answers": [
+        "6",
+        "3",
+        "4",
+        "5"
+      ],
+      "explain": "Không gian mẫu của phép thử là Vậy không gian mẫu của phép thử có 6 phần tử."
+    },
+    {
+      "question": "Bạn An lấy ngẫu nhiên một số tự nhiên có 1 chữ số. Số phần tử của không gian mẫu của phép thử là",
+      "answers": [
+        "10",
+        "4",
+        "8",
+        "9"
+      ],
+      "explain": "Không gian mẫu của phép thử là Vậy không gian mẫu của phép thử có 10 phần tử. II. Thông hiểu"
+    },
+    {
+      "question": "Mỗi đồng xu có 2 mặt sấp (S) và ngửa (N). Gieo ngẫu nhiên 2 đồng xu thì không gian mẫu của phép thử có số phần tử là",
+      "answers": [
+        "4",
+        "2",
+        "6",
+        "10"
+      ],
+      "explain": "Bảng kết quả có thể xảy ra của phép thử gieo 2 đồng xu: Không gian mẫu của phép thử là Vậy không gian mẫu của phép thử có 4 phần tử."
+    },
+    {
+      "question": "Xét phép thử tung con xúc xắc 6 mặt hai lần. Số phần tử của không gian mẫu là",
+      "answers": [
+        "36",
+        "40",
+        "38",
+        "35"
+      ],
+      "explain": "Bảng kết quả có thể xảy ra của phép thử gieo 2 con xúc xắc: Không gian mẫu của phép thử là tập hợp các ô trong bảng. Không gian mẫu của phép thử là Vậy không gian mẫu của phép thử có 36 phần tử."
+    },
+    {
+      "question": "Không gian mẫu của phép thử “Bạn An liệt kê các số có 2 chữ số chia hết cho 5” có bao nhiêu phần tử?",
+      "answers": [
+        "18 phần tử",
+        "17 phần tử",
+        "19 phần tử",
+        "20 phần tử"
+      ],
+      "explain": "Không gian mẫu của phép thử là Kích thước không gian mẫu của phép thử là (95-10)/(5) + 1 = 18 (phần tử). Vậy không gian mẫu của phép thử có 18 phần tử."
+    },
+    {
+      "question": "Một hộp chứa 1 quả bóng màu đỏ, 1 quả bóng màu trắng và 1 quả bóng màu xanh. Lấy ngẫu nhiên một quả bóng trong hộp, ghi lại màu của quả bóng, sau đó lấy tiếp một quả bóng trong hộp rồi lại ghi lại màu quả bóng. Không gian mẫu của phép thử có bao nhiêu phần tử?",
+      "answers": [
+        "6 phần tử",
+        "3 phần tử",
+        "9 phần tử",
+        "12 phần tử"
+      ],
+      "explain": "Ta liệt kê được tất cả các kết quả có thể của phép thử bằng cách lập bảng sau: Vì màu của quả bóng trong hai lần lấy ra không trùng nhau nên các kết quả bị gạch đi trong bảng không thuộc không gian mẫu của phép thử. Không gian mẫu của phép thử có 6 phần tử gồm các ô không bị gạch trong bảng."
+    },
+    {
+      "question": "Một hộp có 15 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1,2,3,...,15; hai thẻ khác nhau thì ghi hai số khác nhau. Xét phép thử „Rút ngẫu nhiên một thẻ trong hộp“. Không gian mẫu của phép thử đó là",
+      "answers": [
+        "A. Ω = {1; 2; 3; 4; 5; 6; 7; 8; 9; 10; 11; 12; 13; 14; 15}.",
+        "B. Ω = {1; 2; 3; 4; 5; 7; 8; 9; 10; 11; 12; 13}.",
+        "C. Ω = {1; 2; 3; 4; 5; 6; 7; 8; 9; 11; 12; 15}.",
+        "D. Ω = {0; 1; 2; 3; 4; 5; 6; 7; 8; 9; 10; 11; 12; 13; 14; 15}."
+      ],
+      "explain": "Không gian mẫu của phép thử đó là III. Vận dụng",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Cac phuong an khong gian mau",
+        "params": {
+          "tag": "Cac phuong an khong gian mau",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 220\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><text x=\"20\" y=\"35\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"14\">A. Ω = {1; 2; 3; 4; 5; 6; 7; 8; 9; 10; 11; 12; 13; 14; 15} .</text><text x=\"20\" y=\"85\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"14\">B. Ω = {1; 2; 3; 4; 5; 7; 8; 9; 10; 11; 12; 13} .</text><text x=\"20\" y=\"135\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"14\">C. Ω = {1; 2; 3; 4; 5; 6; 7; 8; 9; 11; 12; 15} .</text><text x=\"20\" y=\"185\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"14\">D. Ω = {0; 1; 2; 3; 4; 5; 6; 7; 8; 9; 10; 11; 12; 13; 14; 15} .</text></svg>"
+        }
+      }
+    },
+    {
+      "question": "Gieo một đồng xu 3 lần. Không gian mẫu của phép thử ngẫu nhiên này gồm bao nhiêu phần tử?",
+      "answers": [
+        "8",
+        "9",
+        "7",
+        "10"
+      ],
+      "explain": "Bảng kết quả có thể xảy ra của phép thử gieo một đồng xu trong 2 lần: Bảng kết quả có thể xảy ra của phép thử gieo 3 đồng xu: Vậy không gian mẫu của phép thử là {NNN; SSS; NNS; SSN; NSN; SNS; NSS; SNN}. Do đó, không gian mẫu của phép thử gồm 8 phần tử."
     }
   ],
   "26-1": [
     {
-      "question": "\n            Chọn ngẫu nhiên một gia đình có hai con. Giả thiết rằng biến cố “Sinh con trai” và biến cố “Sinh con gái” là đồng khả năng. Tính xác suất của các biến cố sau:<br><br>\n            A: “Gia đình đó có cả con trai và con gái”;<br>\n            B: “Gia đình đó có con trai”.<br><br>\n            Lời giải:<br>\n            Phép thử là chọn ngẫu nhiên một gia đình có hai con.<br>\n            Kết quả của phép thử là (a, b), trong đó a và b tương ứng là giới tính của người con thứ nhất và người con thứ hai.<br><br>\n            Không gian mẫu của phép thử là Ω = {(Trai, Trai); (Trai, Gái); (Gái, Trai); (Gái, Gái)}.<br><br>\n            Tập Ω có 4 phần tử.<br>\n            a) Có 2 kết quả thuận lợi cho biến cố A là: (Trai, Gái); (Gái, Trai).<br><br>\n            Vậy P(A) = ?\n        ",
+      "question": "Cho phép thử T, xét biến cố E. Kết quả của phép thử T làm cho biến cố E xảy ra được gọi là",
       "answers": [
-        "1/2",
-        "1/4",
-        "1/3",
-        "3/4"
+        "Kết quả thuận lợi cho E",
+        "Kết quả đúng với E",
+        "Kết quả phù hợp với E",
+        "Kết quả của E"
       ],
-      "explain": "\n            Biến cố A là “Gia đình có cả con trai và con gái”. Kết quả thuận lợi là (Trai, Gái) và (Gái, Trai), tức là 2 phần tử.<br><br>\n            Tổng số phần tử trong không gian mẫu là 4. Vì vậy, xác suất P(A) = 2/4 = 1/2.\n        "
+      "explain": "Kết quả của phép thử T làm cho biến cố E xảy ra được gọi là kết quả thuận lợi cho E."
+    },
+    {
+      "question": "Giả sử các kết quả có thể của phép thử T là đồng khả năng xảy ra. Khi đó xác suất của biến cố E có liên quan tới T được ký hiệu là",
+      "answers": [
+        "P(E)",
+        "A(E)",
+        "Q(E)",
+        "n(E)"
+      ],
+      "explain": "Xác suất của biến cố E có liên quan tới T được ký hiệu là P(E)."
+    },
+    {
+      "question": "Trong các phép thử sau, phép thử mà các kết quả không có cùng khả năng xảy ra là",
+      "answers": [
+        "Lấy ngẫu nhiên 1 tấm thẻ từ một hộp chứa 2 tấm thẻ ghi số 5 và 5 tấm thẻ ghi số 2 và xem số của nó",
+        "Gieo một đồng xu cân đối và đồng chất",
+        "Lấy ngẫu nhiên 1 viên bi từ một hộp có 10 viên bi giống nhau được đánh số từ 1 đến 10",
+        "Các kết quả của các phép thử trên đều có cùng khả năng xảy ra"
+      ],
+      "explain": "+ Các kết quả của phép thử A có cùng khả năng xảy ra vì khả năng gieo ra mặt sấp và ngửa là như nhau. + Các kết quả của phép thử B có cùng khả năng xảy ra vì các viên bi giống nhau nên khả năng được lựaủa các viên bi là như nhau. + Các kết quả của phép thử C không cùng khả năng xảy ra vì không thể khẳng định các thẻ lấy ra có cùng khối lượng, kích thước."
+    },
+    {
+      "question": "Xét một phép thử có không gian mẫu Ω và A là một biến cố của phép thử đó. Xác suất của biến cố A là",
+      "answers": [
+        "P(A) = (n(A))/(n(Ω))",
+        "P(A) = (n(Ω))/(n(A))",
+        "P(A) = n(A).n(Ω)",
+        "n(A) = n(Ω)"
+      ],
+      "explain": "Xác suất của biến cố A bằng tỉ số giữa số kết quả thuận lợi cho A và số phần tử của tập hợp Ω. Xác suất của biến cố A bằng P(A) = (n(A))/(n(Ω))."
+    },
+    {
+      "question": "Chọn ngẫu nhiên một số tự nhiên từ 1 đến 10. Xác suất của biến cố A: “Số được chọn là 10” là",
+      "answers": [
+        "1/10",
+        "4/10",
+        "3/10",
+        "2/10"
+      ],
+      "explain": "Không gian mẫu của phép thử là Khả năng đượcủa các số là như nhau nên các kết quả của phép thử có cùng khả năng xảy ra. Có 1 kết quả thuận lợi cho biến cố C là: 10. Vậy xác suất xảy ra biến cố A là P(A) = 1/10. II. Thông hiểu"
+    },
+    {
+      "question": "Một đĩa tròn bằng bìa cứng được chia làm 12 phần bằng nhau và ghi các số 1;2;3;...;12. Chiếc kim được gắn cố định vào trục quay ở tâm của đĩa. Xét phép thử “Quay đĩa tròn một lần”. Xác suất của biến cố D: “Chiếc kim chỉ vào hình quạt ghi số nguyên tố” là:",
+      "answers": [
+        "P(D) = 5/12",
+        "P(D) = 3/12",
+        "P(D) = 7/12",
+        "P(D) = 9/12"
+      ],
+      "explain": "Không gian mẫu của phép thử là Khả năng quay vào các số là như nhau nên các kết quả của phép thử có cùng khả năng xảy ra. Các kết quả thuận lợi cho biến cố D là: 2;3;5;7;11. Vậy xác suất xảy ra biến cố D là P(D) = 5/12."
     }
   ],
   "26-2": [
     {
-      "question": "\n            Một nhóm học sinh đang khảo sát số điểm của mình trong kỳ thi. Hãy tính xác suất để tổng số điểm của hai học sinh trong nhóm này đạt ít nhất 10 điểm.<br><br>\n            Giả sử mỗi học sinh có thể nhận được điểm trong khoảng từ 1 đến 6, tính xác suất để tổng điểm của hai học sinh này ít nhất là 10.\n        ",
+      "question": "Một hộp có 20 viên bi với kích thước và khối lượng như nhau. Bạn Ngân viết lên các viên bi đó các số 1;2;3;...;20; hai viên bi khác nhau thì viết hai số khác nhau. Xét phép thử “Lấy ngẫu nhiên một viên bi trong hộp”. Xác suất của biến cố D: “Số xuất hiện trên viên bi được lấy ra chia 7 dư 1” là",
       "answers": [
-        "1/6",
-        "1/9",
-        "1/36",
-        "1/12"
+        "3/20",
+        "5/20",
+        "7/20",
+        "9/20"
       ],
-      "explain": "\n            Các kết quả thuận lợi là: (4,6), (5,5), (6,4), (5,6), (6,5), (6,6). Tổng cộng có 6 kết quả thuận lợi.<br><br>\n            Tổng số kết quả có thể có là 36, xác suất là 6/36 = 1/6.\n        "
+      "explain": "Không gian mẫu của phép thử là. Không gian mẫu của phép thử có 20 phần tử. Khả năng bạn Ngân lấy các viên bi là như nhau nên các kết quả của phép thử có cùng khả năng xảy ra. Có 3 kết quả thuận lợi là: 1;8;15. Vậy xác suất xảy ra biến cố D là P(D) = 3/20."
     },
     {
-      "question": "\n            Một cặp đồng hồ được thả ngẫu nhiên để đo thời gian. Xác suất tổng thời gian đo của cả hai đồng hồ lớn hơn hoặc bằng 10 giây là bao nhiêu?<br><br>\n            Giả sử mỗi đồng hồ có thể đo được thời gian từ 1 đến 6 giây, bạn cần tính xác suất tổng thời gian đo được ít nhất là 10 giây.\n        ",
+      "question": "Viết ngẫu nhiên một số tự nhiên lớn hơn 499 và nhỏ hơn 1000 Số kết quả có thể xảy ra của phép thử là",
       "answers": [
-        "1/6",
-        "1/9",
-        "1/36",
-        "1/12"
+        "500",
+        "300",
+        "400",
+        "501"
       ],
-      "explain": "\n            Các kết quả thuận lợi là: (4,6), (5,5), (6,4), (5,6), (6,5), (6,6). Tổng cộng có 6 kết quả thuận lợi.<br><br>\n            Vì tổng số kết quả có thể có là 36, xác suất là 6/36 = 1/6.\n        "
+      "explain": "Tập hợp các số tự nhiên lớn hơn 499 và nhỏ hơn Số kết quả có thể xảy ra của phép thử là: (999-500):1 + 1 = 500 (kết quả). Vậy số kết quả có thể xảy ra của phép thử là 500 kết quả."
     },
     {
-      "question": "\n            Trong một trò chơi quay vòng, bạn cần tính xác suất để tổng điểm của hai vòng quay đạt ít nhất là 10 điểm.<br><br>\n            Giả sử mỗi vòng quay có thể mang lại điểm từ 1 đến 6, bạn cần tính xác suất tổng điểm đạt ít nhất 10 điểm.\n        ",
+      "question": "Một hộp có 52 chiếc thẻ cùng loại, mỗi thẻ được ghi một trong các số 1,2,3,...,52; hai thẻ khác nhau thì ghi số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Xác suất các biến cố “Số xuất hiện trên thẻ được rút ra là số lớn hơn 19 và nhỏ hơn 51” là",
       "answers": [
-        "1/6",
-        "1/9",
-        "1/36",
-        "1/12"
+        "31/52",
+        "1/2",
+        "1/3",
+        "37/52"
       ],
-      "explain": "\n            Các kết quả thuận lợi là: (4,6), (5,5), (6,4), (5,6), (6,5), (6,6). Tổng cộng có 6 kết quả thuận lợi.<br><br>\n            Vì tổng số kết quả có thể có là 36, xác suất là 6/36 = 1/6.\n        "
+      "explain": "Không gian mẫu của phép thử là. Không gian mẫu của phép thử có 52 phần tử. Khả năng được rút của các thẻ là như nhau nên các kết quả của phép thử có cùng khả năng xảy ra. Kết quả thuận lợi cho biến cố là những số từ 20 đến 50. Số kết quả thuận lợi cho biến cố là: (50-20):1 + 1 = 31 (kết quả) Vậy xác suất xảy ra biến cố “Số xuất hiện trên thẻ được rút ra là số lớn hơn 19 và nhỏ hơn 51” là 31/52 III. Vận dụng"
+    },
+    {
+      "question": "Gieo một đồng xu cân đối và đồng chất 3 lần. Xác suất để cả ba lần đều xuất hiện mặt sấp là",
+      "answers": [
+        "1/8",
+        "4/8",
+        "2/8",
+        "6/8"
+      ],
+      "explain": "Mỗi đồng xu có thể xuất hiện 2 mặt là S hoặc N. Bảng kết quả có thể xảy ra của phép thử gieo một đồng xu trong 2 lần: Bảng kết quả có thể xảy ra của phép thử gieo 3 đồng xu: Vậy không gian mẫu của phép thử là Khả năng xuất hiện của các mặt là như nhau nên các kết quả của phép thử có cùng khả năng xảy ra. Có 1 kết quả thuận lợi cho biến cố là SSS. Vậy xác suất để cả ba lần đều xuất hiện mặt sấp là:P = 1/16."
+    },
+    {
+      "question": "Nhóm học sinh tình nguyện khối 9 của một trường trung học cơ sở có 6 bạn, trong đó có 3 bạn nam là: Trung (lớp 9A); Quý (lớp 9A); Việt (lớp 9C) và 3 bạn nữ là: An (lớp 9A); Châu (lớp 9B); Hương (lớp 9D). Chọn ngẫu nhiên một bạn trong nhóm đó để tham gia hoạt động tình nguyện của trường. Xác suất của biến cố “Bạn được chọn thuộc lớp 9A” bằng bao nhiêu? (Kết quả ghi dưới dạng số thập phân)",
+      "answers": [
+        "0,5",
+        "0,6",
+        "0,4",
+        "0,7"
+      ],
+      "explain": "Các kết quả có thể xảy ra là: Trung, Quý, Việt, An, Châu, Hương. Có 6 kết quả có thể xảy ra. Khả năng đượcủa các bạn là như nhau nên các kết quả của phép thử có cùng khả năng xảy ra. Có 3 kết quả thuận lợi cho biến cố là: Trung, Quý, An. Vậy xác suất xảy ra biến cố “Bạn được chọn thuộc lớp 9A” là P = 3/6 = 1/2 = 0,5."
+    },
+    {
+      "question": "Một lô hàng có 1000 sản phẩm, trong đó có 50 sản phẩm không đạt yêu cầu. Lấy ngẫu nhiên từ lô hàng đó 1 sản phẩm. Xác suất để sản phẩm lấy ra là sản phẩm tốt bằng bao nhiêu? (Kết quả ghi dưới dạng số thập phân)",
+      "answers": [
+        "0,95",
+        "1,05",
+        "0,85",
+        "1,15"
+      ],
+      "explain": "Số kết quả có thể xảy ra khi lấy 1 sản phẩm bất kỳ là 1000 kết quả. Số sản phẩm tốt là 1000 - 50 = 950 (sản phẩm). Suy ra có 950 kết quả thuận lợi cho biến cố. Vậy xác suất xảy ra biến cố là P = (950)/(1000) = 0,95. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 25: Phép thử ngẫu nhiên và không gian mẫu Trắc nghiệm tổng hợp Toán 9 Chương 8 Trắc nghiệm Toán 9 Bài 27: Góc nội tiếp Trắc nghiệm Toán 9 Bài 28: Đường tròn ngoại tiếp và đường tròn nội tiếp của một tam giác Trắc nghiệm Toán 9 Bài 29: Tứ giác nội tiếp Trắc nghiệm Toán 9 Bài 30: Đa giác đều Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
     }
   ],
   "27-1": [
     {
-      "question": "Cho đường tròn (O) với số đo góc ở tâm ghi trực tiếp trên hình vẽ bên. Số đo góc nội tiếp ∠ACB bằng:",
+      "question": "Góc nội tiếp nhỏ hơn hoặc bằng 90° có số đo",
       "answers": [
-        "55°",
-        "110°",
-        "35°",
-        "70°"
+        "bằng nửa số đo góc ở tâm cùng chắn một cung",
+        "bằng số đo của góc ở tâm cùng chắn một cung",
+        "bằng số đo cung bị chắn",
+        "bằng nửa số đo cung lớn"
       ],
-      "explain": "Góc ở tâm ∠AOB = 110° ⇒ góc nội tiếp cùng chắn cung AB bằng 110°/2 = 55°.",
+      "explain": "Trong một đường tròn, góc nội tiếp nhỏ hơn hoặc bằng 90° có số đo bằng nửa số đo góc ở tâm cùng chắn một cung."
+    },
+    {
+      "question": "Góc nội tiếp chắn nửa đường tròn có số đo bằng",
+      "answers": [
+        "90°",
+        "45°",
+        "60°",
+        "120°"
+      ],
+      "explain": "Góc nội tiếp chắn nửa đường tròn có số đo bằng 90°."
+    },
+    {
+      "question": "Trong các hình dưới đây, hình biểu diễn góc nội tiếp là",
+      "answers": [
+        "Hình 2",
+        "Hình 1",
+        "Hình 3",
+        "Hình 4"
+      ],
+      "explain": "Góc nội tiếp là góc có đỉnh nằm ở trên đường tròn, hai cạnh chứa hai dây cùng của đường tròn đó. Góc BCA(^) trên Hình 2 có đỉnh là điểm C nằm trên đường tròn, hai cạnh AB,AC là hai dây cung của đường tròn nên là góc nội tiếp.",
       "figure": {
-        "type": "circle_angle_chord",
+        "type": "vietjack_svg",
+        "caption": "Bốn hình tròn với các góc tạo bởi các điểm trên đường tròn",
         "params": {
-          "mode": "central",
-          "central": 110,
-          "lblC": "?",
-          "tag": "Góc ở tâm & Góc nội tiếp"
+          "tag": "Bốn hình tròn với các góc tạo bởi các điểm trên đường tròn",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 450\">\n  <rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/>\n  \n  <!-- Hình 1 -->\n  <g transform=\"translate(120, 105)\">\n    <circle cx=\"0\" cy=\"0\" r=\"85\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.5\"/>\n    <circle cx=\"0\" cy=\"0\" r=\"2\" fill=\"#000000\"/>\n    <text x=\"-15\" y=\"15\" font-family=\"Arial, sans-serif\" font-size=\"14\">O</text>\n    <!-- Điểm A, B -->\n    <circle cx=\"75\" cy=\"20\" r=\"2\" fill=\"#000000\"/>\n    <circle cx=\"35\" cy=\"-78\" r=\"2\" fill=\"#000000\"/>\n    <text x=\"85\" y=\"23\" font-family=\"Arial, sans-serif\" font-size=\"14\">A</text>\n    <text x=\"48\" y=\"-75\" font-family=\"Arial, sans-serif\" font-size=\"14\">B</text>\n    <!-- Cạnh -->\n    <line x1=\"0\" y1=\"0\" x2=\"75\" y2=\"20\" stroke=\"#000000\" stroke-width=\"1.2\"/>\n    <line x1=\"0\" y1=\"0\" x2=\"35\" y2=\"-78\" stroke=\"#000000\" stroke-width=\"1.2\"/>\n    <!-- Góc -->\n    <path d=\"M 25 6.6 A 26 26 0 0 1 14.5 -25.6\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\"/>\n    <text x=\"165\" y=\"90\" font-family=\"Arial, sans-serif\" font-style=\"italic\" font-size=\"16\">Hình 1</text>\n  </g>\n\n  <!-- Hình 2 -->\n  <g transform=\"translate(370, 105)\">\n    <circle cx=\"0\" cy=\"0\" r=\"85\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.5\"/>\n    <circle cx=\"-15\" cy=\"-8\" r=\"1.5\" fill=\"#000000\"/>\n    <text x=\"-25\" y=\"-3\" font-family=\"Arial, sans-serif\" font-size=\"14\">O</text>\n    <circle cx=\"75\" cy=\"20\" r=\"2\" fill=\"#000000\"/>\n    <circle cx=\"35\" cy=\"-78\" r=\"2\" fill=\"#000000\"/>\n    <circle cx=\"-75\" cy=\"45\" r=\"2\" fill=\"#000000\"/>\n    <text x=\"85\" y=\"23\" font-family=\"Arial, sans-serif\" font-size=\"14\">A</text>\n    <text x=\"48\" y=\"-75\" font-family=\"Arial, sans-serif\" font-size=\"14\">B</text>\n    <text x=\"-90\" y=\"55\" font-family=\"Arial, sans-serif\" font-size=\"14\">C</text>\n    <line x1=\"-75\" y1=\"45\" x2=\"75\" y2=\"20\" stroke=\"#000000\" stroke-width=\"1.2\"/>\n    <line x1=\"-75\" y1=\"45\" x2=\"35\" y2=\"-78\" stroke=\"#000000\" stroke-width=\"1.2\"/>\n    <path d=\"M -52 35 A 30 30 0 0 1 -48 18\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\"/>\n    <text x=\"165\" y=\"90\" font-family=\"Arial, sans-serif\" font-style=\"italic\" font-size=\"16\">Hình 2</text>\n  </g>\n\n  <!-- Hình 3 -->\n  <g transform=\"translate(120, 325)\">\n    <circle cx=\"0\" cy=\"0\" r=\"85\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.5\"/>\n    <circle cx=\"-40\" cy=\"45\" r=\"2\" fill=\"#000000\"/>\n    <text x=\"-55\" y=\"60\" font-family=\"Arial, sans-serif\" font-size=\"14\">O</text>\n    <circle cx=\"35\" cy=\"-50\" r=\"2\" fill=\"#000000\"/>\n    <circle cx=\"55\" cy=\"40\" r=\"2\" fill=\"#000000\"/>\n    <text x=\"65\" y=\"45\" font-family=\"Arial, sans-serif\" font-size=\"14\">A</text>\n    <text x=\"45\" y=\"-42\" font-family=\"Arial, sans-serif\" font-size=\"14\">B</text>\n    <line x1=\"35\" y1=\"-50\" x2=\"55\" y2=\"40\" stroke=\"#000000\" stroke-width=\"1.2\"/>\n    <line x1=\"-40\" y1=\"45\" x2=\"35\" y2=\"-50\" stroke=\"#000000\" stroke-width=\"1.2\" stroke-dasharray=\"5,4\"/>\n    <!-- Tiếp tuyến tại B -->\n    <line x1=\"-30\" y1=\"-75\" x2=\"110\" y2=\"-30\" stroke=\"#000000\" stroke-width=\"1.2\"/>\n    <path d=\"M 42 -27 A 30 30 0 0 1 18 -40\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\"/>\n    <text x=\"165\" y=\"90\" font-family=\"Arial, sans-serif\" font-style=\"italic\" font-size=\"16\">Hình 3</text>\n  </g>\n\n  <!-- Hình 4 -->\n  <g transform=\"translate(370, 325)\">\n    <circle cx=\"0\" cy=\"0\" r=\"85\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1.5\"/>\n    <circle cx=\"-25\" cy=\"35\" r=\"2\" fill=\"#000000\"/>\n    <text x=\"-40\" y=\"43\" font-family=\"Arial, sans-serif\" font-size=\"14\">O</text>\n    <circle cx=\"75\" cy=\"20\" r=\"2\" fill=\"#000000\"/>\n    <circle cx=\"-30\" cy=\"-45\" r=\"2\" fill=\"#000000\"/>\n    <circle cx=\"45\" cy=\"75\" r=\"2\" fill=\"#000000\"/>\n    <text x=\"85\" y=\"23\" font-family=\"Arial, sans-serif\" font-size=\"14\">A</text>\n    <text x=\"-48\" y=\"-45\" font-family=\"Arial, sans-serif\" font-size=\"14\">B</text>\n    <text x=\"55\" y=\"85\" font-family=\"Arial, sans-serif\" font-size=\"14\">C</text>\n    <line x1=\"-30\" y1=\"-45\" x2=\"75\" y2=\"20\" stroke=\"#000000\" stroke-width=\"1.2\"/>\n    <line x1=\"-25\" y1=\"35\" x2=\"45\" y2=\"75\" stroke=\"#000000\" stroke-width=\"1.2\"/>\n    <path d=\"M -15 -18 A 30 30 0 0 1 15 -12\" fill=\"none\" stroke=\"#000000\" stroke-width=\"1\"/>\n    <text x=\"165\" y=\"90\" font-family=\"Arial, sans-serif\" font-style=\"italic\" font-size=\"16\">Hình 4</text>\n  </g>\n</svg>"
         }
       }
     },
     {
-      "question": "\n            Cho đường tròn (O) với các điểm A, B, C nằm trên đường tròn. Số đo của góc nội tiếp ∠ABC là 40°. Hãy tính số đo của cung AC.<br><br>\n            Áp dụng định lý góc nội tiếp để giải bài toán.\n        ",
+      "question": "Khẳng định nào sau đây là sai?",
       "answers": [
-        "80°",
-        "100°",
-        "120°",
-        "160°"
+        "Trong một đường tròn, hai góc nội tiếp bằng nhau thì cùng chắn một cung",
+        "Trong một đường tròn, góc nội tiếp chắn nửa đường tròn là góc vuông",
+        "Trong một đường tròn, hai góc nội tiếp bằng nhau chắn hai cung bằng nhau",
+        "Trong một đường tròn, hai góc nội tiếp cùng chắn một cung thì bằng nhau"
       ],
-      "explain": "\n            Theo định lý góc nội tiếp, số đo của góc nội tiếp bằng một nửa số đo của cung mà góc đó chắn. <br><br> \n            Do đó, cung AC có số đo là 2 * 40° = 80°.\n        "
+      "explain": "Trong một đường tròn, hai góc nội tiếp bằng nhau thì có thể cùng chắn một cung hoặc chắn hai cung bằng nhau."
     },
     {
-      "question": "\n            Trong đường tròn (O), góc nội tiếp ∠ABC chắn cung AB có số đo 50°. Hãy tính số đo của góc nội tiếp ∠DEF chắn cung DE nếu hai cung AB và DE có số đo bằng nhau.<br><br>\n            Hãy áp dụng định lý góc nội tiếp để giải bài toán.\n        ",
+      "question": "Cung nằm bên trong góc nội tiếp được gọi là",
+      "answers": [
+        "cung bị chắn",
+        "cung ngoại tiếp",
+        "cung nội tiếp",
+        "cung chắn"
+      ],
+      "explain": "Cung nằm bên trong góc nội tiếp được gọi là cung bị chắn. II. Thông hiểu"
+    },
+    {
+      "question": "Cho đường tròn (O) và điểm Inằm ngoài (O). Từ điểm I kẻ hai dây cung AB và CD (A nằm giữa I và B, C nằm giữa I và D). Tích IA·IB bằng",
+      "answers": [
+        "IC·ID",
+        "ID·CD",
+        "IC·CB",
+        "IC·CD"
+      ],
+      "explain": "Xét (O) có ACD(^) là góc nội tiếp chắn cung AD (chứa điểm B). Xét (O) có ABD(^) là góc nội tiếp chắn cung AD (chứa điểm C). Nên ACD(^) + ADB(^) = 1/2·360° = 180°. Lại có ACD(^) + ACI(^) = 180° nên ACI(^) = IBD(^). Tương tự ta có IAC(^) = IDB(^). Xét ΔIAC và ΔIDB có ACI(^) = IBD(^);IAC(^) = IDB(^) Do đó ΔIAC∽ΔIDB(g.g). Do đó IA/ID = IC/IB hay IA·IB = IC·ID."
+    },
+    {
+      "question": "Cho tam giác ABC có ba góc nhọn, đường cao AH và nội tiếp đường tròn tâm (O), đường kính AM. Số đo góc ABM(^) là",
+      "answers": [
+        "90°",
+        "80°",
+        "110°",
+        "120°"
+      ],
+      "explain": "Xét (O) có ABM(^) là góc nội tiếp chắn nửa đường tròn nên ABM(^) = 90°."
+    },
+    {
+      "question": "Cho (O), đường kính AB, điểm D thuộc đường tròn sao cho DAB(^) = 50°. Gọi E là điểm đối xứng với A qua D. Số đo góc AEB bằng",
       "answers": [
         "50°",
-        "100°",
-        "80°",
-        "60°"
+        "60°",
+        "45°",
+        "70°"
       ],
-      "explain": "\n            Do hai cung AB và DE có số đo bằng nhau, và góc nội tiếp chắn cung AB có số đo là 50°, <br><br> \n            Ta suy ra góc nội tiếp ∠DEF chắn cung DE cũng có số đo là 50°.\n        "
+      "explain": "Xét (O) có BDA(^) = 90° (góc nội tiếp chắn nửa đường tròn) nên BD⊥EAmà Dlà trung điểm EA Suy ra ΔBEAcó BDvừa là đường cao vừa là đường trung tuyến,do đó ΔBEAcân tại B. Vậy BEA(^) = BAD(^) = 50°."
     },
     {
-      "question": "\n            Cho đường tròn (O) với các điểm A, B, C, D nằm trên đường tròn sao cho ∠ABC là góc nội tiếp. Biết rằng số đo góc ∠ABC là 60°. Hãy tính số đo cung AC.<br><br>\n            Áp dụng định lý góc nội tiếp để giải bài toán.\n        ",
+      "question": "Cho tam giác ABC nhọn có ba đỉnh nằm trên đường tròn (O). Hai đường cao BD và CE cắt nhau tại H. Vẽ đường kính AF. Khẳng định nào sau đây là đúng?",
       "answers": [
-        "120°",
-        "150°",
-        "180°",
-        "200°"
+        "BH = CF",
+        "BH = BE",
+        "BH = CH",
+        "HF = BC"
       ],
-      "explain": "Theo định lí góc nội tiếp, góc ∠ABC chắn cung AC có số đo bằng nửa số đo cung bị chắn ⇒ cung AC có số đo bằng 2 × 60° = 120°."
+      "explain": "Xét (O) có ACF(^) = 90°;ABF(^) = 90° (góc nội tiếp chắn nửa đường tròn). Suy ra CF⊥AC; BF⊥ABmà BD⊥AC; CE⊥AB, do đó BD//CF; CE//BF. Suy ra BHCF là hình bình hành hay BH = CF. III. Vận dụng"
+    },
+    {
+      "question": "Cho tam giác nhọn ABCcó ba đỉnh nằm trên đường tròn (O). Hai đường cao BD và CE cắt nhau tại H. Vẽ đường kính AF và gọi M là trung điểm BC. Cho các khẳng định sau: (i) OM⊥BC. (ii) OM//AH. (iii) HM = HF/2. Có bao nhiêu khẳng định đúng trong các khẳng định trên?",
+      "answers": [
+        "3",
+        "0",
+        "1",
+        "2"
+      ],
+      "explain": "⦁Xét đường tròn (O)có ABF(^) = 90° và ACF(^) = 90° (các góc nội tiếp chắn nửa đường tròn). Suy ra BF⊥ABvà CF⊥AC. Mà CE⊥ABvà BD⊥ACnên CE//BF,BD//CF. Suy ra BHCFlà hình bình hành, do đó hai đường chéo cắt nhau tại trung điểm của mỗi đường. Lại có Mlà trung điểm của BCnên Mcũng là trung điểm của HFhay HM = HF/2. ⦁ Xét ΔAHFcó O,Mlần lượt là trung điểm của AF,HFnên OMlà đường trung bình của tam giác AHF, do đó AH//OM. ⦁ Xét tam giác ABCcó BDvà CElà hai đường cao cắt nhau tại Hnên Hlà trực tâm tam giác ABC. Suy ra AH⊥BCmà AH//OM, do đó OM⊥BC. Vậy cả ba khẳng định đã cho đều đúng,"
+    },
+    {
+      "question": "Cho tam giác ABC nhọn có BAC(^) = 60°. Vẽ đường tròn đường kính BC tâm O cắt AB, AC lần lượt tại D và E. Số đo ODE(^) bằng bao nhiêu độ?",
+      "answers": [
+        "60",
+        "61",
+        "59",
+        "62"
+      ],
+      "explain": "Góc BDC là góc nội tiếp chắn nửa đường tròn (O) nên BDC(^) = 90°. Suy ra ADC(^) = 180°-BDC(^) = 180°-90° = 90° hay tam giác ADC vuông tại D. Suy ra ACD(^) = 90°-CAD(^) = 90°-60° = 30°. Vì EOD(^) và ECD(^) là góc ở tâm và góc nội tiếp cùng chắn cung ED của (O) nên: EOD(^) = 2ECD(^) = 2.30° = 60°. Mà tam giác EOD cân tại O, suy ra tam giác EOD là tam giác đều. Vậy EOD(^) = 60°."
+    },
+    {
+      "question": "Cho tam giác ABC có ba đỉnh nằm trên đường tròn (O;R), đường cao AH, biết AB = 12 cm, AC = 15 cm, AH = 6 cm. Đường kính của đường tròn (O) bằng bao nhiêu cm?",
+      "answers": [
+        "30",
+        "31",
+        "29",
+        "32"
+      ],
+      "explain": "Kẻ đường kính AD của đường tròn (O). Xét đường tròn (O) có ACB(^) = ADB(^) (hai góc nội tiếp cùng chắn cung AB) ABD(^) = 90° (góc nội tiếp chắn nửa đường tròn). Xét ∆ACH và ∆ADB có: AHC(^) = ABD(^) = 90°,ACH(^) = ADB(^) Do đó ∆ACH~∆ADB(g.g). Suy ra AC/AD = AH/AB nên AD = (AB.AC)/(AH) = (12.15)/(6) = 30(cm) Vậy đường kính của đường tròn là 30 cm. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm tổng hợp Toán 9 Chương 8 Trắc nghiệm Toán 9 Bài 28: Đường tròn ngoại tiếp và đường tròn nội tiếp của một tam giác Trắc nghiệm Toán 9 Bài 29: Tứ giác nội tiếp Trắc nghiệm Toán 9 Bài 30: Đa giác đều Trắc nghiệm tổng hợp Toán 9 Chương 9 Trắc nghiệm Toán 9 Bài 31: Hình trụ và hình nón Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
     }
   ],
   "28-1": [
     {
-      "question": "Cho tam giác ABC vuông tại A có AB = 3 cm, AC = 4 cm và BC = 5 cm. Hãy tính bán kính R của đường tròn ngoại tiếp tam giác ABC.",
+      "question": "Đường tròn ngoại tiếp đa giác là đường tròn",
       "answers": [
-        "2,5 cm",
-        "3 cm",
-        "4 cm",
-        "5 cm"
+        "đi qua tất cả các đỉnh của đa giác đó",
+        "tiếp xúc với tất cả các cạnh của đa giác đó",
+        "cắt tất cả các cạnh của đa giác đó",
+        "đi qua tâm của đa giác đó"
       ],
-      "explain": "Vì tam giác ABC vuông tại A nên tâm đường tròn ngoại tiếp là trung điểm cạnh huyền BC, do đó bán kính R = BC / 2 = 5 / 2 = 2,5 cm."
+      "explain": "Đường tròn ngoại tiếp đa giác là đường tròn đi qua tất cả các đỉnh của đa giác đó."
     },
     {
-      "question": "\n            Cho tam giác ABC có AC = 3 cm, AB = 4 cm và BC = 5 cm. Tính bán kính của đường tròn ngoại tiếp tam giác ABC.<br><br>\n            Áp dụng công thức bán kính đường tròn ngoại tiếp tam giác bất kỳ.\n        ",
+      "question": "Tâm đường tròn nội tiếp của một tam giác là giao của các đường",
       "answers": [
-        "2.5 cm",
-        "3.5 cm",
-        "4.5 cm",
-        "5 cm"
+        "phân giác trong",
+        "trung trực",
+        "phân giác ngoài",
+        "đường cao"
       ],
-      "explain": "Tam giác ABC có 3² + 4² = 5² nên vuông tại C (diện tích S = 1/2 × 3 × 4 = 6 cm²). Áp dụng R = abc / (4S) = (3 × 4 × 5) / (4 × 6) = 2,5 cm."
+      "explain": "Tâm đường tròn nội tiếp của một tam giác là giao của các đường phân giác trong của tam giác đó."
+    },
+    {
+      "question": "Tâm đường tròn ngoại tiếp tam giác là giao điểm của các đường",
+      "answers": [
+        "trung trực",
+        "đường cao",
+        "phân giác ngoài",
+        "phân giác trong"
+      ],
+      "explain": "Tâm đường tròn ngoại tiếp tam giác là giao điểm của các đường trung trực của tam giác đó."
+    },
+    {
+      "question": "Trong các phát biểu sau, phát biểu nào là đúng nhất?",
+      "answers": [
+        "Cả A và B đều đúng",
+        "Mỗi tam giác luôn có một đường tròn ngoại tiếp",
+        "Mỗi tam giác luôn có một đường tròn nội tiếp",
+        "Đường tròn tiếp xúc với các đường thẳng chứa các cạnh của tam giác là đường tròn nội tiếp tam giác đó"
+      ],
+      "explain": "Mỗi tam giác luôn có một đường tròn ngoại tiếp và một đường tròn ngoại tiếp nên Đường tròn nội tiếp tam giác là đường tròn tiếp xúc với cả ba cạnh của một tam giác nênkhông đúng. Vậy đáp án đúng nhất là"
     }
   ],
   "28-2": [
     {
-      "question": "\n            Cho tam giác đều ABC. Đường tròn nội tiếp tam giác ABC có bán kính r. Biết rằng BC = 4 cm, hãy tính bán kính r.<br><br>\n            Áp dụng công thức tính bán kính đường tròn nội tiếp tam giác đều.\n        ",
+      "question": "Đường tròn ngoại tiếp tam giác đều cạnh a có bán kính bằng",
       "answers": [
-        "2√3/3 cm",
-        "4√3/3 cm",
-        "√3/3 cm",
-        "8√3/3 cm"
+        "(a√3)/(3)",
+        "(a√3)/(6)",
+        "a/6",
+        "a/3"
       ],
-      "explain": "Với tam giác đều cạnh a = 4 cm, bán kính đường tròn nội tiếp là r = (a√3)/6 = (4√3)/6 = (2√3)/3 cm."
+      "explain": "Đường tròn ngoại tiếp tam giác đều cạnh a có bán kính bằng (a√3)/(3). II. Thông hiểu"
     },
     {
-      "question": "\n            Cho tam giác đều ABC. Đường tròn nội tiếp tam giác ABC có bán kính r. Biết rằng BC = 6 cm, hãy tính bán kính r.<br><br>\n            Áp dụng công thức tính bán kính đường tròn nội tiếp tam giác đều.\n        ",
+      "question": "Đường tròn nội tiếp hình vuông cạnh a có bán kính là",
       "answers": [
-        "√3 cm",
-        "2√3/3 cm",
-        "2√3 cm",
-        "√3/3 cm"
+        "a/2",
+        "a√2",
+        "(a√2)/(2)",
+        "(a√3)/(2)"
       ],
-      "explain": "Với tam giác đều cạnh a = 6 cm, bán kính đường tròn nội tiếp là r = (a√3)/6 = (6√3)/6 = √3 cm."
+      "explain": "Gọi O là tâm của hình vuông ABCD. Gọi E;F;K;G lần lượt là trung điểm của AD,DC,BC,AB. Khi đó ta có OE = OF = OK = OG = a/2 hay O là tâm đường tròn nội tiếp hình vuông R = a/2. Vậy bán kính đường tròn nội tiếp hình vuông là."
+    },
+    {
+      "question": "Diện tích tam giác đều nội tiếp đường tròn (O;2cm) là",
+      "answers": [
+        "3√3cm²",
+        "6cm²",
+        "6√3cm²",
+        "3cm²"
+      ],
+      "explain": "Gọi tam giác đều ABC nội tiếp đường tròn (O;R) có cạnh là a. Khi đó O là trọng tâm tam giác ABC và cũng là tâm đường tròn ngoại tiếp tam giác ABC nên AO = 2cm. Gọi AH là đường trung tuyến. Suy ra 2 = AO = 2/3AH hay AH = 3cm. Áp dụng định lý Pythagore với tam giác ABH vuông tại H, ta có: AH² = AB²-BH² Khi đó AH = √(AB²-BH²) = √(a²-(a/2)²) = (a√3)/(2). Do đó 3 = (a√3)/(2) hay a = 2√3 (cm). Diện tích tam giác ABC là: 1/2AH·BC = 1/2·2·2√3 = 3√3(cm²). Vậy diện tích tam giác đều nội tiếp đường tròn (O;2cm) là 3√3cm²."
+    },
+    {
+      "question": "Cho tam giác ABC vuông tại A, có AB = 5cm; AC = 12cm. Bán kính đường tròn ngoại tiếp tam giác ABC là",
+      "answers": [
+        "13/2",
+        "26 cm",
+        "13 cm",
+        "6 cm"
+      ],
+      "explain": "Vì tam giác ABC vuông tại A nên tâm đường tròn ngoại tiếp là trung điểm O của cạnh huyền BC, bán kính R = BC/2. Theo định lý Pythagore, ta có: BC = √(AC² + AB²) = √(5² + 12²) = 13 (cm). Vậy bán kính đường tròn ngoại tiếp tam giác ABC là R = BC/2 = 13/2 (cm). III. Vận dụng"
     }
   ],
   "28-3": [
     {
-      "question": "\n            Cho tam giác đều ABC. Đường tròn nội tiếp tam giác ABC có bán kính r. Biết rằng BC = 8 cm, hãy tính bán kính r.<br><br>\n            Áp dụng công thức tính bán kính đường tròn nội tiếp tam giác đều.\n        ",
+      "question": "Cho ΔABC vuông tại A, BAC(^) = 90°(AB ≤ AC). Đường tròn (I) nội tiếp tam giác ABC tiếp xúc với BC tại D. Kết quả nào sau đây là đúng?",
       "answers": [
-        "4√3/3 cm",
-        "2√3/3 cm",
-        "8√3/3 cm",
-        "√3/3 cm"
+        "BD = (BC + AB-AC)/(2)",
+        "BC = (BD + AB-AC)/(2)",
+        "BD = (BC + AB + AC)/(2)",
+        "BD = (BC-AB + AC)/(2)"
       ],
-      "explain": "Với tam giác đều cạnh a = 8 cm, bán kính đường tròn nội tiếp là r = (a√3)/6 = (8√3)/6 = (4√3)/3 cm."
+      "explain": "Gọi E,F là tiếp điểm của đường tròn (I) với các cạnh AB,AC. Theo tính chất của hai tiếp tuyến cắt nhau, ta có: AE = AF;BE = BD;CD = CF. Do đó 2BD = BD + BE = BC–CD + AB–AE = BC + AB–(CD + AE) = BC + AB–(CF + AF) = BC + AB–AC. Suy ra BD = (BC + AB-AC)/(2)."
     },
     {
-      "question": "\n            Cho tam giác ABC có các cạnh AB = 5 cm, AC = 12 cm và BC = 13 cm. Tính bán kính R của đường tròn ngoại tiếp tam giác ABC.<br><br>\n            Áp dụng công thức R = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">abc</mi><mi style=\"font-weight: 600;\">4S</mi></mfrac></math>, với S là diện tích tam giác.\n        ",
+      "question": "Cho ∆ABCvuông tại A, có AB = 6 cm và AC = 8 cm ngoại tiếp đường tròn (I; r). Bán kính r của đường tròn bằng bao nhiêu cm?",
       "answers": [
-        "13/2 cm",
-        "65/6 cm",
-        "39/5 cm",
-        "52/5 cm"
+        "2",
+        "3",
+        "1",
+        "4"
       ],
-      "explain": "\n            Tam giác ABC là tam giác vuông với cạnh huyền BC = 13 cm. Công thức tính bán kính đường tròn ngoại tiếp tam giác vuông là R = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">c</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math>, trong đó c là cạnh huyền.<br><br>\n            Vậy R = <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi style=\"font-weight: 600;\">13</mi><mi style=\"font-weight: 600;\">2</mi></mfrac></math> cm.<br><br>\n        "
+      "explain": "Đường tròn (I; r) tiếp xúc với các cạnh AB, AC, BC theo thứ tự M, N, P. Ta có: S_AIB = 1/2IM.AB = 1/2.r.AB(1) S_AIC = 1/2IN.AC = 1/2.r.AC(2) S_BIC = 1/2r.BC(3) Cộng vế theo vế ở các biểu thức (1), (2), (3), ta được: (S_AIB + S_AIC + S_BIC)/(S_ABC) = 1/2r(AB + AC + BC). Mà S_ABC = 1/2AB.AC = 1/2.6.8 = 24(cm²), BC = √(6² + 8²) = 10(cm) Nên ta có: 24 = 1/2r.(6 + 8 + 10)hay 1/2r.12 = 24. Do đó r = 2 cm."
     },
     {
-      "question": "\n            Cho tam giác đều ABC. Đường tròn ngoại tiếp tam giác ABC có bán kính R. Biết rằng BC = 6 cm, hãy tính bán kính R.<br><br>\n            Áp dụng công thức tính bán kính đường tròn ngoại tiếp tam giác đều.\n        ",
+      "question": "Cho tam giác ABC có AB = 6 cm; BC = 10 cm và AC = 8 cm. Bán kính đường tròn ngoại tiếp tam giác ABC bằng bao nhiêu cm?",
       "answers": [
-        "2√3 cm",
-        "√3 cm",
-        "3√3 cm",
-        "4√3 cm"
+        "5",
+        "6",
+        "4",
+        "7"
       ],
-      "explain": "Bán kính đường tròn ngoại tiếp tam giác đều cạnh a là R = a/√3 = (a√3)/3. Với a = 6 cm, ta có R = 6/√3 = 2√3 cm."
+      "explain": "Ta có: AB² + AC² = BC²( = 100). Suy ra tam giác ABC vuông tại A. Do đó, tâm đường tròn ngoại tiếp tam giác ABC là trung điểm O của cạnh huyền BC. Đường kính đường tròn là: d = BC = 10 cm. Suy ra, bán kính đường tròn ngoại tiếp tam giác ABC là R = d/2 = 5 (cm). Vậy R = 5 cm. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 27: Góc nội tiếp Trắc nghiệm Toán 9 Bài 29: Tứ giác nội tiếp Trắc nghiệm Toán 9 Bài 30: Đa giác đều Trắc nghiệm tổng hợp Toán 9 Chương 9 Trắc nghiệm Toán 9 Bài 31: Hình trụ và hình nón Trắc nghiệm Toán 9 Bài 32: Hình cầu Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
+    },
+    {
+      "question": "Đa giác đều trong các hình dưới đây là",
+      "answers": [
+        "Hình d",
+        "Hình a",
+        "Hình b",
+        "Hình c"
+      ],
+      "explain": "Hình d là đa giác lồi có các góc bằng nhau và các cạnh bằng nhau nên là đa giác đều.",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Bốn hình đa giác a b c d",
+        "params": {
+          "tag": "Bốn hình đa giác a b c d",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 650 250\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><g fill=\"none\" stroke=\"#000\" stroke-width=\"2\" stroke-linejoin=\"round\"><g transform=\"translate(80, 100)\"><path d=\"M -45,-60 L 0,-80 L 45,-60 L 65,-15 L 25,45 L -25,45 L -65,-15 Z\"/><path d=\"M-22,-70 L-22,-50\" stroke-width=\"1.5\"/><path d=\"M22,-70 L22,-50\" stroke-width=\"1.5\"/><path d=\"M55,-37 L40,-27\" stroke-width=\"1.5\"/><path d=\"M45,15 L30,22\" stroke-width=\"1.5\"/><path d=\"-30,22 L-45,15\" stroke-width=\"1.5\"/><path d=\"-40,-27 L-55,-37\" stroke-width=\"1.5\"/><path d=\"-2,-20 L-10,-5\" stroke-width=\"1.5\"/><path d=\"2,-20 L10,-5\" stroke-width=\"1.5\"/><text x=\"-25\" y=\"110\" font-family=\"Arial, sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#000\" stroke=\"none\">Hình a</text></g><g transform=\"translate(230, 100)\"><path d=\"M 0,-85 L 60,-40 L 40,35 L -40,35 L -60,-40 Z\"/><path d=\"M -2,-70 A 15 15 0 0 1 2,-70\" stroke-width=\"1\"/><path d=\"M -5,-73 A 18 18 0 0 1 5,-73\" stroke-width=\"1\"/><path d=\"M 51,-28 A 15 15 0 0 1 43,-35\" stroke-width=\"1\"/><path d=\"M 48,-31 A 18 18 0 0 1 40,-38\" stroke-width=\"1\"/><path d=\"M 32,25 A 15 15 0 0 1 40,15\" stroke-width=\"1\"/><path d=\"M 29,28 A 18 18 0 0 1 37,18\" stroke-width=\"1\"/><path d=\"M -40,15 A 15 15 0 0 1 -32,25\" stroke-width=\"1\"/><path d=\"M -37,18 A 18 18 0 0 1 -29,28\" stroke-width=\"1\"/><path d=\"M -43,-35 A 15 15 0 0 1 -51,-28\" stroke-width=\"1\"/><path d=\"M -40,-38 A 18 18 0 0 1 -48,-31\" stroke-width=\"1\"/><text x=\"-25\" y=\"110\" font-family=\"Arial, sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#000\" stroke=\"none\">Hình b</text></g><g transform=\"translate(380, 100)\"><path d=\"M 0,-85 L 75,0 L 0,85 L -75,0 Z\"/><path d=\"M -45,-38 L -38,-45\" stroke-width=\"1.5\"/><path d=\"M -48,-41 L -41,-48\" stroke-width=\"1.5\"/><path d=\"M -51,-44 L -44,-51\" stroke-width=\"1.5\"/><path d=\"M 45,-45 L 38,-38\" stroke-width=\"1.5\"/><path d=\"M 48,-48 L 41,-41\" stroke-width=\"1.5\"/><path d=\"M 45,38 L 38,45\" stroke-width=\"1.5\"/><path d=\"M 48,41 L 41,48\" stroke-width=\"1.5\"/><path d=\"M -45,45 L -38,38\" stroke-width=\"1.5\"/><path d=\"M -48,48 L -41,41\" stroke-width=\"1.5\"/><text x=\"-25\" y=\"110\" font-family=\"Arial, sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#000\" stroke=\"none\">Hình c</text></g><g transform=\"translate(530, 100)\"><path d=\"M -25,-75 L 25,-75 L 60,-40 L 60,10 L 25,55 L -25,55 L -60,10 L -60,-40 Z\"/><path d=\"M 0,-60 A 15 15 0 0 1 0,-75\" stroke-width=\"1\"/><path d=\"M 42,-50 A 15 15 0 0 1 50,-35\" stroke-width=\"1\"/><path d=\"M 45,25 A 15 15 0 0 1 50,10\" stroke-width=\"1\"/><path d=\"M 10,40 A 15 15 0 0 1 25,40\" stroke-width=\"1\"/><path d=\"M -25,40 A 15 15 0 0 1 -10,40\" stroke-width=\"1\"/><path d=\"M -50,10 A 15 15 0 0 1 -45,25\" stroke-width=\"1\"/><path d=\"M -50,-35 A 15 15 0 0 1 -42,-50\" stroke-width=\"1\"/><path d=\"M -3,-75 L -3,-60\" stroke-width=\"1.5\"/><path d=\"M 50,-15 L 35,-15\" stroke-width=\"1.5\"/><path d=\"M 45,35 L 35,45\" stroke-width=\"1.5\"/><path d=\"M 0,55 L 0,70\" stroke-width=\"1.5\"/><path d=\"M -45,35 L -35,45\" stroke-width=\"1.5\"/><path d=\"M -50,-15 L -35,-15\" stroke-width=\"1.5\"/><text x=\"-25\" y=\"110\" font-family=\"Arial, sans-serif\" font-size=\"15\" font-style=\"italic\" fill=\"#000\" stroke=\"none\">Hình d</text></g></g></svg>"
+        }
+      }
     }
   ],
   "29-1": [
     {
-      "question": "Cho tứ giác ABCD nội tiếp đường tròn (O) có số đo góc A ghi trực tiếp trên hình vẽ bên. Số đo góc C bằng:",
+      "question": "Cho tứ giác ABCD nội tiếp đường tròn (O). Khẳng định nào sau đây là sai?",
       "answers": [
-        "105°",
-        "75°",
-        "90°",
-        "115°"
+        "góc BAC = góc BAx",
+        "góc BDC = góc BAC",
+        "góc DCB = góc BAx",
+        "góc ABC + góc ADC = 180°"
       ],
-      "explain": "Tổng hai góc đối của tứ giác nội tiếp bằng 180° ⇒ ∠C = 180° − 75° = 105°.",
+      "explain": "Vì tứ giác ABCD là tứ giác nội tiếp nên BDC(^) = BAC(^) (hai góc nội tiếp cùng chắn cung BC) ABC(^) + ADC(^) = 180° (tổng hai góc đối diện của tứ giác nội tiếp) DCB(^) = BAx(^) (góc ngoài tại một đỉnh bằng góc trong tại đỉnh đối với đỉnh đó) Vậy ba,",
       "figure": {
-        "type": "circle_angle_chord",
+        "type": "vietjack_svg",
+        "caption": "Tứ giác nội tiếp đường tròn",
         "params": {
-          "mode": "cyclic",
-          "angA": 75,
-          "tag": "Tứ giác nội tiếp đường tròn (O)"
+          "tag": "Tứ giác nội tiếp đường tròn",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 360\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><circle cx=\"180\" cy=\"190\" r=\"90\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"162\" cy=\"198\" r=\"2\" fill=\"#1e293b\"/><text x=\"168\" y=\"202\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"13\" font-style=\"italic\">O</text><polygon points=\"162,100 252,198 252,198 252,198 244,286 78,210\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"162\" y1=\"100\" x2=\"244\" y2=\"286\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"78\" y1=\"210\" x2=\"252\" y2=\"198\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"162\" y1=\"100\" x2=\"300\" y2=\"20\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><circle cx=\"162\" cy=\"100\" r=\"2\" fill=\"#1e293b\"/><circle cx=\"252\" cy=\"198\" r=\"2\" fill=\"#1e293b\"/><circle cx=\"244\" cy=\"286\" r=\"2\" fill=\"#1e293b\"/><circle cx=\"78\" cy=\"210\" r=\"2\" fill=\"#1e293b\"/><text x=\"152\" y=\"88\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-style=\"italic\">A</text><text x=\"260\" y=\"202\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-style=\"italic\">B</text><text x=\"252\" y=\"304\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-style=\"italic\">C</text><text x=\"60\" y=\"214\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-style=\"italic\">D</text><text x=\"306\" y=\"28\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"14\" font-style=\"italic\">x</text></svg>"
         }
       }
     },
     {
-      "question": "\n            Cho tam giác ABC có các đường cao BE, CF. Biết rằng ∠B = 60⁰, ∠C = 80⁰. Tính số đo góc ∠BFE.<br><br>\n            Áp dụng tính chất của tứ giác nội tiếp.\n        ",
+      "question": "Trong các hình dưới đây, tứ giác trong hình nào là tứ giác nội tiếp?",
       "answers": [
-        "100°",
-        "50°",
-        "80°",
-        "60°"
+        "Hình 3",
+        "Hình 1",
+        "Hình 2",
+        "Hình 4"
       ],
-      "explain": "Tứ giác BFEC có ∠BFC = ∠BEC = 90° nên là tứ giác nội tiếp đường tròn đường kính BC. Hai góc đối nhau là ∠BFE và ∠BCE (= ∠C = 80°) có tổng bằng 180° ⇒ ∠BFE = 180° − 80° = 100°."
+      "explain": "Hình 1: Tứ giác ABCD có A(^) + C(^) = 115° + 75° = 190° ≠ 180° nên không phải tứ giác nội tiếp. Hình 2: Tứ giác EFGHcó F(^) + H(^) = 85° + 92° = 177° ≠ 180° nên không phải tứ giác nội tiếp. Hình 3: Tứ giác MNPQ có các đỉnh nằm trên đường tròn (O) nên là tứ giác nội tiếp. Hình 4: Tứ giác IKSR chỉ số đo của góc K nên chưa đủ điều kiện để kết luận tứ giác nội tiếp hay không. Vậy Hình 3 là tứ giác nội tiếp.",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Bốn hình tứ giác và đường tròn",
+        "params": {
+          "tag": "Bốn hình tứ giác và đường tròn",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 360\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><g fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.5\"><polygon points=\"45,30 145,25 125,120 15,100\"/><path d=\"M 45,30 A 20,20 0 0,0 35,50\"/><path d=\"M 125,120 A 20,20 0 0,1 110,103\"/><polygon points=\"245,25 345,30 330,120 215,90\"/><path d=\"M 345,30 A 20,20 0 0,1 330,48\"/><path d=\"M 215,90 A 20,20 0 0,0 225,108\"/><circle cx=\"110\" cy=\"240\" r=\"55\"/><polygon points=\"110,185 155,225 110,295 65,255\"/><circle cx=\"110\" cy=\"240\" r=\"2\" fill=\"#1e293b\"/><polygon points=\"285,160 385,165 370,245 270,240\"/><path d=\"M 385,165 A 25,25 0 0,0 365,183\"/></g><g fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"13\"><text x=\"42\" y=\"20\">A</text><text x=\"142\" y=\"20\">B</text><text x=\"130\" y=\"135\">C</text><text x=\"5\" y=\"110\">D</text><text x=\"68\" y=\"50\" font-size=\"12\">115°</text><text x=\"108\" y=\"115\" font-size=\"12\">75°</text><text x=\"75\" y=\"150\" font-style=\"italic\">Hình 1</text><text x=\"242\" y=\"20\">E</text><text x=\"348\" y=\"20\">F</text><text x=\"335\" y=\"135\">G</text><text x=\"205\" y=\"95\">H</text><text x=\"235\" y=\"53\" font-size=\"12\">92°</text><text x=\"327\" y=\"48\" font-size=\"12\">85°</text><text x=\"285\" y=\"150\" font-style=\"italic\">Hình 2</text><text x=\"132\" y=\"175\">M</text><text x=\"158\" y=\"228\">N</text><text x=\"112\" y=\"312\">P</text><text x=\"52\" y=\"258\">Q</text><text x=\"122\" y=\"238\">O</text><text x=\"100\" y=\"345\" font-style=\"italic\">Hình 3</text><text x=\"295\" y=\"152\">I</text><text x=\"388\" y=\"155\">K</text><text x=\"367\" y=\"260\">R</text><text x=\"267\" y=\"252\">S</text><text x=\"350\" y=\"182\" font-size=\"12\">50°</text><text x=\"320\" y=\"345\" font-style=\"italic\">Hình 4</text></g></svg>"
+        }
+      }
     },
     {
-      "question": "\n            Cho tam giác ABC có các đường cao BE, CF. Biết rằng ∠B = 60⁰, ∠C = 80⁰. Tính số đo góc ∠CEF.<br><br>\n            Áp dụng tính chất của tứ giác nội tiếp.\n        ",
+      "question": "Cho nửa đường tròn (O;R) đường kính BC. Lấy điểm A trên tia đối của tia CB. Kẻ tiếp tuyến AF,Bx của nửa kia đường tròn (O) (với F là tiếp điểm). Tia AF cắt tia Bx của nửa đường tròn tại D. Khi đó tứ giác OBDF là",
       "answers": [
-        "120°",
-        "40°",
-        "60°",
-        "50°"
+        "Tứ giác nội tiếp",
+        "Hình thang",
+        "Hình thang cân",
+        "Hình bình hành"
       ],
-      "explain": "Tương tự, trong tứ giác nội tiếp BFEC, hai góc đối nhau là ∠CEF và ∠CBE (= ∠B = 60°) bù nhau ⇒ ∠CEF = 180° − 60° = 120°."
+      "explain": "Ta có DBO(^) = 90° và DFO(^) = 90° (tính chất tiếp tuyến) Tứ giác OBDF có DBO(^) + DFO(^) = 90° + 90° = 180°. Vậy tứ giác OBDF là tứ giác nội tiếp."
+    },
+    {
+      "question": "Tứ giác ABCD nội tiếp đường tròn có hai cạnh đối AB và CD cắt nhau tại M và BAD(^) = 70° thì số đo góc BCM là",
+      "answers": [
+        "70°",
+        "110°",
+        "30°",
+        "55°"
+      ],
+      "explain": "Tứ giác ABCD nội tiếp nên có: DAB(^) + BCD(^) = 180° Suy ra BCD(^) = 180°-70° = 110°. Mà BCD(^) + BCM(^) = 180° (hai góc kề bù). Vậy BCM(^) = 180°-110° = 70°."
     }
   ],
   "29-2": [
     {
-      "question": "Cho hình vuông ABCD có cạnh bằng 3 cm. Gọi M, N, P, Q lần lượt là trung điểm của AB, BC, CD, DA. Tìm bán kính đường tròn ngoại tiếp của tứ giác MNPQ.",
+      "question": "Cho tam giác ABC có hai đường cao BD và CE cắt nhau tại H. Trong các tứ giác sau, tứ giác nội tiếp là",
       "answers": [
-        "1,5 cm",
-        "3 cm",
-        "3√2 cm",
-        "√2 cm"
+        "BCDE",
+        "AHBC",
+        "BCDA",
+        "Không có tứ giác nào là tứ giác nội tiếp"
       ],
-      "explain": "Vì M, P lần lượt là trung điểm hai cạnh đối AB, CD của hình vuông ABCD cạnh 3 cm nên MNPQ là hình vuông có đường chéo MP = AD = 3 cm.<br>Bán kính đường tròn ngoại tiếp hình vuông MNPQ là R = MP / 2 = 3 / 2 = 1,5 cm."
+      "explain": "Ta có BD và CE là đường cao của tam giác ABC nên BDC(^) = BEC(^) = 90°. Suy ra tam giác BDC vuông tại D và tam giác BECvuông tại E. Suy ra 4 điểm B,D,C,E cùng nằm trên đường tròn đường kính BC. Suy ra BEDC là tứ giác nội tiếp. Điểm D nằm trên AC nên ADCB không phải là hình tứ giác. Xét tứ giác AHBC có: H A C ^ = H A D ^ H B C ^ = D B C ^ Suy ra H A C ^ + H B C ^ Vậy tứ giác AHBC không là tứ giác nội tiếp. II. Thông hiểu"
+    },
+    {
+      "question": "Cho đường tròn (O) có AB là đường kính. Trên tia đối của tia AB lấy điểm C nằm ngoài đường tròn. Lấy điểm M bất kì nằm trên đường tròn (O). Gọi P là giao điểm của MB và đường vuông góc với AB tại C. Chọn khẳng định đúng.",
+      "answers": [
+        "Tứ giác PMAC là tứ giác nội tiếp",
+        "Tam giác BCM vuông",
+        "Tam giác BCP có CM là đường trung tuyến",
+        "Không có khẳng định nào đúng"
+      ],
+      "explain": "Ta cóAMB(^) = 90° (góc nội tiếp chắn nửa đường tròn) Lại có: BC⊥CP hay BCP(^) = 90°. Suy ra AMB(^) + BCP(^) = 180°. Nên PMA(^) + PCA(^) = 180°. Do đó tứ giác PMAC là tứ giác nội tiếp."
+    },
+    {
+      "question": "Cho nửa đường tròn tâm O, đường kính AB = 2R. Trên tia đối của tia AB lấy điểm E (khác với điểm A). Tiếp tuyến kẻ từ điểm E cắt các tiếp tuyến kẻ từ điểm A và B của nửa đường tròn (O) lần lượt tại C và D. Gọi M là tiếp điểm của tiếp tuyến kẻ từ điểm E. Trong các khẳng định sau, khẳng định nào là sai?",
+      "answers": [
+        "Tứ giác ACDB là tứ giác nội tiếp",
+        "Tứ giác OACM là tứ giác nội tiếp",
+        "Tứ giác OBDM là tứ giác nội tiếp",
+        "Tứ giác ACDB là hình thang vuông"
+      ],
+      "explain": "Vì AC là tiếp tuyến của (O) nên OA⊥AC hay OAC(^) = 90°. Vì MC là tiếp tuyến của (O) nên OM⊥MC hay OMC(^) = 90°. Suy ra OAC(^) + OMC(^) = 180°. Do đó OACM là tứ giác nội tiếp. Vì BD là tiếp tuyến của (O) nên OB⊥BD hay OBD(^) = 90° Vì MD là tiếp tuyến của (O) nên OM⊥MD hay OMD(^) = 90° Suy ra OBD(^) + OMD(^) = 180°. Do đó OMDB là tứ giác nội tiếp."
+    },
+    {
+      "question": "Cho tứ giác ABCD có số đo các góc A,B,C,D tương ứng. Trường hợp nào sau đây thì tứ giác ABCD có thể là tứ giác nội tiếp?",
+      "answers": [
+        "65°;85°;115°;95°",
+        "50°;60°;130°;140°",
+        "82°;90°;98°;100°",
+        "Không có trường hợp nào"
+      ],
+      "explain": "Xét ta thấy: A(^) + C(^) = 50° + 130° = 180° B(^) + D(^) = 60° + 140° = 200° Vậy tứ giác ABCD trongkhông là tứ giác nội tiếp Xét ta thấy: A(^) + C(^) = 65° + 115° = 180° B(^) + D(^) = 85° + 95° = 180° Vậy tứ giác ABCD tronglà tứ giác nội tiếp. Xét ta thấy: A(^) + C(^) = 82° + 98° = 180° B(^) + D(^) = 90° + 100° = 200° Vậy tứ giác ABCD trongkhông là tứ giác nội tiếp."
     }
   ],
   "29-3": [
     {
-      "question": "Cho ABCD là tứ giác nội tiếp. Biết rằng A = 60⁰ và B = 80⁰. Tính số đo của các góc còn lại của tứ giác (C và D).<br><br>",
+      "question": "Cho tam giác ABC vuông tại A đường cao AH. Kẻ HE vuông góc với AB tại E, kẻ HF vuông góc với AC tại F. Chọn câu đúng:",
       "answers": [
-        "C = 120°, D = 100°",
-        "C = 100°, D = 120°",
-        "C = 110°, D = 110°",
-        "C = 90°, D = 130°"
+        "Tứ giác BEFC là tứ giác nội tiếp",
+        "Tứ giác BEFC không nội tiếp",
+        "Tứ giác AFHE là hình vuông",
+        "Tứ giác AFHE không nội tiếp"
       ],
-      "explain": "Vì ABCD là tứ giác nội tiếp, tổng số đo của hai góc đối diện bằng 180⁰.\n\nTừ đó: C = 180⁰ - A = 180⁰ - 60⁰ = 120⁰.<br><br>D = 180⁰ - B = 180⁰ - 80⁰ = 100⁰.<br><br>Vậy đáp án đúng là: C = 120⁰, D = 100⁰."
+      "explain": "Xét tứ giác AEHF có: A(^) = E(^) = F(^) = 90° Suy ra tứ giác AEHF là hình chứ nhật. Suy ra tứ giác AEHF là tứ giác nội tiếp (có tổng hai góc đối diện bằng 180°). Do đó AFE(^) = AHE(^) (hai góc nội tiếp cùng chắn cung AE) Mà AHE(^) = ABH(^) (cùng phụ góc BHE) Suy ra AFE(^) = ABC(^). Xét tứ giác BEFC có: AFE(^) = ABC(^) Góc AFE là góc ngoài tại đỉnh F. Suy ra BEFC là tứ giác nội tiếp. III. Vận dụng"
     },
     {
-      "question": "Cho ABCD là tứ giác nội tiếp. Biết rằng ∠A = 70° và ∠B = 100°. Tính số đo của hai góc còn lại (∠C và ∠D):",
+      "question": "Cho đường tròn (O) đường kính AB. Gọi H là điểm nằm giữa O và B. Kẻ dây CD vuông góc với AB tại H. Trên cung nhỏ AC lấy điểm E, kẻ CK⊥AE tại K. Đường thẳng DE cắt CK tại F. Tam giác ACF là tam giác",
       "answers": [
-        "C = 110°, D = 80°",
-        "C = 80°, D = 110°",
-        "C = 120°, D = 70°",
-        "C = 100°, D = 90°"
+        "cân tại A",
+        "cân tại F",
+        "cân tại C",
+        "đều"
       ],
-      "explain": "Trong tứ giác nội tiếp ABCD, tổng hai góc đối bằng 180° ⇒ ∠C = 180° − ∠A = 180° − 70° = 110° và ∠D = 180° − ∠B = 180° − 100° = 80°."
+      "explain": "Xét (O) có EAC(^) = EDC(^) (hai góc nội tiếp cùng chắn một cung). Xét tứ giác nội tiếp AHCK có KAC(^) = KHC(^) nên EDC(^) = KHC(^) = KAC(^). Mà hai góc ở vị trí đồng vị nên KH//ED. Xét tam giác CFD có KH//ED mà H là trung điểm của DC (do AB⊥DC) nên L là trung điểm của CF. Xét tam giác ACF có AK vừa là đường trung tuyến vừa là đường cao nên ΔACF cân tại A."
     },
     {
-      "question": "Cho ABCD là tứ giác nội tiếp. Biết rằng ∠B = 80° và ∠C = 120°. Tính số đo của hai góc còn lại (∠A và ∠D):",
+      "question": "Cho hình vẽ dưới đây: Số đo góc ABC bằng bao nhiêu độ?",
       "answers": [
-        "A = 60°, D = 100°",
-        "A = 100°, D = 60°",
-        "A = 80°, D = 120°",
-        "A = 90°, D = 90°"
+        "100",
+        "101",
+        "99",
+        "102"
       ],
-      "explain": "Trong tứ giác nội tiếp ABCD, tổng hai góc đối bằng 180° ⇒ ∠A = 180° − ∠C = 180° − 120° = 60° và ∠D = 180° − ∠B = 180° − 80° = 100°."
+      "explain": "Ta có BCE(^) = DCF(^) (hai góc đối đỉnh) Đặt BCE(^) = DCF(^) = x. Theo tính chất góc ngoài tam giác, ta có: ABC(^) = BCE(^) + E(^) = x + 40° ADC(^) = DCF(^) + F(^) = x + 20° Lại có ABC(^) + ADC(^) = 180° (hai góc đối diện của tứ giác nội tiếp) Suy ra (x + 40°) + (x + 20°) = 180° hay x = 60°. Do đó ABC(^) = 60° + 40° = 100°.",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Số đo góc ABC hình tròn",
+        "params": {
+          "tag": "Số đo góc ABC hình tròn",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 340\">\n  <rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/>\n  \n  <!-- Circle with center O -->\n  <circle cx=\"210\" cy=\"220\" r=\"80\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/>\n  <circle cx=\"210\" cy=\"220\" r=\"3\" fill=\"#1e293b\"/>\n  <text x=\"218\" y=\"215\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-style=\"italic\" fill=\"#0f172a\">O</text>\n  \n  <!-- Points on circle and lines -->\n  <!-- A: (100, 275), D: (257, 275), B: (140, 155), C: (283, 155) approximately -->\n  <!-- E is extension of AB and DC: around (195, 30) -->\n  <!-- F is extension of AD and BC: around (550, 290) -->\n  \n  <!-- Lines forming the large outer triangles / secants -->\n  <!-- Line E-B-A -->\n  <line x1=\"165\" y1=\"75\" x2=\"70\" y2=\"270\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <!-- Line E-C-D -->\n  <line x1=\"165\" y1=\"75\" x2=\"275\" y2=\"270\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <!-- Line A-D -->\n  <line x1=\"70\" y1=\"270\" x2=\"275\" y2=\"270\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <!-- Line B-C -->\n  <line x1=\"143\" y1=\"161\" x2=\"282\" y2=\"161\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <!-- Line A-F -->\n  <line x1=\"70\" y1=\"270\" x2=\"570\" y2=\"295\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <!-- Line C-F -->\n  <line x1=\"282\" y1=\"161\" x2=\"570\" y2=\"295\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n\n  <!-- Vertex Labels -->\n  <text x=\"50\" y=\"290\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-style=\"italic\" fill=\"#0f172a\">A</text>\n  <text x=\"120\" y=\"165\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-style=\"italic\" fill=\"#0f172a\">B</text>\n  <text x=\"295\" y=\"160\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-style=\"italic\" fill=\"#0f172a\">C</text>\n  <text x=\"260\" y=\"295\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-style=\"italic\" fill=\"#0f172a\">D</text>\n  <text x=\"145\" y=\"65\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-style=\"italic\" fill=\"#0f172a\">E</text>\n  <text x=\"550\" y=\"265\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-style=\"italic\" fill=\"#0f172a\">F</text>\n\n  <!-- Angle Arcs and Text -->\n  <!-- Angle at E: 40 degrees -->\n  <path d=\"M 160,95 Q 170,105 180,98\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <text x=\"175\" y=\"128\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#0f172a\">40°</text>\n  \n  <!-- Angle at F: 20 degrees -->\n  <path d=\"M 535,280 Q 525,285 532,291\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.2\"/>\n  <text x=\"470\" y=\"285\" font-family=\"Arial, sans-serif\" font-size=\"14\" fill=\"#0f172a\">20°</text>\n</svg>"
+        }
+      }
+    },
+    {
+      "question": "Cho hình vẽ sau: Hỏi số đo góc C bằng bao nhiêu độ?",
+      "answers": [
+        "110",
+        "111",
+        "109",
+        "112"
+      ],
+      "explain": "Vì tứ giác ABCD nội tiếp, ta có: B(^) + D(^) = 180° (theo định lí). Do đó, 12x + 6x = 180° hay 18x = 180° suy ra x = 10°. Suy ra A(^) = 7x = 70°. Mà, ta có: A(^) + C(^) = 180°, suy ra C(^) = 110°. Vậy số đo góc C(^) = 110°. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 28: Đường tròn ngoại tiếp và đường tròn nội tiếp của một tam giác Trắc nghiệm Toán 9 Bài 30: Đa giác đều Trắc nghiệm tổng hợp Toán 9 Chương 9 Trắc nghiệm Toán 9 Bài 31: Hình trụ và hình nón Trắc nghiệm Toán 9 Bài 32: Hình cầu Trắc nghiệm tổng hợp Toán 9 Chương 10 Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Tứ giác nội tiếp đường tròn",
+        "params": {
+          "tag": "Tứ giác nội tiếp đường tròn",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 360\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><circle cx=\"180\" cy=\"180\" r=\"120\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"180\" r=\"3\" fill=\"#1e293b\"/><polygon points=\"180,35 60,175 95,295 295,275\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2\"/><text x=\"175\" y=\"25\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"bold\">A</text><text x=\"35\" y=\"180\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"bold\">B</text><text x=\"75\" y=\"315\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"bold\">C</text><text x=\"310\" y=\"290\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"bold\">D</text><text x=\"130\" y=\"115\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"15\" font-weight=\"bold\">7x</text><text x=\"95\" y=\"185\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"15\" font-weight=\"bold\">12x</text><text x=\"240\" y=\"270\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"15\" font-weight=\"bold\">6x</text></svg>"
+        }
+      }
     }
   ],
   "30-1": [
     {
-      "question": "Cho M, N, P, Q, K lần lượt là trung điểm của các cạnh AB, BC, CD, DE và EA của ngũ giác đều ABCDE (H.9.44). Hỏi MNPQK có phải là ngũ giác đều hay không?<br><br>\n        <div class=\"container-img\">\n            <img src=\"assets/images/img1.png\">\n        </div>",
+      "question": "Cho các hình dưới đây: Trong các hình trên, hình nào có dạng là đa giác đều?",
       "answers": [
-        "Có",
-        "Không"
+        "Hình b, d",
+        "Hình a, b",
+        "Hình c, e",
+        "Hình d, e"
       ],
-      "explain": "\n            - Vì ABCDE là ngũ giác đều, nên tất cả các cạnh của ngũ giác này đều bằng nhau và tất cả các góc trong của ngũ giác cũng bằng nhau. <br><br>\n            - Khi nối các trung điểm M, N, P, Q, K, các đoạn thẳng tạo thành các cạnh của ngũ giác MNPQK. <br><br>\n            - Dựa trên tính chất đối xứng của ngũ giác đều ABCDE và việc các trung điểm chia đều mỗi cạnh, các đoạn thẳng MNPQK đều có độ dài bằng nhau. Đồng thời, các góc của ngũ giác MNPQK cũng bằng nhau. <br><br>\n            - Do đó, MNPQK là một ngũ giác đều. <br><br>\n        "
+      "explain": "Các hình a,c,e không là đa giác đều vì các hình này không phải đa giác lồi. Hình b là hình vuông (tứ giác đều), hình d là lục giác đều.",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Các hình học khác nhau trên lưới",
+        "params": {
+          "tag": "Các hình học khác nhau trên lưới",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 160\"><rect width=\"100%\" height=\"100%\" rx=\"0\" fill=\"#ffffff\"/><g stroke=\"#e2e8f0\" stroke-width=\"1\"><line x1=\"72\" y1=\"0\" x2=\"72\" y2=\"130\"/><line x1=\"144\" y1=\"0\" x2=\"144\" y2=\"130\"/><line x1=\"216\" y1=\"0\" x2=\"216\" y2=\"130\"/><line x1=\"288\" y1=\"0\" x2=\"288\" y2=\"130\"/><line x1=\"360\" y1=\"0\" x2=\"360\" y2=\"130\"/><line x1=\"432\" y1=\"0\" x2=\"432\" y2=\"130\"/><line x1=\"504\" y1=\"0\" x2=\"504\" y2=\"130\"/><line x1=\"576\" y1=\"0\" x2=\"576\" y2=\"130\"/><line x1=\"648\" y1=\"0\" x2=\"648\" y2=\"130\"/><line x1=\"0\" y1=\"32.5\" x2=\"720\" y2=\"32.5\"/><line x1=\"0\" y1=\"65\" x2=\"720\" y2=\"65\"/><line x1=\"0\" y1=\"97.5\" x2=\"720\" y2=\"97.5\"/><line x1=\"0\" y1=\"130\" x2=\"720\" y2=\"130\"/><line x1=\"0\" y1=\"0\" x2=\"720\" y2=\"0\"/></g><polygon points=\"72,15 95,28 118,15 118,43 140,65 118,87 118,115 95,102 72,115 72,87 50,65 72,43\" fill=\"#c055bf\"/><rect x=\"165\" y=\"15\" width=\"100\" height=\"100\" fill=\"#16a34a\"/><path d=\"M350,15 L382,15 L382,47 L414,47 L414,79 L382,79 L382,111 L350,111 L350,79 L318,79 L318,47 L350,47 Z\" fill=\"#f59e0b\"/><polygon points=\"504,15 568,15 600,65 568,115 504,115 472,65\" fill=\"#1d4ed8\"/><polygon points=\"684,15 701,48 738,53 711,79 717,115 684,98 650,115 656,79 629,53 666,48\" fill=\"#facc15\" transform=\"translate(-45,0)\"/><g font-family=\"Arial, sans-serif\" font-size=\"18\" font-style=\"italic\" fill=\"#0f172a\"><text x=\"72\" y=\"150\">a)</text><text x=\"212\" y=\"150\">b)</text><text x=\"352\" y=\"150\">c)</text><text x=\"492\" y=\"150\">d)</text><text x=\"632\" y=\"150\">e)</text></g></svg>"
+        }
+      }
+    },
+    {
+      "question": "Đa giác đều là một đa giác",
+      "answers": [
+        "Có các cạnh và các góc bằng nhau",
+        "Có 3 cạnh và 3 góc bằng nhau",
+        "Có 7 cạnh và 7 góc bằng nhau",
+        "Có 8 cạnh và 8 góc bằng nhau"
+      ],
+      "explain": "Đa giác đều là một đa giác có các cạnh và các góc bằng nhau."
+    },
+    {
+      "question": "Các phép quay có thể có với một đa giác đều tâm O là",
+      "answers": [
+        "Phép quay thuận chiều và phép quay ngược chiều",
+        "Phép quay thuận chiều và phép quay đảo chiều",
+        "Phép quay xuôi chiều và phép quay đảo chiều",
+        "Phép quay xuôi chiều và phép quay ngược chiều"
+      ],
+      "explain": "Các phép quay có thể có với một đa giác đều tâm O là phép quay thuận chiều tâm O và phép quay ngược chiều tâm O."
+    },
+    {
+      "question": "Cho các hình: Hình chữ nhật, hình thoi, hình vuông, tam giác cân, tam giác đều. Trong các hình trên, có bao nhiêu đa giác đều?",
+      "answers": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "explain": "Trong các hình trên, các đa giác đều là hình vuông (tứ giác đều) và hình tam giác đều. Vậy có 2 đa giác đều trong các hình trên.",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Cac hinh hinh hoc va tam giac",
+        "params": {
+          "tag": "Cac hinh hinh hoc va tam giac",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><g stroke=\"#1e293b\" stroke-width=\"1.5\" fill=\"none\"><rect x=\"40\" y=\"15\" width=\"115\" height=\"75\" fill=\"none\"/><path d=\"M 40 15 v 10 h 10 v -10 z\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1\"/><path d=\"M 95 18 l 0 4 M 98 18 l 0 4\"/><path d=\"M 40 50 l 3 0 M 40 53 l 3 0\"/><path d=\"M 155 50 l -3 0 M 155 53 l -3 0\"/><path d=\"M 95 90 l 0 4 M 98 90 l 0 4\"/><circle cx=\"40\" cy=\"15\" r=\"2\" fill=\"#000\"/><circle cx=\"155\" cy=\"15\" r=\"2\" fill=\"#000\"/><circle cx=\"40\" cy=\"90\" r=\"2\" fill=\"#000\"/><circle cx=\"155\" cy=\"90\" r=\"2\" fill=\"#000\"/><polygon points=\"255,10 340,50 255,90 170,50\"/><path d=\"M 210 32 l -3 5\"/><path d=\"M 298 32 l -3 5\"/><path d=\"M 210 68 l -3 -5\"/><path d=\"M 298 68 l -3 -5\"/><circle cx=\"255\" cy=\"10\" r=\"2\" fill=\"#000\"/><circle cx=\"340\" cy=\"50\" r=\"2\" fill=\"#000\"/><circle cx=\"255\" cy=\"90\" r=\"2\" fill=\"#000\"/><circle cx=\"170\" cy=\"50\" r=\"2\" fill=\"#000\"/><rect x=\"15\" y=\"125\" width=\"90\" height=\"90\" fill=\"none\"/><path d=\"M 15 125 v 10 h 10 v -10 z\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"1\"/><path d=\"M 60 125 l 0 6\"/><path d=\"M 15 170 l 6 0\"/><path d=\"M 105 170 l -6 0\"/><path d=\"M 60 215 l 0 -6\"/><circle cx=\"15\" cy=\"125\" r=\"2\" fill=\"#000\"/><circle cx=\"105\" cy=\"125\" r=\"2\" fill=\"#000\"/><circle cx=\"15\" cy=\"215\" r=\"2\" fill=\"#000\"/><circle cx=\"105\" cy=\"215\" r=\"2\" fill=\"#000\"/><polygon points=\"170,115 218,210 122,210\"/><path d=\"M 166 150 l 4 3\"/><path d=\"M 194 150 l -4 3\"/><circle cx=\"170\" cy=\"115\" r=\"2\" fill=\"#000\"/><circle cx=\"218\" cy=\"210\" r=\"2\" fill=\"#000\"/><circle cx=\"122\" cy=\"210\" r=\"2\" fill=\"#000\"/><polygon points=\"295,110 355,210 235,210\"/><path d=\"M 267 150 l 4 3\"/><path d=\"M 323 150 l -4 3\"/><path d=\"M 295 210 l 0 5\"/><circle cx=\"295\" cy=\"110\" r=\"2\" fill=\"#000\"/><circle cx=\"355\" cy=\"210\" r=\"2\" fill=\"#000\"/><circle cx=\"235\" cy=\"210\" r=\"2\" fill=\"#000\"/></g></svg>"
+        }
+      }
+    },
+    {
+      "question": "Mỗi góc của bát giác đều nội tiếp đường tròn tâm O có số đo là",
+      "answers": [
+        "135°",
+        "120°",
+        "150°",
+        "90°"
+      ],
+      "explain": "Số đo mỗi góc của một bát giác đều là: (180°.(8-2))/(8) = 135°. Vậy số đo mỗi góc của một bát giác đều là 135°."
     }
   ],
   "30-2": [
     {
-      "question": "Khẳng định nào sau đây là đúng?",
+      "question": "Cho đa giác đều 11 cạnh có độ dài mỗi cạnh là 5 cm. Chu vi đa giác đều này là",
       "answers": [
-        "Góc nội tiếp có số đo bằng một nửa số đo cung bị chắn.",
-        "Góc nội tiếp có số đo bằng số đo cung bị chắn.",
-        "Góc có hai cạnh chứa các dây cung của đường tròn là góc nội tiếp \n            đường tròn đó.",
-        "Góc có đỉnh nằm trên đường tròn là góc nội tiếp đường tròn đó."
+        "55 cm",
+        "45 cm",
+        "50 cm",
+        "60 cm"
       ],
-      "explain": "Trong một đường tròn, góc nội tiếp có số đo bằng nửa số đo cung bị chắn. Do đó khẳng định đúng là \"Góc nội tiếp có số đo bằng một nửa số đo cung bị chắn.\""
+      "explain": "Chu vi đa giác đều 11 cạnh đã cho là: 11.5 = 55(cm)."
     },
     {
-      "question": "\n            Cho tứ giác ABCD nội tiếp trong một đường tròn. Khẳng định nào sau đây là đúng? <br><br>\n        ",
+      "question": "Cho ngũ giác đều ABCDE. Khẳng định nào sau đây là sai?",
       "answers": [
-        "Tổng số đo hai góc đối diện bằng 180⁰.",
-        "Tổng số đo hai góc đối diện bằng 90⁰.",
-        "Mỗi góc của tứ giác bằng một nửa số đo cung bị chắn.",
-        "Các góc đối diện của tứ giác bằng nhau."
+        "Tổng các góc trong của ngũ giác đều ABCDE là 450°",
+        "Ngũ giác đều ABCDE có một tâm đối xứng",
+        "Mỗi góc trong của ngũ giác đều ABCDE là 108°",
+        "Tổng các góc trong của ngũ giác đều ABCDE là 540°"
       ],
-      "explain": "\n            - Trong tứ giác nội tiếp, tổng số đo hai góc đối diện luôn bằng 180⁰. Do đó, phương án A là đúng. <br><br>\n            - Các phương án khác không đúng vì không phù hợp với tính chất của tứ giác nội tiếp. <br><br>\n        "
+      "explain": "Tổng các góc trong của một ngũ giác đều là:180°(5-2) = 540°."
     },
     {
-      "question": "\n            Cho tứ giác ABCD nội tiếp trong một đường tròn. Biết số đo cung bị chắn bởi góc D là 120⁰. Tính số đo góc D. <br><br>\n        ",
+      "question": "Cho hình vuông tâm O. Số phép quay thuận chiều tâm O góc α với 0 ° ≤ α",
       "answers": [
-        "D = 60⁰",
-        "D = 90⁰",
-        "D = 120⁰",
-        "D = 45⁰"
+        "4",
+        "1",
+        "2",
+        "3"
       ],
-      "explain": "\n            - Số đo góc nội tiếp D bằng một nửa số đo cung bị chắn bởi góc đó. <br><br>\n            - Do cung bị chắn bởi góc D có số đo 120⁰, ta có D = 120⁰ / 2 = 60⁰. Do đó, phương án A là đúng. <br><br>\n        "
+      "explain": "Với 0 ° ≤ α III. Vận dụng"
     },
     {
-      "question": "\n            Cho tứ giác ABCD nội tiếp trong một đường tròn. Biết số đo góc A = 75⁰, số đo góc C bằng bao nhiêu? <br><br>\n        ",
+      "question": "Cho lục giác đều ABCDEF tâm O. Gọi M,N lần lượt là trung điểm của EF,BD. Khẳng định nào sau đây là sai?",
       "answers": [
-        "C = 105°",
-        "C = 75°",
-        "C = 85°",
-        "C = 135°"
+        "Cả A, B, C đều sai",
+        "N là trung điểm OC",
+        "ΔAFM = ΔAON",
+        "Tam giác AMN đều"
       ],
-      "explain": "Trong tứ giác nội tiếp ABCD, ∠A + ∠C = 180°. Vì ∠A = 75° nên ∠C = 180° − 75° = 105°."
+      "explain": "- Xét phương án A: Tổng 6 góc của lục giác đều ABCDEFbằng tổng các góc trong hai tứ giác ABCD và AFED. Suy ra tổng 6 góc của lục giác đều ABCDEF bằng 2·360° = 720°. Do tất cả các góc của lục giác đều bằng nhau nên số đo mỗi góc của lục giác đều bằng (720°)/(6) = 120° hay AFM(^) = BCD(^) = 120°. Vì CB = CD (chứng minh trên) nên tam giác BCD cân tại C Do đó CO vừa là đường trung tuyến, vừa là đường phân giác của tam giác BCD. Vì vậy OCB(^) = (BCD(^))/(2) = (120°)/(2) = 60°. Ta có OB = OC (vì O là tâm của lục giác đều ABCDEF). Suy ra tam giác OBC cân tại O. Mà OCB(^) = 60° (chứng minh trên).Do đó tam giác OBC đều. Chứng minh tương tự cho các tam giác OCD,OAB,OAF,ODE,OEF, ta được ΔOCD,ΔOAB,ΔOAF,ΔODE,ΔOEF là các tam giác đều. Ta có tam giác OBC đều nên OB = BC = OC, mà OB = OC = OD và BC = CD nên OB = BC = CD = OD. Suy ra tứ giác OBCD là hình thoi. Do đó hai đường chéo OC và BD vuông góc với nhau tại trung điểm C của mỗi đường. Vậy N là trung điểm OC - Xét phương án B: Ta có AOB(^) = BOC(^) = 60° (vì các tam giác đều). Suy ra AOC(^) = AOB(^) + BOC(^) = 60° + 60° = 120°. Ta có EF = OC (cùng bằng OF) và M,N lần lượt là trung điểm EF,OC nên FM = ON. Xét ΔAFM và ΔAON có: AFM(^) = AON(^) = 120°; AF = AO (tam giác OAF đều); FM = ON (chứng minh trên). Do đó ΔAFM = ΔAON(c.g.c). - Xét phương án C: Từ kết quả câu b), ta được AM = AN và FAM(^) = OAN(^). Suy ra ΔAMN cân tại A Ta có FAO(^) = 60° (do ΔOAF đều). Suy ra FAM(^) + MAO(^) = 60° nên OAN(^) + MAO(^) = 60° hay MAN(^) = 60°. Xét ΔAMN cân tại A có MAN(^) = 60° nên ΔAMN đều. Do đó phương án D sai."
     },
     {
-      "question": "Cho tứ giác ABCD nội tiếp trong một đường tròn. Biết số đo cung lớn AC (không chứa điểm B) bằng 240°, tính số đo góc B:",
+      "question": "Cho tam giác đều tâm O. Có bao nhiêu phép quay thuận chiều tâm O góc α với 0° ≤ α ≤ 360°, biến tam giác trên thành chính nó?",
       "answers": [
-        "B = 120°",
-        "B = 60°",
-        "B = 30°",
-        "B = 90°"
+        "3",
+        "4",
+        "2",
+        "5"
       ],
-      "explain": "Góc nội tiếp ∠ABC chắn cung lớn AC có số đo bằng nửa số đo cung bị chắn ⇒ ∠B = 240° / 2 = 120°."
+      "explain": "Với 0° ≤ α ≤ 360°, các phép quay thuận chiều tâm O biến tam giác trên thành chính nó là 0°;120°;240°."
+    },
+    {
+      "question": "Cho ngũ giác đều ABCDE và một điểm P sao cho tam giác DPE đều. Hỏi số đo góc APC bằng bao nhiêu độ?",
+      "answers": [
+        "168",
+        "169",
+        "167",
+        "170"
+      ],
+      "explain": "Số đo mỗi góc của ngũ giác đều là ((5-2).180°)/(5) = 108°. Vì ∆DPE đều nên có EDP(^) = DEP(^) = 60° Ta có: AEP(^) = CDP(^) = 108°-60° = 48°. Vì ABCDE là ngũ giác đều và ∆DPE đều suy ra AE = ED = EP = PD = DC. Do đó, ∆AEP và ∆CDP cân nên APE = CPD = (180°-48°):2 = 66°. Vậy APC(^) = 360°-60°-2.66° = 168°. TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 28: Đường tròn ngoại tiếp và đường tròn nội tiếp của một tam giác Trắc nghiệm Toán 9 Bài 29: Tứ giác nội tiếp Trắc nghiệm tổng hợp Toán 9 Chương 9 Trắc nghiệm Toán 9 Bài 31: Hình trụ và hình nón Trắc nghiệm Toán 9 Bài 32: Hình cầu Trắc nghiệm tổng hợp Toán 9 Chương 10 Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Ngũ giác đều và tam giác đều",
+        "params": {
+          "tag": "Ngũ giác đều và tam giác đều",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 360\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><polygon points=\"180,30 65,100 100,285 260,285 295,100\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><line x1=\"138\" y1=\"190\" x2=\"180\" y2=\"30\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"138\" y1=\"190\" x2=\"100\" y2=\"285\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"138\" y1=\"190\" x2=\"260\" y2=\"285\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"138\" y1=\"190\" x2=\"295\" y2=\"100\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"260\" y1=\"285\" x2=\"295\" y2=\"100\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"190\" y1=\"193\" x2=\"198\" y2=\"203\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"270\" y1=\"193\" x2=\"278\" y2=\"203\" stroke=\"#1e293b\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"30\" r=\"3\" fill=\"#000\"/><circle cx=\"65\" cy=\"100\" r=\"3\" fill=\"#000\"/><circle cx=\"100\" cy=\"285\" r=\"3\" fill=\"#000\"/><circle cx=\"260\" cy=\"285\" r=\"3\" fill=\"#000\"/><circle cx=\"295\" cy=\"100\" r=\"3\" fill=\"#000\"/><circle cx=\"138\" cy=\"190\" r=\"3\" fill=\"#000\"/><text x=\"178\" y=\"15\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#000\">A</text><text x=\"40\" y=\"105\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#000\">B</text><text x=\"80\" y=\"310\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#000\">C</text><text x=\"265\" y=\"310\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#000\">D</text><text x=\"310\" y=\"105\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#000\">E</text><text x=\"115\" y=\"195\" font-family=\"Arial, sans-serif\" font-size=\"20\" font-weight=\"bold\" fill=\"#000\">P</text></svg>"
+        }
+      }
     }
   ],
   "31-1": [
     {
-      "question": "Một hình trụ có bán kính đáy r và chiều cao h ghi trực tiếp trên hình vẽ bên. Thể tích khối trụ bằng:",
+      "question": "Hình chữ nhật có chiều dài 8cm, chiều rộng 6cm. Quay hình chữ nhật đó một vòng quanh chiều dài của nó ta được một hình trụ có chiều cao h và bán kính đáy r Kết luận nào sau đâylà đúng?",
       "answers": [
-        "80π cm³",
-        "40π cm³",
-        "20π cm³",
-        "160π cm³"
+        "r = 6cm;h = 8cm",
+        "r = 8cm;h = 6cm",
+        "r = 4cm;h = 3cm",
+        "r = 3cm;h = 4cm"
       ],
-      "explain": "Từ hình: r = 4 cm, h = 5 cm ⇒ V = πr²h = π·4²·5 = 80π cm³.",
-      "figure": {
-        "type": "solid_3d_dims",
-        "params": {
-          "kind": "cylinder",
-          "r": 4,
-          "h": 5,
-          "tag": "Hình trụ gắn kích thước trực tiếp"
-        }
-      }
+      "explain": "Ta có chiều cao của hình trụ là chiều dài của hình chữ nhật. Suy ra h = 8cm. Lại có bán kính của hình trụ là chiều rộng của hình chữ nhật. Suy ra r = 6cm."
     },
     {
-      "question": "\n            Một thùng nước có dạng hình trụ với chiều cao bằng 2 m và bán kính đáy bằng 0,6 m.  \n            Tính diện tích xung quanh của thùng nước. <br><br>\n        ",
+      "question": "Gọi h,r lần lượt là chiều cao và bán kính đáy của hình trụ (T). Thể tích V của hình trụ (T) có công thức là",
       "answers": [
-        "Diện tích xung quanh = 2,4π m²",
-        "Diện tích xung quanh = 3,6π m²",
-        "Diện tích xung quanh = 5,4π m²",
-        "Diện tích xung quanh = 1,2π m²"
+        "V = πr²h",
+        "V = 4/3πr²h",
+        "V = 2/3πr²h",
+        "V = 1/3πr²h"
       ],
-      "explain": "Diện tích xung quanh hình trụ: S_xq = 2πrh = 2π × 0,6 × 2 = 2,4π m²."
+      "explain": "Thể tích V của hình trụ (T) có công thức là: V = πr²h."
     },
     {
-      "question": "\n            Một thùng nước có dạng hình trụ với chiều cao bằng 1,8 m và bán kính đáy bằng 0,4 m.  \n            Hỏi thùng chứa được bao nhiêu lít nước? (Coi chiều dày của thùng không đáng kể và làm tròn kết quả đến hàng đơn vị của lít) <br><br>\n        ",
+      "question": "Gọi l,h,r lần lượt là độ dài đường sinh, chiều cao và bán kính đáy của hình trụ (T). Diện tích toàn phần S_tp của hình trụ (T) có công thức là",
       "answers": [
-        "Thùng chứa được 905 lít",
-        "Thùng chứa được 724 lít",
-        "Thùng chứa được 452 lít",
-        "Thùng chứa được 1085 lít"
+        "S_tp = 2πrh + 2πr²",
+        "S_tp = πrl + πr²",
+        "S_tp = πrh + πr²",
+        "S_tp = πrl + 2πr²"
       ],
-      "explain": "Thể tích hình trụ: V = πr²h = π × (0,4)² × 1,8 = 0,288π ≈ 0,9048 m³ ≈ 905 lít (làm tròn đến hàng đơn vị)."
+      "explain": "Diện tích toàn phần S_tp của hình trụ (T) có công thức là: S_tp = 2πrh + 2πr²."
+    },
+    {
+      "question": "Diện tích xung quanh của hình nón có bán kính đáy r và chiều cao h là",
+      "answers": [
+        "S_xq = πr√(r² + h²)",
+        "S_xq = πrh",
+        "S_xq = 1/3πr²h",
+        "S_xq = πr√(r²-h²)"
+      ],
+      "explain": "Ta có: l² = h² + r², suy ra l = √(h² + r²). Diện tích xung quanh của hình nón là: S_xq = πrl = πr√(h² + r²)."
     }
   ],
   "31-2": [
     {
-      "question": "\n            Người ta đổ muối thu hoạch được trên cánh đồng muối thành từng đống có dạng hình nón với chiều cao khoảng 1 m và đường kính đáy khoảng 1,8 m.  \n            Hỏi mỗi đống muối có bao nhiêu decimét khối muối? (Làm tròn kết quả đến hàng đơn vị). <br><br>\n        ",
+      "question": "Thể tích của hình nón có bán kính r và chiều cao h là",
       "answers": [
-        "Thể tích = 848 dm³",
-        "Thể tích = 763 dm³",
-        "Thể tích = 942 dm³",
-        "Thể tích = 509 dm³"
+        "V = 1/3πr²h",
+        "V = πr²h",
+        "V = 4/3πr²h",
+        "V = 3πr²h"
       ],
-      "explain": "Bán kính đáy r = 1,8 / 2 = 0,9 m. Thể tích hình nón V = (1/3)πr²h = (1/3)π × (0,9)² × 1 = 0,27π ≈ 0,8482 m³ ≈ 848 dm³."
+      "explain": "Thể tích của hình nón có bán kính bán kính r và chiều cao h là: V = 1/3πr²h II. Thông hiểu"
     },
     {
-      "question": "Người ta đổ muối thu hoạch được trên cánh đồng muối thành từng đống có dạng hình nón với chiều cao 1,2 m và đường kính đáy 2 m. Hỏi mỗi đống muối có bao nhiêu decimét khối muối? (Lấy π ≈ 3,14, làm tròn đến hàng đơn vị).",
+      "question": "Cho hình chữ nhật có chiều dài 3cm, chiều rộng 2cm Quay hình chữ nhật đó một vòng quanh chiều dài của nó ta được một hình trụ có diện tích xung quanh bằng",
       "answers": [
-        "Thể tích = 1256 dm³",
-        "Thể tích = 15,4 dm³",
-        "Thể tích = 22,5 dm³",
-        "Thể tích = 28,3 dm³"
+        "12πcm²",
+        "6πcm²",
+        "12cm²",
+        "18πcm²"
       ],
-      "explain": "\n            - Thể tích của hình nón được tính theo công thức: V = (1/3)πr²h. <br>\n            - Đường kính đáy là 2 m, nên bán kính đáy r = 1 m. <br>\n            - Thay r = 1 m và h = 1,2 m vào công thức, ta có: V = (1/3)π(1)²(1,2) ≈ 1,256 m³. <br>\n            - 1 m³ = 1000 dm³, vậy thể tích là khoảng 1256 dm³. <br><br>\n        "
+      "explain": "Ta mô tả như hình vẽ sau với AB = 3cm,BC = 2cm. Diện tích xung quanh của hình trụ tạo thành là: S_xq = 2πrh = 2π·BC·AB = 2π·2·3 = 12π(cm²)."
+    },
+    {
+      "question": "Cho hình chữ nhật MNPQ có MN = 16cm,NP = 12cm. Khi quay hình chữ nhật đã cho một vòng quanh cạnh MN ta được một hình trụ có diện tích toàn phần (lấy π ≈ 3,14)khoảng",
+      "answers": [
+        "2110,08cm²",
+        "2813,44cm²",
+        "1055,04cm²",
+        "1205,76cm²"
+      ],
+      "explain": "Diện tích toàn phần của hình trụ tạo thành là: S_tp = 2πrh + 2πr² = 2π·NP·MN + 2π·NP² = 2π·12·16 + 2π·12² = 672π ≈ 2110,08(cm²)."
+    },
+    {
+      "question": "Cho hình chữ nhật có chiều dài 10cm, chiều rộng 7cm. Quay hình chữ nhật đó một vòng quanh chiều dài của nó ta được một hình trụ có thể tích bằng",
+      "answers": [
+        "490πcm³",
+        "700πcm³",
+        "980πcm³",
+        "(490π)/(3)cm³"
+      ],
+      "explain": "Theo đề, ta có AB = 10cm,BC = 7cm. Thể tích của hình trụ đó là: V = πr²h = π·BC²·AB = π·7²·10 = 490π(cm³). Vậy thể tích của hình trụ đó bằng 490πcm³."
     }
   ],
   "31-3": [
     {
-      "question": "\n            Một bể chứa nước có dạng hình trụ với chiều cao 4 m và bán kính đáy là 2 m.  \n            Tính diện tích xung quanh của bể chứa nước. <br><br>\n        ",
+      "question": "Cho hình trụ có bán kính đáy r = 8cmvà diện tích toàn phần 564πcm². Chiều cao của hình trụ bằng",
       "answers": [
-        "Diện tích xung quanh = 50,24 m²",
-        "Diện tích xung quanh = 100,48 m²",
-        "Diện tích xung quanh = 25,12 m²",
-        "Diện tích xung quanh = 75,36 m²"
+        "27,25cm",
+        "32,25cm",
+        "70,5cm",
+        "54,5 cm"
       ],
-      "explain": "\n            - Diện tích xung quanh của hình trụ được tính theo công thức: S = 2πrh. <br>\n            - Thay r = 2 m và h = 4 m vào công thức, ta có: S = 2π × 2 × 4 = 50,24 m². Phương án A là đúng. <br><br>\n        "
+      "explain": "Gọi chiều cao của hình trụ là h(cm). Công thức tính diện tích toàn phần của hình trụ là S_tp = 2πr(h + r) Suy ra: 2π·8(h + 8) = 564π Nên h + 8 = 35,25 Do đó h = 27,25(cm). III. Vận dụng"
     },
     {
-      "question": "\n            Một đống cát được đổ vào một thùng hình nón với chiều cao 3 m và bán kính đáy 1,5 m.  \n            Tính thể tích của đống cát. <br><br>\n        ",
+      "question": "Một hình trụ (T) được tạo ra khi quay hình chữ nhật ABCD một vòng quanh cạnh AB. Biết AC = 2a√2 và ACB(^) = 45°. Thể tích V của hình trụ (T) là",
       "answers": [
-        "Thể tích = 21,2 m³",
-        "Thể tích = 31,4 m³",
-        "Thể tích = 14,5 m³",
-        "Thể tích = 23,5 m³"
+        "V = 8πa³",
+        "V = 16πa³",
+        "V = 4πa³",
+        "V = 12πa³"
       ],
-      "explain": "\n            - Thể tích của hình nón được tính theo công thức: V = (1/3)πr²h. <br>\n            - Thay r = 1,5 m và h = 3 m vào công thức, ta có: V = (1/3)π(1,5)²(3) ≈ 21,2 m³. Phương án A là đúng. <br><br>\n        "
+      "explain": "Vì ABCD là hình chữ nhật nên AB⊥BC. Vì tam giác ABC vuông tại B nên: ⦁AB = AC·sinACB(^) = 2a√2·sin45° = 2a. ⦁BC = AC·cosACB(^) = 2a√2·cos45° = 2a. Thể tích V của hình trụ (T) là: V = πr²h = π·BC²·AB = π·(2a)²·2a = 8πa³."
     },
     {
-      "question": "\n            Một ống nước có dạng hình trụ rỗng với chiều cao 2 m và đường kính ngoài là 8 cm, đường kính trong là 6 cm.  \n            Tính thể tích của phần ống nước chứa nước. <br><br>\n        ",
+      "question": "Một hình trụ (T) được tạo ra khi quay hình chữ nhật ABCD một vòng quanh cạnh AB. Biết AC = 2√2 và ∠ACB = 45°. Tính thể tích V của hình trụ (T). (Kết quả làm tròn đến hàng phần mười)",
       "answers": [
-        "Thể tích = 4398 cm³",
-        "Thể tích = 2199 cm³",
-        "Thể tích = 1400 cm³",
-        "Thể tích = 3770 cm³"
+        "25,1",
+        "25,2",
+        "25,0",
+        "25,3"
       ],
-      "explain": "Đổi h = 2 m = 200 cm; R = 4 cm; r = 3 cm. Thể tích phần vật liệu ống: V = πh(R² − r²) = π × 200 × (16 − 9) = 1400π ≈ 4398 cm³."
-    }
-  ],
-  "32-1": [
-    {
-      "question": "Quan sát hình nón gắn kích thước bán kính đáy và độ dài đường sinh trực tiếp trên hình vẽ bên. Diện tích xung quanh hình nón bằng:",
-      "answers": [
-        "30π cm²",
-        "60π cm²",
-        "15π cm²",
-        "48π cm²"
-      ],
-      "explain": "Từ hình: r = 3 cm, l = 10 cm ⇒ Sxq = πrl = 30π cm².",
+      "explain": "Vì ABCD là hình chữ nhật nên AB⊥BC. Vì tam giác ABC vuông tại B nên: ⦁ AB = AC·sinACB(^) = 2√2·sin45° = 2. ⦁ BC = AC·cosACB(^) = 2√2·cos45° = 2. Thể tích V của hình trụ (T) là: V = πr²h = π·BC²·AB = π·2²·2 = 8π.",
       "figure": {
-        "type": "solid_3d_dims",
+        "type": "vietjack_svg",
+        "caption": "Hình trụ quay quanh cạnh AB",
         "params": {
-          "kind": "cone",
-          "r": 3,
-          "l": 10,
-          "tag": "Hình nón gắn r và đường sinh l"
+          "tag": "Hình trụ quay quanh cạnh AB",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><g stroke=\"#0f172a\" stroke-width=\"1.5\" fill=\"none\"><ellipse cx=\"180\" cy=\"80\" rx=\"110\" ry=\"35\"/><path d=\"M 70 80 L 70 200\" stroke-dasharray=\"4,4\"/><path d=\"M 70 200 C 70 235, 290 235, 290 200\" stroke-dasharray=\"4,4\"/><ellipse cx=\"180\" cy=\"200\" rx=\"110\" ry=\"35\" stroke-dasharray=\"4,4\"/><path d=\"M 290 80 L 290 200\"/><line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"250\"/><line x1=\"180\" y1=\"80\" x2=\"290\" y2=\"80\" stroke-dasharray=\"4,4\"/><line x1=\"180\" y1=\"200\" x2=\"290\" y2=\"200\" stroke-dasharray=\"4,4\"/><polygon points=\"180,80 290,200 180,200\" fill=\"#ffedd5\" stroke=\"#1e293b\" stroke-width=\"1.5\"/><line x1=\"180\" y1=\"80\" x2=\"290\" y2=\"200\" stroke=\"#1e293b\" stroke-width=\"1.5\"/></g><g fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-style=\"italic\" font-size=\"18\"><text x=\"135\" y=\"110\">A</text><text x=\"135\" y=\"215\">B</text><text x=\"295\" y=\"225\">C</text><text x=\"295\" y=\"90\">D</text></g><text x=\"215\" y=\"200\" fill=\"#0f172a\" font-family=\"Arial, sans-serif\" font-size=\"16\">45°</text><path d=\"M 265 200 A 35 35 0 0 0 262 182\" stroke=\"#0f172a\" stroke-width=\"1.2\" fill=\"none\"/></svg>"
         }
       }
     },
     {
-      "question": "\n            Người ta thấy rằng lượng sơn cần dùng để sơn kín một mặt cầu bán kính R bằng với lượng sơn cần dùng để sơn kín một hình tròn bán kính 2R (khi độ dày của lớp sơn như nhau) (H.10.24). Từ đó, em hãy dự đoán công thức tính diện tích mặt cầu bán kính R.<br><br>\n            <div class=\"container-img\">\n                <img src=\"assets/images/img1.png\">\n            </div>\n        ",
+      "question": "Cho tam giác ABC vuông tại A có BC = 20 cm, AB = 16 cm. Quay tam giác ABC quanh cạnh AB ta được một hình nón có diện tích toàn phần bằng bao nhiêu? (Lấy pi = 3,14 kết quả làm tròn đến hàng đơn vị)",
       "answers": [
-        "S = 4πR²",
-        "S = 4πR",
-        "S = πR²",
-        "S = 4R²"
+        "1206",
+        "1207",
+        "1205",
+        "1208"
       ],
-      "explain": "\n            Diện tích hình tròn bán kính 2R là: S = π . (2R)² = 4πR². <br><br>\n            Ta thấy lượng sơn cần dùng để sơn kín một mặt cầu bán kính R bằng với lượng sơn cần dùng để sơn kín một hình tròn bán kính 2R.<br><br>\n            Do đó, ta dự đoán công thức tính diện tích mặt cầu là bán kính R là: \n            S = 4πR².\n        "
+      "explain": "Hình nón được tạo thành có đường sinh l = BC = 20 cm, chiều cao h = AB = 16 cm. Ta có l² = h² + r² suy ra r² = l² - h² = 20² - 16² = 144 Do đó bán kính của hình nón là r = 12 cm. Diện tích toàn phần cần tìm là: S_tp = πr(l + r) = π.AC(BC + AC) = π.12(20 + 12) =384π ≈ 1206 (cm²). TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 28: Đường tròn ngoại tiếp và đường tròn nội tiếp của một tam giác Trắc nghiệm Toán 9 Bài 29: Tứ giác nội tiếp Trắc nghiệm Toán 9 Bài 30: Đa giác đều Trắc nghiệm tổng hợp Toán 9 Chương 9 Trắc nghiệm Toán 9 Bài 32: Hình cầu Trắc nghiệm tổng hợp Toán 9 Chương 10 Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Quay tam giác vuông tạo thành hình nón",
+        "params": {
+          "tag": "Quay tam giác vuông tạo thành hình nón",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><g transform=\"translate(0, -5)\"><line x1=\"105\" y1=\"35\" x2=\"105\" y2=\"190\" stroke=\"#d4af37\" stroke-width=\"2.5\"/><polygon points=\"105,45 105,170 30,170\" fill=\"#fef08a\" opacity=\"0.85\"/><line x1=\"105\" y1=\"45\" x2=\"30\" y2=\"170\" stroke=\"#b45309\" stroke-width=\"1.8\"/><line x1=\"30\" y1=\"170\" x2=\"105\" y2=\"170\" stroke=\"#b45309\" stroke-width=\"1.8\"/><rect x=\"92\" y=\"157\" width=\"13\" height=\"13\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><path d=\"M 90 105 C 96 100 96 110 90 105\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\"/><polygon points=\"88,103 92,107 90,111\" fill=\"#dc2626\"/><text x=\"114\" y=\"53\" fill=\"#1e293b\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-style=\"italic\">B</text><text x=\"114\" y=\"175\" fill=\"#1e293b\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-style=\"italic\">A</text><text x=\"15\" y=\"182\" fill=\"#1e293b\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-style=\"italic\">C</text><text x=\"75\" y=\"203\" fill=\"#1e293b\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-style=\"italic\">a)</text><path d=\"M 162 103 Q 170 95 178 103\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><polygon points=\"176,98 185,103 176,108\" fill=\"#dc2626\"/><g transform=\"translate(60, 0)\"><line x1=\"215\" y1=\"15\" x2=\"215\" y2=\"200\" stroke=\"#d4af37\" stroke-width=\"2.5\"/><polygon points=\"215,35 150,170 215,170\" fill=\"#eab308\" opacity=\"0.5\"/><path d=\"M 140 170 C 140 150 290 150 290 170\" fill=\"#fef08a\" opacity=\"0.6\" stroke=\"#b45309\" stroke-dasharray=\"4,3\" stroke-width=\"1.5\"/><path d=\"M 140 170 C 140 190 290 190 290 170\" fill=\"#fef08a\" opacity=\"0.7\" stroke=\"#b45309\" stroke-width=\"1.8\"/><line x1=\"215\" y1=\"35\" x2=\"140\" y2=\"170\" stroke=\"#b45309\" stroke-width=\"1.8\"/><line x1=\"215\" y1=\"35\" x2=\"290\" y2=\"170\" stroke=\"#b45309\" stroke-width=\"1.8\"/><line x1=\"215\" y1=\"35\" x2=\"215\" y2=\"170\" stroke=\"#b45309\" stroke-dasharray=\"4,3\" stroke-width=\"1.5\"/><rect x=\"202\" y=\"157\" width=\"13\" height=\"13\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><circle cx=\"220\" cy=\"105\" r=\"2\" fill=\"#dc2626\"/><text x=\"226\" y=\"43\" fill=\"#1e293b\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-style=\"italic\">B</text><text x=\"225\" y=\"175\" fill=\"#1e293b\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-style=\"italic\">A</text><text x=\"130\" y=\"182\" fill=\"#1e293b\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-style=\"italic\">C</text><text x=\"215\" y=\"203\" fill=\"#1e293b\" font-family=\"Arial, sans-serif\" font-size=\"18\" font-style=\"italic\">b)</text></g></g></svg>"
+        }
+      }
+    }
+  ],
+  "32-1": [
+    {
+      "question": "Hình cầu tâm O bán kính R được tạo ra khi quay",
+      "answers": [
+        "nửa hình tròn tâm O bán kính R quanh đường kính của nó",
+        "tam giác vuông quanh cạnh góc vuông",
+        "hình chữ nhật quanh một cạnh của nó",
+        "nửa đường tròn tâm O bán kính R quanh đường kính của nó"
+      ],
+      "explain": "Hình cầu tâm O bán kính R được tạo ra khi quay nửa hình tròn tâm O bán kính R quanh đường kính của nó."
     },
     {
-      "question": "\n            Khinh khí cầu đầu tiên được phát minh bởi anh em nhà Montgolfier (người Pháp) vào năm 1782. Chuyến bay đầu tiên của hai anh em trên khinh khí cầu được thực hiện vào ngày 4 tháng 6 năm 1783 trên bầu trời  Place des Cordeliers ở Annonay (nước Pháp) (theo cand.com.vn). Giả sử một khinh khí cầu có dạng hình cầu với đường kính bằng 11 m. Tính diện tích khinh khí cầu đó (làm tròn kết quả đến hàng đơn vị của m²).<br><br>\n            <div class=\"container-img\">\n                <img src=\"assets/images/img2.png\">\n            </div>\n        ",
+      "question": "Cho hình vẽ dưới đây. Bán kính hình cầu bằng",
       "answers": [
-        "Khoảng 380m²",
-        "Khoảng 390m²",
-        "Khoảng 370m²",
-        "Khoảng 410m²"
+        "5cm",
+        "√10cm",
+        "10cm",
+        "20cm"
       ],
-      "explain": "\n            - Diện tích bề mặt của hình cầu được tính theo công thức: S = 4πr², trong đó r là bán kính. <br>\n            - Đường kính của khinh khí cầu là 11 m, nên bán kính r = 11/2 = \n            5,5 m. <br>\n            - Thay r = 5,5 m vào công thức, ta có: S = 4π(5,5)² ≈ 380 m².<br><br>\n        "
+      "explain": "Quan sát hình vẽ, ta thấy hình cầu có độ dài đường kính là 10cm. Suy ra bán kính của hình cầu là: R = 10/2 = 5(cm).",
+      "figure": {
+        "type": "vietjack_svg",
+        "caption": "Hình cầu đường kính 10 cm",
+        "params": {
+          "tag": "Hình cầu đường kính 10 cm",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"100%\" height=\"100%\" rx=\"8\" fill=\"#ffffff\"/><g transform=\"translate(130, 110)\"><ellipse cx=\"0\" cy=\"0\" rx=\"90\" ry=\"90\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.5\"/><ellipse cx=\"0\" cy=\"0\" rx=\"90\" ry=\"25\" fill=\"none\" stroke=\"#2563eb\" stroke-dasharray=\"4,3\" stroke-width=\"1.5\"/><ellipse cx=\"0\" cy=\"0\" rx=\"25\" ry=\"90\" fill=\"none\" stroke=\"#2563eb\" stroke-dasharray=\"4,3\" stroke-width=\"1.5\"/><line x1=\"0\" y1=\"-90\" x2=\"0\" y2=\"90\" stroke=\"#2563eb\" stroke-dasharray=\"4,3\" stroke-width=\"1.5\"/><circle cx=\"0\" cy=\"-90\" r=\"2\" fill=\"#000\"/><circle cx=\"0\" cy=\"90\" r=\"2\" fill=\"#000\"/><circle cx=\"0\" cy=\"0\" r=\"2.5\" fill=\"#000\"/><text x=\"-16\" y=\"6\" fill=\"#dc2626\" font-style=\"italic\" font-weight=\"bold\" font-family=\"Arial, sans-serif\" font-size=\"14\">O</text></g><g transform=\"translate(255, 15)\"><line x1=\"-10\" y1=\"0\" x2=\"10\" y2=\"0\" stroke=\"#16a34a\" stroke-dasharray=\"3,2\" stroke-width=\"1.5\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"190\" stroke=\"#16a34a\" stroke-width=\"1.5\"/><polygon points=\"0,0 -4,8 4,8\" fill=\"#16a34a\"/><polygon points=\"0,190 -4,182 4,182\" fill=\"#16a34a\"/></g><g transform=\"translate(255, 205)\"><line x1=\"-10\" y1=\"0\" x2=\"10\" y2=\"0\" stroke=\"#16a34a\" stroke-dasharray=\"3,2\" stroke-width=\"1.5\"/></g><text x=\"285\" y=\"105\" fill=\"#dc2626\" font-style=\"italic\" font-weight=\"bold\" font-family=\"Arial, sans-serif\" font-size=\"15\">10 cm</text></svg>"
+        }
+      }
+    },
+    {
+      "question": "Khi cắt hình cầu tâm O bán kính R bởi một mặt phẳng bất kỳ thì mặt cắt thu được luôn là một",
+      "answers": [
+        "hình tròn",
+        "hình vuông",
+        "hình chữ nhật",
+        "hình tam giác"
+      ],
+      "explain": "Nếu cắt một hình cầu bởi một mặt phẳng thì phần chung giữa chúng là một hình tròn (như hình vẽ)."
+    },
+    {
+      "question": "Mặt cầu bán kính R có diện tích là",
+      "answers": [
+        "S = 4πR²",
+        "S = 4/3πR³",
+        "S = 4πR³",
+        "S = πR²"
+      ],
+      "explain": "Mặt cầu tâm O bán kính R có diện tích là: S = 4πR²."
     }
   ],
   "32-2": [
     {
-      "question": "Một quả bóng có dạng hình cầu với bán kính 7 cm. Tính thể tích của quả bóng này (lấy π ≈ 3,14, làm tròn kết quả đến hàng đơn vị của cm³).",
+      "question": "Hình cầu bán kính R có thể tích bằng",
       "answers": [
-        "Thể tích = 1436 cm³",
-        "Thể tích = 1547 cm³",
-        "Thể tích = 1098 cm³",
-        "Thể tích = 1256 cm³"
+        "V = 4/3πR³",
+        "V = 4πR³",
+        "V = 4πR²",
+        "V = πR²"
       ],
-      "explain": "\n            - Thể tích của hình cầu được tính theo công thức: V = (4/3)πr³. <br>\n            - Bán kính của quả bóng là 7 cm, vậy thể tích là: V = (4/3)π(7)³ ≈ 1436 cm³. <br><br>\n        "
+      "explain": "Thể tích hình cầu đã cho là: V = 4/3πR³. II. Thông hiểu"
     },
     {
-      "question": "\n            Một thùng chứa có dạng hình trụ với chiều cao 10 m và bán kính đáy 3 m.  \n            Tính thể tích của thùng chứa này. <br><br>\n        ",
+      "question": "Hình cầu tâm O bán kính R có diện tích bề mặt bằng 4πm² thì có bán kính R là",
       "answers": [
-        "Thể tích = 282,74 m³",
-        "Thể tích = 254,47 m³",
-        "Thể tích = 314,16 m³",
-        "Thể tích = 100,53 m³"
+        "R = 1m",
+        "R = 3m",
+        "R = 2m",
+        "R = 4m"
       ],
-      "explain": "\n            - Thể tích của hình trụ được tính theo công thức: V = πr²h. <br>\n            - Thay r = 3 m và h = 10 m vào công thức, ta có: V = π(3)²(10) ≈ 282,74 m³. <br><br>\n        "
+      "explain": "Công thức diện tích bề mặt của hình cầu là S = 4πR². Suy ra R² = S/4π = 4π/4π = 1. Do đó R = 1m."
     },
     {
-      "question": "\n            Một đống cát được đổ vào một thùng hình nón với chiều cao 4 m và bán kính đáy 2 m.  \n            Tính thể tích của đống cát này. <br><br>\n        ",
+      "question": "Một mặt cầu có đường kính d = 30cm. Diện tích mặt cầu đó bằng",
       "answers": [
-        "Thể tích = 16,76 m³",
-        "Thể tích = 12,57 m³",
-        "Thể tích = 18,84 m³",
-        "Thể tích = 22,57 m³"
+        "900πcm²",
+        "225cm²",
+        "225πcm²",
+        "900cm²"
       ],
-      "explain": "\n            - Thể tích của hình nón được tính theo công thức: V = (1/3)πr²h. <br>\n            - Thay r = 2 m và h = 4 m vào công thức, ta có: V = (1/3)π(2)²(4) ≈ 16,76 m³. <br><br>\n        "
+      "explain": "Bán kính của mặt cầu đó là: R = d/2 = 30/2 = 15(cm). Diện tích mặt cầu đó là: S = 4πR² = 4π·15² = 900π(cm²)."
+    },
+    {
+      "question": "Cho hình cầu có đường kính của đường tròn lớn là 50dm. Thể tích hình cầu đó bằng",
+      "answers": [
+        "(62500π)/(3)dm³",
+        "15625πdm³",
+        "(15625π)/(3)dm³",
+        "62500πdm³"
+      ],
+      "explain": "Bán kính của hình cầu đó là: R = 50/2 = 25(dm). Thể tích của hình cầu đó là: V = 4/3πR³ = 4/3π·25³ = (62500π)/(3)(dm³)."
     }
   ],
   "32-3": [
     {
-      "question": "Tứ giác ABCD nội tiếp trong một đường tròn, biết ∠A = 60°, ∠D = 90°. Hỏi số đo của ∠B?",
+      "question": "Một quả bóng bi-a có dạng hình cầu, biết đường kính của nó bằng 61mm. Độ dài đường tròn lớn của quả bóng bi-a (lấy π ≈ 3,14) khoảng",
       "answers": [
-        "Góc B = 90°",
-        "Góc B = 120°",
-        "Góc B = 60°",
-        "Góc B = 150°"
+        "191,54mm",
+        "95,77mm",
+        "182,65mm",
+        "150,68mm"
       ],
-      "explain": "Trong tứ giác nội tiếp, tổng số đo hai góc đối bằng 180° ⇒ ∠B = 180° − ∠D = 180° − 90° = 90°."
+      "explain": "Độ dài đường tròn lớn của quả bóng bi-a hình cầu là chu vi hình tròn có đường kính bằng đường kính của quả bóng bi-a hình cầu. Suy ra độ dài đường tròn lớn của quả bóng bi-a là: C = πd = 61π ≈ 61·3,14 = 191,54(mm). III. Vận dụng"
     },
     {
-      "question": "\n            Trong tam giác vuông ABC, góc A = 30° và cạnh đối diện góc A là 5 cm. Tính độ dài cạnh huyền của tam giác. <br><br>\n        ",
+      "question": "Một tháp nước có bể chứa là một hình cầu, bán kính phía trong đo được là 6m. Người ta dự tínhlượng nước đựng đầy trong tháp đó đủ dùng cho một khu dân cư trong một ngày. Cho biết khu dân cư đócó 6520 người. Hỏi người ta đã dự tính mức bình quân mỗi người dùng bao nhiêu lít nước trong một ngày (lấy π ≈ 3,14)?",
       "answers": [
-        "Cạnh huyền = 10 cm",
-        "Cạnh huyền = 8 cm",
-        "Cạnh huyền = 5√3 cm",
-        "Cạnh huyền = 5/√3 cm"
+        "139 lít",
+        "140 lít",
+        "138 lít",
+        "141lít"
       ],
-      "explain": "\n            - Trong tam giác vuông, ta sử dụng công thức sin để tính cạnh huyền: sin(30°) = đối/huyền. <br>\n            - sin(30°) = 1/2, vậy 1/2 = 5/huyền. <br>\n            - Suy ra cạnh huyền = 10 cm. <br><br>\n        "
+      "explain": "Dung tích của bể chứa là: V = 4/3πR³ ≈ 4/3·3,14·6³ = 904,320(m³) = 904320(dm³) = 904320(l). Số lít nước người ta đã dự tính mức bình quân mỗi người dùng trong một ngày là: 904320:6520 ≈ 139(l). Do đó người ta đã dự tính mức bình quân mỗi người dùng 139lít nước trong một ngày."
     },
     {
-      "question": "\n            Trong một tứ giác ABCD nội tiếp, biết góc A = 45°, góc B = 90°. Hỏi góc C là bao nhiêu? <br><br>\n        ",
+      "question": "Một tháp nước có bể chứa là một hình cầu, bán kính phía trong đo được là 6 m. Người ta dự tính lượng nước đựng đầy trong tháp đó đủ dùng cho một khu dân cư trong một ngày. Cho biết khu dân cư đó có 6520 người. Hỏi người ta đã dự tính mức bình quân mỗi người dùng bao nhiêu lít nước trong một ngày? (lấy π ≈ 3,14, kết quả làm tròn đến hàng đơn vị)",
       "answers": [
-        "Góc C = 135°",
-        "Góc C = 45°",
-        "Góc C = 90°",
-        "Góc C = 60°"
+        "139",
+        "140",
+        "138",
+        "141"
       ],
-      "explain": "\n            - Trong tứ giác nội tiếp, tổng số đo hai góc đối diện bằng 180°. <br>\n            - Góc A = 45° và góc B = 90°, nên góc C = 180° - 45° = 135°. <br><br>\n        "
+      "explain": "Dung tích của bể chứa là: V = 4/3πR³ ≈ 4/3·3,14·6³ = 904,320 (m³) = 904 320 (dm³) = 904 320 (l) Số lít nước người ta đã dự tính mức bình quân mỗi người dùng trong một ngày là: 904 320: 6 520 ≈ 139 (l) Do đó người ta đã dự tính mức bình quân mỗi người dùng 139 lít nước trong một ngày."
     },
     {
-      "question": "\n            Trong tam giác vuông ABC, với góc B = 90°, cạnh AB = 6 cm và cạnh BC = 8 cm. Tính độ dài cạnh AC. <br><br>\n        ",
+      "question": "Một tháp nước có bể chứa là một hình cầu, đường kính bên trong của bể đo được là 6 mét. Người ta dự tính lượng nước đựng đầy trong bể đủ dùng cho một khu dân cư trong 5 ngày. Cho biết khu dân cư đó có 1304 người. Hỏi người ta đã dự tính mức bình quân mỗi người dùng bao nhiêu lít nước trong một ngày? (Lấy π ≈ 3,14, kết quả làm tròn đến chữ số thập phân thứ nhất).",
       "answers": [
-        "Cạnh AC = 10 cm",
-        "Cạnh AC = 12 cm",
-        "Cạnh AC = 14 cm",
-        "Cạnh AC = 7 cm"
+        "86,9",
+        "87,0",
+        "86,8",
+        "87,1"
       ],
-      "explain": "\n            - Trong tam giác vuông, ta sử dụng định lý Pythagoras: AC² = AB² + BC². <br>\n            - AC² = 6² + 8² = 36 + 64 = 100. <br>\n            - AC = √100 = 10 cm. <br><br>\n        "
-    },
-    {
-      "question": "\n            Tính diện tích của một hình tròn có bán kính 4 cm. (Làm tròn kết quả đến hàng đơn vị). <br><br>\n        ",
-      "answers": [
-        "Diện tích = 50 cm²",
-        "Diện tích = 60 cm²",
-        "Diện tích = 70 cm²",
-        "Diện tích = 40 cm²"
-      ],
-      "explain": "\n            - Diện tích của hình tròn được tính theo công thức: S = πr². <br>\n            - Với bán kính r = 4 cm, ta có: S = π(4)² ≈ 50,27 cm². Làm tròn đến hàng đơn vị, ta có diện tích = 50 cm². <br><br>\n        "
+      "explain": "Bán kính hình cầu của bể nước là R = 6: 2 = 3 (m) Thể tích của bể nước hình cầu là: V = 4/3πR³ = 4/3·3,14·3³ =113,04 (m³) = 113 040 (dm³) Lượng nước chứa đầy bể xấp xỉ 113 040 lít nước. Lượng nước trung bình mỗi người dùng trong một ngày là: 113 040: 1 304 ≈ 85,9 (l). TRẮC NGHIỆM ONLINE Xem thêm bài tập trắc nghiệm Toán lớp 9 Kết nối tri thức có đáp án hay khác: Trắc nghiệm Toán 9 Bài 28: Đường tròn ngoại tiếp và đường tròn nội tiếp của một tam giác Trắc nghiệm Toán 9 Bài 29: Tứ giác nội tiếp Trắc nghiệm Toán 9 Bài 30: Đa giác đều Trắc nghiệm tổng hợp Toán 9 Chương 9 Trắc nghiệm Toán 9 Bài 31: Hình trụ và hình nón Trắc nghiệm tổng hợp Toán 9 Chương 10 Xem thêm các tài liệu học tốt lớp 9 hay khác: Giải sgk Toán 9 Kết nối tri thức Giải SBT Toán 9 Kết nối tri thức HOT 1000+ đề thi cuối kì 1 lớp 1-12 đầy đủ các môn (Update 2026) (chỉ từ 60k) TÀI LIỆU CLC DÀNH CHO GIÁO VIÊN VÀ PHỤ HUYNH LỚP 9 Bộ giáo án, bài giảng powerpoint, đề thi file word có đáp án 2026 tại https://tailieugiaovien.com.vn/ Hỗ trợ zalo: VietJack Official Tổng đài hỗ trợ đăng ký: 084 283 45 85 Đề thi vào 10 các sở Hà Nội, Tp. Hồ Chí Minh. 41 tài liệu Giáo án Word 9 95 tài liệu Đề thi giữa kì, cuối kì 9 254 tài liệu Chuyên đề dạy thêm Toán, Lí, Hóa. 9 71 tài liệu Đề thi HSG 9 8 tài liệu Bài giảng Powerpoint 9 42 tài liệu Xem tất cả tài liệu Công cụ giáo viên (2048.VN) Tạo- trộn đề thi miễn phí từ file PDF, Word, Giao bài nhanh chóng, Hoàn toàn Free Tạo đề, số hóa đề thi từ PDF/Word/Excel Nhập đề nhanh, trích xuất nội dung tự động. Trộn đề thành nhiều mã, Download/In đề thi offline Tạo nhiều mã đề khác nhau, xuất file hoặc in dễ dàng. Quản lý lớp học Theo dõi học sinh, điểm số và kết quả học tập trực quan. Giao bài tập, tổ chức thi kiểm tra trực tuyến Giao bài, chấm điểm và thống kê kết quả ngay trên hệ thống. Khám phá công cụ Loạt bài Giải sgk Toán 9 Tập 1 & Tập 2 của chúng tôi được biên soạn bám sát nội dung sgk Toán 9 Kết nối tri thức (NXB Giáo dục). Trang trước Trang sau Giải bài tập lớp 9 Kết nối tri thức khác Soạn văn 9 (hay nhất) Soạn văn 9 (ngắn nhất) Giải sgk Toán 9 Giải Tiếng Anh 9 Global Success Giải sgk Khoa học tự nhiên 9 Giải sgk Lịch Sử 9 Giải sgk Địa Lí 9 Giải sgk Giáo dục công dân 9 Giải sgk Tin học 9 Giải sgk Công nghệ 9 Giải sgk Hoạt động trải nghiệm 9 Giải sgk Âm nhạc 9 Giải sgk Mĩ thuật 9 Zalo Hỗ trợ trực tuyến 24/7 Tư vấn tài liệu, khóa học VietJack FREE Công cụ giáo viên Tạo đề online từ PDF / Word Trộn nhiều mã đề, in Offline Giao bài online, Quản lí lớp học Khám phá công cụ (2048.VN) Giải bài tập Lớp 12 Lớp 11 Lớp 10 Lớp 9 Lớp 8 Lớp 7 Lớp 6 Lớp 5 Lớp 4 Lớp 3 Lớp 2 Lớp 1 Tài liệu giáo viên VIP Đề thi & Đáp án Giáo án Bài giảng PowerPoint ĐGNL & Tốt nghiệp Khóa học online Phòng luyện thi Hỏi đáp Sách Công cụ giáo viên FREE Tạo đề online từ PDF/Word Trộn đề thi thành nhiều mã đề Tổ chức thi / Giao bài tập CÔNG TY TNHH ĐẦU TƯ VÀ DỊCH VỤ GIÁO DỤC VIETJACK Số giấy chứng nhận đăng ký kinh doanh: 0108307822, ngày cấp: 04/06/2018, nơi cấp: Sở Kế hoạch và Đầu tư thành phố Hà Nội. Chính sách Chính sách bảo mật Hình thức thanh toán Chính sách đổi trả khóa học Chính sách hủy khóa học Liên hệ Bản quyền Về chúng tôi --> Liên hệ với chúng tôi Tầng 2, G4 - G5 Tòa nhà Five Star Garden, số 2 Kim Giang, Phường Khương Đình, Hà Nội Phone: 084 283 45 85 Email: hotro@vietjack.com"
     }
   ]
 };
