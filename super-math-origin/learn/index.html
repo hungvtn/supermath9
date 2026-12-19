@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperMath9 — Học Toán 9 Chương trình GDPT 2018</title>
+    <link rel="manifest" href="../manifest.json">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <div class="screen">
+        <nav class="sidebar">
+            <div class="nav-brand">
+                <img class="favicon" src="assets/images/math-logo.svg" alt="SuperMath9">
+                <span class="brand-title">SuperMath9</span>
+            </div>
+
+            <div class="nav-links">
+                <a class="nav-item active" href="./">
+                    <img src="assets/images/book-logo.svg" alt="">
+                    <span>Học bài</span>
+                </a>
+                <a class="nav-item" href="../exercise/">
+                    <img src="assets/images/exercise-logo.svg" alt="">
+                    <span>60+ Đề thi</span>
+                </a>
+                <a class="nav-item" href="3d-lab/">
+                    <span style="font-size:1.15rem;">🧊</span>
+                    <span>Phòng Lab 3D</span>
+                </a>
+                <a class="nav-item" href="graph-studio/">
+                    <span style="font-size:1.15rem;">📈</span>
+                    <span>Đồ thị động</span>
+                </a>
+                <a class="nav-item" href="../exercise/analytics/">
+                    <span style="font-size:1.15rem;">📊</span>
+                    <span>Dự đoán điểm</span>
+                </a>
+                <a class="nav-item" href="../ai-tutor/">
+                    <span style="font-size:1.15rem;">🤖</span>
+                    <span>Gia sư AI</span>
+                </a>
+                <a class="nav-item" href="../guide/">
+                    <span style="font-size:1.15rem;">📘</span>
+                    <span>Hướng dẫn</span>
+                </a>
+                <a class="nav-item" href="../link/">
+                    <img src="assets/images/link-logo.svg" alt="">
+                    <span>Tham khảo</span>
+                </a>
+            </div>
+
+            <div class="nav-footer">
+                <div id="learn-auth-slot"></div>
+                <div id="learn-theme-slot"></div>
+            </div>
+        </nav>
+
+        <main class="mid-section">
+            <div id="resume-lesson-slot"></div>
+
+            <header class="learn-hero">
+                <div class="hero-top-row">
+                    <div class="hero-text">
+                        <h1>Toán 9 — Chương trình Mới (GDPT 2018)</h1>
+                        <p>30+ bài học chuẩn SGK Kết nối tri thức • Đã mở khóa toàn bộ để tự do ôn tập</p>
+                    </div>
+                    <div class="hero-progress-pill" id="overall-progress-pill">
+                        <span id="progress-summary-text">Đã làm: 0 / 94 • Điểm TB: 0.0</span>
+                        <div class="mini-progress-track">
+                            <div class="mini-progress-fill" id="overall-progress-fill" style="width:0%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-controls">
+                    <div class="search-box">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" id="unit-search" placeholder="Tìm bài học, chương...">
+                    </div>
+                    <div class="filter-pills">
+                        <button type="button" class="filter-pill active" data-vol="all">Tất cả (30+)</button>
+                        <button type="button" class="filter-pill" data-vol="1">Tập 1 (1–17)</button>
+                        <button type="button" class="filter-pill" data-vol="2">Tập 2 (18–32)</button>
+                        <button type="button" class="filter-pill" data-vol="done">Đã làm ✓</button>
+                        <button type="button" class="filter-pill" data-vol="todo">Chưa làm</button>
+                    </div>
+                </div>
+            </header>
+
+            <div id="units-container" class="units-container"></div>
+        </main>
+
+        <aside class="right-section">
+            <div id="learn-streak-slot"></div>
+            <div class="aside-card identity-card" id="identity-container"></div>
+        </aside>
+    </div>
+
+    <script type="module" src="scripts/main.js"></script>
+</body>
+</html>

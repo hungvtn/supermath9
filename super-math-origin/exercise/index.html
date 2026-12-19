@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luyện Đề Thi Toán 9 &amp; Tuyển Sinh Vào 10 — SuperMath9</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="screen">
+        <header class="top-section">
+            <a class="learn-link" href="../learn/" title="Quay lại Học bài">
+                <img src="contest/assets/images/turn-back.svg" class="learn-logo" alt="Quay lại">
+                <span>Học bài</span>
+            </a>
+            <h1>Bộ 60+ Đề Thi Toán 9 &amp; Tuyển Sinh Vào 10 (2026)</h1>
+            <div class="header-right-tools">
+                <div id="exercise-auth-slot"></div>
+                <div id="exercise-theme-slot"></div>
+            </div>
+        </header>
+
+        <main class="page-wrap">
+            <div id="resume-exam-slot"></div>
+
+            <!-- Progress Evaluation Dashboard -->
+            <section class="progress-dashboard" id="progress-dashboard">
+                <div class="dash-main">
+                    <div>
+                        <div class="dash-eyebrow">📊 Đánh giá tiến trình luyện đề</div>
+                        <h2 id="dash-rating">Chưa bắt đầu luyện đề</h2>
+                        <p id="dash-subtitle">Hãy chọn một đề thi bên dưới để bắt đầu đánh giá năng lực.</p>
+                    </div>
+                    <div class="dash-kpis">
+                        <div class="kpi-box">
+                            <div class="kpi-val" id="kpi-done">0 / 60</div>
+                            <div class="kpi-lbl">Đề đã làm</div>
+                        </div>
+                        <div class="kpi-box">
+                            <div class="kpi-val" id="kpi-avg">0.0</div>
+                            <div class="kpi-lbl">Điểm trung bình</div>
+                        </div>
+                        <div class="kpi-box">
+                            <div class="kpi-val" id="kpi-best">0.0</div>
+                            <div class="kpi-lbl">Điểm cao nhất</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="dash-bars" id="dash-category-bars"></div>
+            </section>
+
+            <div class="main-grid">
+                <!-- Exam Catalog Selector -->
+                <section class="catalog-container">
+                    <div class="catalog-top">
+                        <h2>Chọn Đề Thi Chuẩn Chương Trình Mới (GDPT 2018)</h2>
+                        <div class="time-input-group">
+                            <label for="timeInput">Thời gian tùy chỉnh:</label>
+                            <input id="timeInput" type="text" class="timeInput" value="" placeholder="Mặc định">
+                            <span>phút</span>
+                        </div>
+                    </div>
+
+                    <div class="category-tabs" id="category-tabs"></div>
+
+                    <div class="filter-bar">
+                        <div class="search-box">
+                            <span>🔍</span>
+                            <input type="text" id="exam-search" placeholder="Tìm tên đề hoặc chuyên đề...">
+                        </div>
+                        <div class="status-pills">
+                            <button type="button" class="status-pill active" data-status="all">Tất cả</button>
+                            <button type="button" class="status-pill" data-status="todo">Chưa làm</button>
+                            <button type="button" class="status-pill" data-status="done">Đã làm ✓</button>
+                        </div>
+                    </div>
+
+                    <div class="exam-list-grid" id="exam-list-grid"></div>
+                </section>
+
+                <!-- Right Column: Structure + History -->
+                <aside class="side-column">
+                    <section class="rules-card">
+                        <h3>Công cụ &amp; Hướng dẫn nhanh</h3>
+                        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;">
+                            <a href="analytics/" style="padding:7px 12px;border-radius:8px;background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:0.84rem;text-decoration:none;">📊 Dự đoán điểm</a>
+                            <a href="../learn/3d-lab/" style="padding:7px 12px;border-radius:8px;background:var(--primary-soft);color:var(--primary);font-weight:700;font-size:0.84rem;text-decoration:none;">🧊 Lab 3D</a>
+                            <a href="../learn/graph-studio/" style="padding:7px 12px;border-radius:8px;background:var(--primary-soft);color:var(--primary);font-weight:700;font-size:0.84rem;text-decoration:none;">📈 Đồ thị động</a>
+                            <a href="../guide/" style="padding:7px 12px;border-radius:8px;background:var(--bg-surface-2);color:var(--text-primary);border:1px solid var(--border-color);font-weight:700;font-size:0.84rem;text-decoration:none;">📘 Hướng dẫn</a>
+                        </div>
+                        <h3>Cấu trúc đề (Tổng 10 điểm)</h3>
+                        <ul class="structure-list">
+                            <li><strong>Phần I — Trắc nghiệm:</strong> 12 câu × 0,25đ = <strong>3,0đ</strong></li>
+                            <li><strong>Phần II — Tự luận ngắn:</strong> 9 câu = <strong>7,0đ</strong>
+                                <div class="diff-pills">
+                                    <span class="diff-pill easy">2 Dễ (0,5đ)</span>
+                                    <span class="diff-pill medium">4 TB (0,75đ)</span>
+                                    <span class="diff-pill hard">3 Khó (1,0đ)</span>
+                                </div>
+                            </li>
+                            <li><strong>Hình học:</strong> Tự động vẽ hình SVG 2 giai đoạn (đề bài &amp; lời giải).</li>
+                        </ul>
+                    </section>
+
+                    <section class="history-exam">
+                        <h3>Lịch sử bài làm gần đây</h3>
+                        <div class="storage-exams"></div>
+                    </section>
+                </aside>
+            </div>
+        </main>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phòng Lab Hình Khối 3D Toán 9 — SuperMath9</title>
+    <link rel="stylesheet" href="../../styles/theme.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="../index.html" class="back-btn">← Học bài SGK</a>
+        <div class="lab-title">🧊 Phòng Thí Nghiệm Hình Khối 3D (Chương X Toán 9)</div>
+        <div id="lab-theme-slot"></div>
+    </header>
+
+    <main class="lab-container">
+        <aside class="control-panel">
+            <div class="section-title">1. Chọn Hình Khối Thực Tiễn</div>
+            <div class="btn-group">
+                <button type="button" class="preset-btn active" data-preset="cylinder">🥫 Hình Trụ Tròn Xoay (Bài 31)</button>
+                <button type="button" class="preset-btn" data-preset="cone">🍦 Hình Nón Tròn Xoay (Bài 31)</button>
+                <button type="button" class="preset-btn" data-preset="sphere">⚽ Hình Cầu &amp; Mặt Cắt (Bài 32)</button>
+            </div>
+
+            <div class="section-title">2. Công Thức &amp; Kết Quả Tính</div>
+            <div class="info-card" id="infoContent"></div>
+
+            <div class="section-title">3. Thanh Trượt Bán Kính &amp; Chiều Cao</div>
+            <div class="slider-group" id="slidersContainer"></div>
+
+            <div class="section-title">4. Liên Hệ Bài Học SGK</div>
+            <div class="info-card" id="sgkLinkCard"></div>
+        </aside>
+
+        <section class="canvas-panel">
+            <div class="canvas-wrapper">
+                <canvas id="threeCanvas"></canvas>
+                <div class="canvas-toolbar">
+                    <button type="button" class="tool-btn" id="zoomInBtn">Phóng to (+)</button>
+                    <button type="button" class="tool-btn" id="zoomOutBtn">Thu nhỏ (-)</button>
+                    <button type="button" class="tool-btn" id="resetBtn">Đặt lại góc nhìn</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script type="module">
+        import { mountThemeSwitcher } from "../../scripts/theme-manager.js";
+        mountThemeSwitcher('#lab-theme-slot');
+    </script>
+    <script src="app.js"></script>
+</body>
+</html>

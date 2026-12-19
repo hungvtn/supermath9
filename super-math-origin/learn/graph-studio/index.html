@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đồ Thị Động Parabol &amp; Tương Giao Toán 9 — SuperMath9</title>
+    <link rel="stylesheet" href="../../styles/theme.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="../index.html" class="back-btn">← Học bài SGK</a>
+        <div class="studio-title">📈 Đồ Thị Động Parabol y = ax² &amp; Phương Trình Bậc Hai (Toán 9)</div>
+        <div id="graph-theme-slot"></div>
+    </header>
+
+    <main class="studio-container">
+        <aside class="control-panel">
+            <div class="section-title">1. Chọn Chuyên Đề Lớp 9</div>
+            <div class="btn-group">
+                <button type="button" class="mode-btn active" data-mode="parabola">🔹 Đồ thị Parabol y = ax² (Bài 18)</button>
+                <button type="button" class="mode-btn" data-mode="intersection">⚡ Tương giao y = ax² và y = bx + c (Bài 19–20)</button>
+            </div>
+
+            <div class="section-title">2. Thanh Trượt Tham Số</div>
+            <div class="slider-group" id="slidersContainer"></div>
+
+            <div class="section-title">3. Tính Chất &amp; Giao Điểm</div>
+            <div class="stat-box" id="statContent"></div>
+
+            <div class="section-title">4. Liên Hệ Bài Học SGK</div>
+            <div class="stat-box" id="sgkGraphCard"></div>
+        </aside>
+
+        <section class="canvas-panel">
+            <div class="canvas-wrapper">
+                <canvas id="graphCanvas"></canvas>
+                <div class="canvas-toolbar">
+                    <button type="button" class="tool-btn" id="zoomInBtn">Phóng to (+)</button>
+                    <button type="button" class="tool-btn" id="zoomOutBtn">Thu nhỏ (-)</button>
+                    <button type="button" class="tool-btn" id="resetViewBtn">Đặt lại tâm (O)</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script type="module">
+        import { mountThemeSwitcher } from "../../scripts/theme-manager.js";
+        mountThemeSwitcher('#graph-theme-slot');
+    </script>
+    <script src="app.js"></script>
+</body>
+</html>
